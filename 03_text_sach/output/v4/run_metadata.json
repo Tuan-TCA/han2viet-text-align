@@ -1,0 +1,23 @@
+{
+  "version": "v4",
+  "blocks": {
+    "Cap_01": {
+      "han_sents": 1145,
+      "ocr_spell_fixed_sents": 56,
+      "final_viet_sents": 1172
+    },
+    "Cap_02_V": {
+      "han_sents": 982,
+      "recovered_prose_sents": 5,
+      "dropped_leaked_phien_am_rows": 235,
+      "trimmed_intro_with_phien_am_rows": 26,
+      "ocr_spell_fixed_sents": 47,
+      "final_viet_sents": 1059
+    },
+    "Cap_02_VI": {
+      "han_sents": 677,
+      "ocr_spell_fixed_sents": 20,
+      "final_viet_sents": 562
+    }
+  }
+}

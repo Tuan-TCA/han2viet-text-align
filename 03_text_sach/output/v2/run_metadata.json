@@ -1,0 +1,51 @@
+{
+  "version": "v2",
+  "params": {
+    "MIN_HAN_CJK_CHARS": 5,
+    "HAN_COMMA_SPLIT_LEN": 15,
+    "MIN_VIET_WORDS": 6,
+    "VIET_LONG_SENT_WORDS": 32,
+    "VIET_COMMA_CHUNK_WORDS": 15
+  },
+  "blocks": {
+    "Cap_01": {
+      "han": {
+        "count": 1525,
+        "min_cjk": 5,
+        "avg_cjk": 15.25,
+        "le_4_chars_count": 0
+      },
+      "viet": {
+        "count": 1380,
+        "min_words": 2,
+        "avg_words": 16.4
+      }
+    },
+    "Cap_02_V": {
+      "han": {
+        "count": 1180,
+        "min_cjk": 5,
+        "avg_cjk": 14.38,
+        "le_4_chars_count": 0
+      },
+      "viet": {
+        "count": 1482,
+        "min_words": 1,
+        "avg_words": 13.69
+      }
+    },
+    "Cap_02_VI": {
+      "han": {
+        "count": 824,
+        "min_cjk": 5,
+        "avg_cjk": 14.03,
+        "le_4_chars_count": 0
+      },
+      "viet": {
+        "count": 688,
+        "min_words": 2,
+        "avg_words": 17.58
+      }
+    }
+  }
+}

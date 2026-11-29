@@ -1,0 +1,2008 @@
+{"row_idx": 0, "real_label": "PARTIAL", "reason": "Vế Hán thiếu phần đầu so với bản Việt"}
+{"row_idx": 1, "real_label": "CLEAN", "reason": "Nội dung khớp chính xác"}
+{"row_idx": 2, "real_label": "CLEAN", "reason": "Nội dung tương ứng chính xác"}
+{"row_idx": 3, "real_label": "CLEAN", "reason": "Nội dung dịch đúng trọn vẹn"}
+{"row_idx": 4, "real_label": "PARTIAL", "reason": "OCR Hán bị nhiễu tên gọi, khớp nghĩa cơ bản"}
+{"row_idx": 5, "real_label": "PARTIAL", "reason": "Bản Hán nhiều lỗi OCR con số và chức vụ"}
+{"row_idx": 6, "real_label": "PARTIAL", "reason": "Nhiều số liệu OCR sai nhưng mạch khớp"}
+{"row_idx": 7, "real_label": "PARTIAL", "reason": "Sai số OCR nặng, khớp phần cấu trúc"}
+{"row_idx": 8, "real_label": "PARTIAL", "reason": "Dịch ý tổng kết cuối đoạn số liệu"}
+{"row_idx": 9, "real_label": "PARTIAL", "reason": "Trượt ranh giới mệnh đề đầu và cuối"}
+{"row_idx": 10, "real_label": "CLEAN", "reason": "Khớp nghĩa các khoản tiền trầu"}
+{"row_idx": 11, "real_label": "CLEAN", "reason": "Khớp đúng thông tin tiền đầu quan"}
+{"row_idx": 12, "real_label": "CLEAN", "reason": "Khớp số liệu tổng kết năm Kỷ Sửu"}
+{"row_idx": 13, "real_label": "CLEAN", "reason": "Khớp số liệu gạo và các khoản trừ"}
+{"row_idx": 14, "real_label": "CLEAN", "reason": "Dịch trọn vẹn ý nghĩa"}
+{"row_idx": 15, "real_label": "CLEAN", "reason": "Khớp nghĩa hoàn chỉnh về Thuận Quảng"}
+{"row_idx": 16, "real_label": "CLEAN", "reason": "Khớp thông tin các mức lệ nộp"}
+{"row_idx": 17, "real_label": "CLEAN", "reason": "Khớp các mức tiền bạc theo lệ"}
+{"row_idx": 18, "real_label": "CLEAN", "reason": "Khớp các chức quan và số tiền"}
+{"row_idx": 19, "real_label": "CLEAN", "reason": "Khớp số liệu chức quan cuối đoạn"}
+{"row_idx": 20, "real_label": "PARTIAL", "reason": "Sai lệch ranh giới đoạn dịch tiền tệ"}
+{"row_idx": 21, "real_label": "PARTIAL", "reason": "Trượt ranh giới dịch tên chức quan"}
+{"row_idx": 22, "real_label": "PARTIAL", "reason": "Trượt ranh giới dịch các phường xã"}
+{"row_idx": 23, "real_label": "PARTIAL", "reason": "Sai lệch ranh giới tiền nộp các dinh"}
+{"row_idx": 24, "real_label": "PARTIAL", "reason": "Trượt ranh giới dịch ty lại, cai án"}
+{"row_idx": 25, "real_label": "PARTIAL", "reason": "Sai lệch ranh giới danh sách chức quan"}
+{"row_idx": 26, "real_label": "PARTIAL", "reason": "Bản dịch gộp nhiều ý sang dài hơn"}
+{"row_idx": 27, "real_label": "PARTIAL", "reason": "Trượt ranh giới dịch lộc thị nữ"}
+{"row_idx": 28, "real_label": "PARTIAL", "reason": "Trượt ranh giới dịch ngày Chính đán"}
+{"row_idx": 29, "real_label": "PARTIAL", "reason": "Sai lệch ranh giới dịch tiền trầu"}
+{"row_idx": 30, "real_label": "PARTIAL", "reason": "Trượt ranh giới dịch xã trưởng"}
+{"row_idx": 31, "real_label": "PARTIAL", "reason": "Trượt ranh giới dịch năm Bính Tuất"}
+{"row_idx": 32, "real_label": "PARTIAL", "reason": "Sai lệch ranh giới dịch quy đổi tiền"}
+{"row_idx": 33, "real_label": "PARTIAL", "reason": "Trượt ranh giới dịch tổng số tiền"}
+{"row_idx": 34, "real_label": "PARTIAL", "reason": "Trượt ranh giới dịch người Duy Xuyên"}
+{"row_idx": 35, "real_label": "PARTIAL", "reason": "Sai lệch ranh giới dịch tiền bạc"}
+{"row_idx": 36, "real_label": "PARTIAL", "reason": "Trượt ranh giới dịch bạc lá đề"}
+{"row_idx": 37, "real_label": "PARTIAL", "reason": "Trượt ranh giới dịch lễ trình diện"}
+{"row_idx": 38, "real_label": "PARTIAL", "reason": "Sai lệch ranh giới dịch huyện Minh Lành"}
+{"row_idx": 39, "real_label": "PARTIAL", "reason": "Trượt ranh giới dịch nội lễ"}
+{"row_idx": 40, "real_label": "PARTIAL", "reason": "Trượt ranh giới dịch số liệu và tiền tệ"}
+{"row_idx": 41, "real_label": "PARTIAL", "reason": "Lệch ranh giới câu dịch tổng số tiền"}
+{"row_idx": 42, "real_label": "PARTIAL", "reason": "Khớp lõi nghĩa nhưng lệch ranh giới vế câu"}
+{"row_idx": 43, "real_label": "PARTIAL", "reason": "Trượt ranh giới các khoản tiền nộp"}
+{"row_idx": 44, "real_label": "PARTIAL", "reason": "Lệch phân chia ranh giới số lượng tiền"}
+{"row_idx": 45, "real_label": "PARTIAL", "reason": "Trượt ranh giới dịch nội dung tổng cộng"}
+{"row_idx": 46, "real_label": "CLEAN", "reason": "Dịch đúng trọn vẹn số tiền của năm người"}
+{"row_idx": 47, "real_label": "PARTIAL", "reason": "Hơi lệch ranh giới ở đoạn cuối câu"}
+{"row_idx": 48, "real_label": "PARTIAL", "reason": "Trượt ranh giới dịch việc lập hộ tịch"}
+{"row_idx": 49, "real_label": "PARTIAL", "reason": "Dính thêm nội dung phân chia hạng đinh"}
+{"row_idx": 50, "real_label": "PARTIAL", "reason": "Trượt ranh giới nội dung các loại đối tượng"}
+{"row_idx": 51, "real_label": "CLEAN", "reason": "Dịch đúng trọn vẹn các bản số hộ tịch"}
+{"row_idx": 52, "real_label": "CLEAN", "reason": "Dịch đúng trọn vẹn sự việc đời Cảnh Trị"}
+{"row_idx": 53, "real_label": "CLEAN", "reason": "Dịch đúng trọn vẹn việc định lệ mới"}
+{"row_idx": 54, "real_label": "CLEAN", "reason": "Dịch đúng trọn vẹn về xứ Thuận Quảng"}
+{"row_idx": 55, "real_label": "CLEAN", "reason": "Dịch đúng trọn vẹn về phép chiếu quân"}
+{"row_idx": 56, "real_label": "CLEAN", "reason": "Dịch đúng trọn vẹn ý so sánh đời Đường"}
+{"row_idx": 57, "real_label": "CLEAN", "reason": "Dịch đúng trọn vẹn ý nghĩa ngụ binh vu nông"}
+{"row_idx": 58, "real_label": "PARTIAL", "reason": "Bản dịch dài hơn do dính thêm câu kế cận"}
+{"row_idx": 59, "real_label": "PARTIAL", "reason": "Bản dịch bị lệch ranh giới sang điển tích Đông Pha"}
+{"row_idx": 60, "real_label": "PARTIAL", "reason": "Trượt ranh giới câu, bản Việt dính thêm tên ba huyện"}
+{"row_idx": 61, "real_label": "PARTIAL", "reason": "Trượt ranh giới câu, dính lẫn tên huyện câu sau"}
+{"row_idx": 62, "real_label": "PARTIAL", "reason": "Lệch ranh giới câu do gộp dòng"}
+{"row_idx": 63, "real_label": "PARTIAL", "reason": "Bản Việt thiếu mất một phần vế cuối của câu Hán"}
+{"row_idx": 64, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn"}
+{"row_idx": 65, "real_label": "PARTIAL", "reason": "Trượt ranh giới câu và nội dung chưa khớp hoàn toàn"}
+{"row_idx": 66, "real_label": "PARTIAL", "reason": "Bản Việt dài hơn nhiều do dính nội dung câu sau"}
+{"row_idx": 67, "real_label": "PARTIAL", "reason": "Trượt ranh giới câu, dịch lấn sang ý liền kề"}
+{"row_idx": 68, "real_label": "CLEAN", "reason": "Hai vế khớp nghĩa chính xác"}
+{"row_idx": 69, "real_label": "CLEAN", "reason": "Nội dung phản ánh đúng ý nghĩa câu gốc"}
+{"row_idx": 70, "real_label": "CLEAN", "reason": "Khớp nghĩa và chức quan rõ ràng"}
+{"row_idx": 71, "real_label": "CLEAN", "reason": "Dịch đúng ý nghĩa phần giám khảo và đỗ đạt"}
+{"row_idx": 72, "real_label": "PARTIAL", "reason": "Trượt ranh giới câu, bản Việt bị ngắt cụt"}
+{"row_idx": 73, "real_label": "PARTIAL", "reason": "Lệch ranh giới câu so với bản gốc"}
+{"row_idx": 74, "real_label": "CLEAN", "reason": "Dịch đúng thông tin về hội thí mùa thu"}
+{"row_idx": 75, "real_label": "CLEAN", "reason": "Khớp nghĩa nội dung về đình thí"}
+{"row_idx": 76, "real_label": "CLEAN", "reason": "Dịch đúng các chức quan đổi tên và phép thi"}
+{"row_idx": 77, "real_label": "CLEAN", "reason": "Khớp nội dung lịch sử các đời chúa Nguyễn"}
+{"row_idx": 78, "real_label": "CLEAN", "reason": "Nội dung phản ánh chính xác sự kiện thời chúa"}
+{"row_idx": 79, "real_label": "CLEAN", "reason": "Đúng nội dung về năm Canh Thân và thu thí"}
+{"row_idx": 80, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn"}
+{"row_idx": 81, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn"}
+{"row_idx": 82, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn"}
+{"row_idx": 83, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn"}
+{"row_idx": 84, "real_label": "PARTIAL", "reason": "Bản dịch bị lệch một phần ý so với Hán"}
+{"row_idx": 85, "real_label": "CLEAN", "reason": "Hai vế tương ứng nghĩa"}
+{"row_idx": 86, "real_label": "PARTIAL", "reason": "Trượt ranh giới ý nghĩa câu"}
+{"row_idx": 87, "real_label": "PARTIAL", "reason": "Nội dung dịch bị đảo và trượt ý"}
+{"row_idx": 88, "real_label": "PARTIAL", "reason": "Trượt ranh giới nội dung câu văn"}
+{"row_idx": 89, "real_label": "CLEAN", "reason": "Khớp nghĩa cơ bản"}
+{"row_idx": 90, "real_label": "CLEAN", "reason": "Khớp số liệu và danh xưng"}
+{"row_idx": 91, "real_label": "CLEAN", "reason": "Khớp số liệu quan tiền và phu"}
+{"row_idx": 92, "real_label": "CLEAN", "reason": "Khớp danh mục chức dịch"}
+{"row_idx": 93, "real_label": "CLEAN", "reason": "Khớp nội dung và số liệu"}
+{"row_idx": 94, "real_label": "CLEAN", "reason": "Khớp số lượng phu và tiền"}
+{"row_idx": 95, "real_label": "CLEAN", "reason": "Khớp nội dung chức vụ"}
+{"row_idx": 96, "real_label": "CLEAN", "reason": "Khớp danh xưng và số liệu"}
+{"row_idx": 97, "real_label": "CLEAN", "reason": "Khớp nội dung câu"}
+{"row_idx": 98, "real_label": "CLEAN", "reason": "Khớp nội dung dịch"}
+{"row_idx": 99, "real_label": "CLEAN", "reason": "Khớp số liệu phu và tiền"}
+{"row_idx": 100, "real_label": "PARTIAL", "reason": "Lệch ranh giới dịch số liệu phu và tiền"}
+{"row_idx": 101, "real_label": "PARTIAL", "reason": "Dịch danh sách các phủ xã bị lệch dòng"}
+{"row_idx": 102, "real_label": "PARTIAL", "reason": "Trượt ranh giới dịch số lượng phu và tiền"}
+{"row_idx": 103, "real_label": "PARTIAL", "reason": "Lệch ranh giới nội dung các chức quan"}
+{"row_idx": 104, "real_label": "PARTIAL", "reason": "Trượt ranh giới danh sách thợ thuyền và tiền"}
+{"row_idx": 105, "real_label": "PARTIAL", "reason": "Lệch ranh giới các địa danh và chức quan"}
+{"row_idx": 106, "real_label": "PARTIAL", "reason": "Trượt ranh giới nội dung thống kê phu dịch"}
+{"row_idx": 107, "real_label": "PARTIAL", "reason": "Lệch ranh giới số lượng phu và tiền"}
+{"row_idx": 108, "real_label": "PARTIAL", "reason": "Trượt ranh giới thư ký và câu kê"}
+{"row_idx": 109, "real_label": "PARTIAL", "reason": "Lệch ranh giới các khoản tiền và thuộc viên"}
+{"row_idx": 110, "real_label": "PARTIAL", "reason": "Trượt ranh giới cai tổng và tướng thần"}
+{"row_idx": 111, "real_label": "PARTIAL", "reason": "Lệch ranh giới xã trưởng"}
+{"row_idx": 112, "real_label": "PARTIAL", "reason": "Trượt ranh giới thủ hợp và cai trại"}
+{"row_idx": 113, "real_label": "PARTIAL", "reason": "Lệch ranh giới các trường và cai thuộc"}
+{"row_idx": 114, "real_label": "PARTIAL", "reason": "Trượt ranh giới nội phủ và cai đội"}
+{"row_idx": 115, "real_label": "PARTIAL", "reason": "Lệch ranh giới câu kê và cai trường Quảng Ngãi"}
+{"row_idx": 116, "real_label": "PARTIAL", "reason": "Trượt ranh giới cai man và câu kê"}
+{"row_idx": 117, "real_label": "PARTIAL", "reason": "Lệch ranh giới thương nhân cai man"}
+{"row_idx": 118, "real_label": "PARTIAL", "reason": "Trượt ranh giới thư lại và thổ quan"}
+{"row_idx": 119, "real_label": "PARTIAL", "reason": "Lệch ranh giới ngoại binh và cai xã"}
+{"row_idx": 120, "real_label": "PARTIAL", "reason": "Nội dung khớp ý nhưng trượt ranh giới các khoản tiền."}
+{"row_idx": 121, "real_label": "PARTIAL", "reason": "Khớp phần tướng thần và xã trưởng, lệch ranh giới."}
+{"row_idx": 122, "real_label": "PARTIAL", "reason": "Vế Hán và Việt bị lệch ranh giới đoạn thủ lệ."}
+{"row_idx": 123, "real_label": "PARTIAL", "reason": "Trượt ranh giới câu do OCR chữ Hán phức tạp."}
+{"row_idx": 124, "real_label": "PARTIAL", "reason": "Khớp nội dung sái phu huyện và huấn đạo nhưng lệch ranh giới."}
+{"row_idx": 125, "real_label": "PARTIAL", "reason": "Khớp ý nghĩa sái phu các phủ, trượt ranh giới nhẹ."}
+{"row_idx": 126, "real_label": "PARTIAL", "reason": "Khớp ý sái phu từ thừa và nguyên nhu, lệch ranh giới."}
+{"row_idx": 127, "real_label": "PARTIAL", "reason": "Khớp ý thượng đẳng thần sái phu, lệch ranh giới."}
+{"row_idx": 128, "real_label": "PARTIAL", "reason": "Khớp trung và hạ đẳng thần, trượt ranh giới."}
+{"row_idx": 129, "real_label": "PARTIAL", "reason": "Khớp các thuyền Thạch Tam, Thạch Ngũ, Kiên Nhất, lệch ranh giới."}
+{"row_idx": 130, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn quy định miễn dao dịch."}
+{"row_idx": 131, "real_label": "PARTIAL", "reason": "Khớp quân tòng hành và quan khám lý, lệch ranh giới."}
+{"row_idx": 132, "real_label": "PARTIAL", "reason": "Khớp phó đề lĩnh và cai phủ, trượt ranh giới."}
+{"row_idx": 133, "real_label": "PARTIAL", "reason": "Khớp ký lục tàu phu, lệch ranh giới câu."}
+{"row_idx": 134, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn tiêu đề lệ hầu phu."}
+{"row_idx": 135, "real_label": "PARTIAL", "reason": "Khớp khám lý và đề đốc, trượt ranh giới."}
+{"row_idx": 136, "real_label": "PARTIAL", "reason": "Khớp đề lĩnh, ký lục và cai phủ, lệch ranh giới."}
+{"row_idx": 137, "real_label": "PARTIAL", "reason": "Khớp các chức thư ký và cai tri, lệch ranh giới."}
+{"row_idx": 138, "real_label": "PARTIAL", "reason": "Khớp cai tổng, cai man, đội trưởng, trượt ranh giới."}
+{"row_idx": 139, "real_label": "PARTIAL", "reason": "Khớp từ thừa, thủ lăng, tướng thần, xã trưởng."}
+{"row_idx": 140, "real_label": "CLEAN", "reason": "Dịch đúng và khớp trọn vẹn ý nghĩa."}
+{"row_idx": 141, "real_label": "CLEAN", "reason": "Dịch đúng các mức tiền và chức vụ."}
+{"row_idx": 142, "real_label": "CLEAN", "reason": "Khớp chính xác danh mục chức quan và tiền."}
+{"row_idx": 143, "real_label": "CLEAN", "reason": "Dịch đúng các mức tiền và chức sắc."}
+{"row_idx": 144, "real_label": "CLEAN", "reason": "Khớp danh sách các chức thuộc huyện xã."}
+{"row_idx": 145, "real_label": "CLEAN", "reason": "Dịch đúng mức tiền của thợ và thủ hợp."}
+{"row_idx": 146, "real_label": "CLEAN", "reason": "Dịch đúng tên nguồn và số tiền."}
+{"row_idx": 147, "real_label": "CLEAN", "reason": "Dịch đúng các nguồn Lỗ Đông, Trà Đính."}
+{"row_idx": 148, "real_label": "CLEAN", "reason": "Dịch đúng các nguồn Bà Rịa, Ô Khê."}
+{"row_idx": 149, "real_label": "CLEAN", "reason": "Dịch đúng các nguồn Hữu Nà, Con Ong."}
+{"row_idx": 150, "real_label": "CLEAN", "reason": "Khớp nghĩa các nguồn khác và giang quan tuần ty."}
+{"row_idx": 151, "real_label": "PARTIAL", "reason": "Tiêu đề tiếng Việt bị lệch dài sang phần số liệu."}
+{"row_idx": 152, "real_label": "CLEAN", "reason": "Dịch đúng mức tiền nộp của quan viên tráng hạng."}
+{"row_idx": 153, "real_label": "CLEAN", "reason": "Dịch đúng chi tiết mức tiền hạng tráng."}
+{"row_idx": 154, "real_label": "CLEAN", "reason": "Dịch đúng chi tiết hạng dân."}
+{"row_idx": 155, "real_label": "CLEAN", "reason": "Dịch đúng hạng cố và hạng cùng."}
+{"row_idx": 156, "real_label": "CLEAN", "reason": "Dịch đúng hạng đào và hạng lão."}
+{"row_idx": 157, "real_label": "CLEAN", "reason": "Dịch đúng mức tiền hạng bất cụ."}
+{"row_idx": 158, "real_label": "CLEAN", "reason": "Dịch đúng mức tiền của tướng thần."}
+{"row_idx": 159, "real_label": "CLEAN", "reason": "Dịch đúng mức tiền giáo phường và hạng quân."}
+{"row_idx": 160, "real_label": "PARTIAL", "reason": "Nội dung đúng nhưng trượt ranh giới dịch."}
+{"row_idx": 161, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn."}
+{"row_idx": 162, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn."}
+{"row_idx": 163, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn."}
+{"row_idx": 164, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn."}
+{"row_idx": 165, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn."}
+{"row_idx": 166, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn."}
+{"row_idx": 167, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn."}
+{"row_idx": 168, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn."}
+{"row_idx": 169, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn."}
+{"row_idx": 170, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn."}
+{"row_idx": 171, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn."}
+{"row_idx": 172, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn."}
+{"row_idx": 173, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn."}
+{"row_idx": 174, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn."}
+{"row_idx": 175, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn."}
+{"row_idx": 176, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn."}
+{"row_idx": 177, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn."}
+{"row_idx": 178, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn."}
+{"row_idx": 179, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn."}
+{"row_idx": 180, "real_label": "PARTIAL", "reason": "Dịch ý tài chính bản Hán nhưng ranh giới dòng lệch."}
+{"row_idx": 181, "real_label": "PARTIAL", "reason": "Khớp các khoản tiền, lệch ranh giới đoạn."}
+{"row_idx": 182, "real_label": "PARTIAL", "reason": "Bản dịch lặp và dính nội dung dòng lân cận."}
+{"row_idx": 183, "real_label": "PARTIAL", "reason": "Khớp nội dung Giáo phường nhưng cấu trúc bị lệch."}
+{"row_idx": 184, "real_label": "MISMATCH", "reason": "Bản Hán liệt kê tên huyện, bản Việt dịch gộp tóm tắt lệch."}
+{"row_idx": 185, "real_label": "PARTIAL", "reason": "Trượt ranh giới dịch sót ý tên huyện."}
+{"row_idx": 186, "real_label": "PARTIAL", "reason": "Các khoản tiền thuế dịch khá sát nhưng lệch dòng."}
+{"row_idx": 187, "real_label": "PARTIAL", "reason": "Liệt kê các hạng thuế lệch dòng sơ bộ."}
+{"row_idx": 188, "real_label": "PARTIAL", "reason": "Khang Lộc Lệ Thủy dịch đúng nhưng trượt ranh giới."}
+{"row_idx": 189, "real_label": "MISMATCH", "reason": "Nội dung chữ Hán và tiếng Việt không khớp tương ứng."}
+{"row_idx": 190, "real_label": "PARTIAL", "reason": "Hương Trà Nội phủ dịch tương đối nhưng lệch câu."}
+{"row_idx": 191, "real_label": "CLEAN", "reason": "Chính hộ và các mức gạo tết nộp khớp chính xác."}
+{"row_idx": 192, "real_label": "PARTIAL", "reason": "Nội dung danh định các quan viên tráng lệch thứ tự."}
+{"row_idx": 193, "real_label": "PARTIAL", "reason": "Các chức dịch và thưng gạo bị trượt dòng so với bản Hán."}
+{"row_idx": 194, "real_label": "PARTIAL", "reason": "Liệt kê mức thưng dịch lệch dòng liên tiếp."}
+{"row_idx": 195, "real_label": "CLEAN", "reason": "Đổi nộp tiền thay thưng gạo dịch đúng nghĩa."}
+{"row_idx": 196, "real_label": "CLEAN", "reason": "Kỳ tuyển trường xứ Thuận Hoá dịch đúng."}
+{"row_idx": 197, "real_label": "CLEAN", "reason": "Thể thức tờ cung mẫu dịch khớp hoàn toàn."}
+{"row_idx": 198, "real_label": "CLEAN", "reason": "Đơn xin xuống hạng của xã quan dịch chuẩn xác."}
+{"row_idx": 199, "real_label": "CLEAN", "reason": "Phần cuối đơn xin xét duyệt dịch đúng trọn vẹn."}
+{"row_idx": 200, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn ý nghĩa."}
+{"row_idx": 201, "real_label": "PARTIAL", "reason": "Trượt ranh giới dịch hơi lan sang câu khác."}
+{"row_idx": 202, "real_label": "CLEAN", "reason": "Nội dung Hán và Việt tương ứng khớp."}
+{"row_idx": 203, "real_label": "CLEAN", "reason": "Nội dung và ý nghĩa hoàn toàn chính xác."}
+{"row_idx": 204, "real_label": "CLEAN", "reason": "Vế dịch tiếng Việt sát nghĩa văn bản Hán."}
+{"row_idx": 205, "real_label": "CLEAN", "reason": "Khớp chính xác các danh mục và tên người."}
+{"row_idx": 206, "real_label": "CLEAN", "reason": "Dịch đúng nội dung liệt kê trong văn bản."}
+{"row_idx": 207, "real_label": "CLEAN", "reason": "Ý nghĩa hai vế tương đương hoàn toàn."}
+{"row_idx": 208, "real_label": "CLEAN", "reason": "Đúng các danh mục quan viên, tráng, lão."}
+{"row_idx": 209, "real_label": "CLEAN", "reason": "Dịch trọn vẹn điều khoản cam kết trong đơn."}
+{"row_idx": 210, "real_label": "CLEAN", "reason": "Hai vế khớp trọn vẹn ngữ nghĩa."}
+{"row_idx": 211, "real_label": "CLEAN", "reason": "Dịch đúng về lệ thuế Quảng Nam."}
+{"row_idx": 212, "real_label": "CLEAN", "reason": "Phản ánh chính xác lịch sử thuế khóa và bạo loạn."}
+{"row_idx": 213, "real_label": "CLEAN", "reason": "Bốn trường tiền và thóc tô đúng nghĩa."}
+{"row_idx": 214, "real_label": "CLEAN", "reason": "Đúng tên phủ Điện Bàn và lệ thuế."}
+{"row_idx": 215, "real_label": "CLEAN", "reason": "Dịch đúng các con số và mức tiền thuế."}
+{"row_idx": 216, "real_label": "CLEAN", "reason": "Khớp trọn vẹn số liệu các hạng dân đinh."}
+{"row_idx": 217, "real_label": "CLEAN", "reason": "Đúng chi tiết về các loại tiền cước và lễ tết."}
+{"row_idx": 218, "real_label": "CLEAN", "reason": "Dịch chính xác các loại lính và tướng thần."}
+{"row_idx": 219, "real_label": "CLEAN", "reason": "Dịch đúng nội dung phân loại lính ưu cũ."}
+{"row_idx": 220, "real_label": "PARTIAL", "reason": "Bản Việt thừa mệnh đề mức tiền của câu sau"}
+{"row_idx": 221, "real_label": "PARTIAL", "reason": "Bản Hán dính đầu câu ở dòng trước và cụm ở dòng sau"}
+{"row_idx": 222, "real_label": "PARTIAL", "reason": "Bản Việt dính cụm Chính hộ từ dòng trước và phần chú thích"}
+{"row_idx": 223, "real_label": "PARTIAL", "reason": "Bản Việt dịch gộp nhiều nội dung ở các dòng sau"}
+{"row_idx": 224, "real_label": "MISMATCH", "reason": "Hai vế hoàn toàn không khớp nội dung do trượt dòng liên hoàn"}
+{"row_idx": 225, "real_label": "MISMATCH", "reason": "Lệch dòng nghiêm trọng, phần lớn nội dung hai bên không tương ứng"}
+{"row_idx": 226, "real_label": "PARTIAL", "reason": "Bản Hán dính cụm dân hạng lão hạng đã dịch ở câu trước"}
+{"row_idx": 227, "real_label": "PARTIAL", "reason": "Bản Việt dịch tràn sang phần đầu của câu sau"}
+{"row_idx": 228, "real_label": "PARTIAL", "reason": "Bản Hán dính cụm đầu câu đã dịch ở câu trước"}
+{"row_idx": 229, "real_label": "CLEAN", "reason": "Hai vế khớp trọn vẹn ngữ nghĩa và ranh giới câu"}
+{"row_idx": 230, "real_label": "PARTIAL", "reason": "Bản Hán thiếu cụm định lượng cuối câu chuyển sang dòng sau"}
+{"row_idx": 231, "real_label": "PARTIAL", "reason": "Trượt ranh giới ở cả đầu và cuối câu Hán"}
+{"row_idx": 232, "real_label": "PARTIAL", "reason": "Bản Hán chứa phần cố hạng nhất, nhì dịch ở câu sau"}
+{"row_idx": 233, "real_label": "PARTIAL", "reason": "Bản Việt chứa phần đầu cố hạng nhất từ dòng trước"}
+{"row_idx": 234, "real_label": "PARTIAL", "reason": "Bản Việt dính phần mức thuế miễn thu từ dòng sau"}
+{"row_idx": 235, "real_label": "PARTIAL", "reason": "Bản Hán dính câu phu dịch ở dòng trước và tên trường thuế"}
+{"row_idx": 236, "real_label": "PARTIAL", "reason": "Bản Việt nhận tiêu đề từ dòng trước, Hán dính câu sau"}
+{"row_idx": 237, "real_label": "PARTIAL", "reason": "Trượt ranh giới hai đầu giữa các hạng mục định lượng"}
+{"row_idx": 238, "real_label": "PARTIAL", "reason": "Bản Việt lấy các hạng mục từ dòng trước, trượt ranh giới"}
+{"row_idx": 239, "real_label": "PARTIAL", "reason": "Bản Hán dính tiêu đề lệ gạo ở cuối câu"}
+{"row_idx": 240, "real_label": "PARTIAL", "reason": "Chữ Hán thừa cụm 'chính hộ thập vật' sang câu sau."}
+{"row_idx": 241, "real_label": "PARTIAL", "reason": "Chữ Hán thiếu cụm 'chính hộ thập vật' do nằm ở câu trước."}
+{"row_idx": 242, "real_label": "PARTIAL", "reason": "Chữ Hán dính phần liệt kê các hạng khách hộ của câu sau."}
+{"row_idx": 243, "real_label": "PARTIAL", "reason": "Chữ Hán mất đoạn đầu liệt kê các hạng và dính đuôi sang câu sau."}
+{"row_idx": 244, "real_label": "PARTIAL", "reason": "Chữ Hán dính cụm đầu của câu kế tiếp."}
+{"row_idx": 245, "real_label": "PARTIAL", "reason": "Chữ Hán mất cụm đầu ở câu trước và thiếu phần đuôi sang câu sau."}
+{"row_idx": 246, "real_label": "PARTIAL", "reason": "Chữ Hán dính một vế của câu trước."}
+{"row_idx": 247, "real_label": "PARTIAL", "reason": "Chữ Hán dính mệnh đề mở đầu của câu kế tiếp."}
+{"row_idx": 248, "real_label": "PARTIAL", "reason": "Chữ Hán thiếu mệnh đề đầu và dính mệnh đề của câu sau."}
+{"row_idx": 249, "real_label": "PARTIAL", "reason": "Chữ Hán bị trượt ranh giới, khuyết phần đầu ở câu trước."}
+{"row_idx": 250, "real_label": "PARTIAL", "reason": "Chữ Hán thiếu tiền 8 đồng ở cuối, bị trôi sang câu sau."}
+{"row_idx": 251, "real_label": "PARTIAL", "reason": "Chữ Hán dính số tiền câu trước nhưng thiếu tiền trầu ở cuối."}
+{"row_idx": 252, "real_label": "PARTIAL", "reason": "Hai bên lệch ranh giới ở đầu và cuối câu."}
+{"row_idx": 253, "real_label": "PARTIAL", "reason": "Chữ Hán thiếu phần chi tiết thuế khách hộ ở cuối."}
+{"row_idx": 254, "real_label": "PARTIAL", "reason": "Chữ Hán dính phần đuôi câu trước và thiếu phần cuối câu hiện tại."}
+{"row_idx": 255, "real_label": "PARTIAL", "reason": "Chữ Hán dính phần kết của mức 600 thưng ở câu trước."}
+{"row_idx": 256, "real_label": "CLEAN", "reason": "Dịch chuẩn xác và trọn vẹn nghĩa."}
+{"row_idx": 257, "real_label": "CLEAN", "reason": "Dịch chuẩn xác và trọn vẹn nghĩa."}
+{"row_idx": 258, "real_label": "CLEAN", "reason": "Dịch chuẩn xác và trọn vẹn nghĩa."}
+{"row_idx": 259, "real_label": "CLEAN", "reason": "Dịch chuẩn xác và trọn vẹn nghĩa."}
+{"row_idx": 260, "real_label": "PARTIAL", "reason": "Vế cuối chữ Hán bị chuyển dịch sang câu sau."}
+{"row_idx": 261, "real_label": "PARTIAL", "reason": "Bản Việt nhận phần dôi từ câu 260; vế cuối Hán sang câu 262."}
+{"row_idx": 262, "real_label": "PARTIAL", "reason": "Bản Việt dính mệnh đề từ cuối câu Hán trước."}
+{"row_idx": 263, "real_label": "PARTIAL", "reason": "Chữ Hán bị ngắt dở ở cụm cuối, chuyển nghĩa sang câu 264."}
+{"row_idx": 264, "real_label": "PARTIAL", "reason": "Bản Việt dịch kèm cụm từ cuối câu 263."}
+{"row_idx": 265, "real_label": "CLEAN", "reason": "Hai vế dịch trọn vẹn và khớp nghĩa nhau."}
+{"row_idx": 266, "real_label": "PARTIAL", "reason": "Từ cuối chữ Hán bị dịch sang đầu câu 267."}
+{"row_idx": 267, "real_label": "PARTIAL", "reason": "Bản Việt dính chữ 外 ở cuối câu 266."}
+{"row_idx": 268, "real_label": "CLEAN", "reason": "Hai vế dịch trọn vẹn và khớp nghĩa nhau."}
+{"row_idx": 269, "real_label": "CLEAN", "reason": "Hai vế dịch trọn vẹn và khớp nghĩa nhau."}
+{"row_idx": 270, "real_label": "CLEAN", "reason": "Hai vế dịch trọn vẹn và khớp nghĩa nhau."}
+{"row_idx": 271, "real_label": "CLEAN", "reason": "Hai vế dịch trọn vẹn và khớp nghĩa nhau."}
+{"row_idx": 272, "real_label": "PARTIAL", "reason": "Bản Việt dịch dính một cụm từ đầu câu 273."}
+{"row_idx": 273, "real_label": "PARTIAL", "reason": "Vế cuối chữ Hán bị dịch chuyển sang câu 274."}
+{"row_idx": 274, "real_label": "PARTIAL", "reason": "Bản Việt dịch kèm phần tên châu từ cuối câu 273."}
+{"row_idx": 275, "real_label": "PARTIAL", "reason": "Nửa sau chữ Hán bị chuyển dịch sang câu 276."}
+{"row_idx": 276, "real_label": "PARTIAL", "reason": "Bản Việt nhận phần câu 275 và dính đuôi sang câu 277."}
+{"row_idx": 277, "real_label": "PARTIAL", "reason": "Đầu Hán sang câu 276; đuôi Hán trượt sang câu 278."}
+{"row_idx": 278, "real_label": "PARTIAL", "reason": "Trượt ranh giới câu ở cả đầu và đuôi so với câu 277."}
+{"row_idx": 279, "real_label": "CLEAN", "reason": "Hai vế tương ứng trọn vẹn các mệnh đề."}
+{"row_idx": 280, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn nghĩa của câu."}
+{"row_idx": 281, "real_label": "CLEAN", "reason": "Dịch sát nghĩa và chuẩn ranh giới câu."}
+{"row_idx": 282, "real_label": "CLEAN", "reason": "Nội dung Hán Việt khớp hoàn toàn."}
+{"row_idx": 283, "real_label": "CLEAN", "reason": "Các mức nộp vàng và phụ nặng được dịch chính xác."}
+{"row_idx": 284, "real_label": "CLEAN", "reason": "Khớp trọn vẹn ý nghĩa."}
+{"row_idx": 285, "real_label": "PARTIAL", "reason": "Phần đầu văn bản Hán bị OCR lỗi nặng, bản dịch lệch đôi chút."}
+{"row_idx": 286, "real_label": "CLEAN", "reason": "Dịch đúng các mức tiền cước và gạo."}
+{"row_idx": 287, "real_label": "CLEAN", "reason": "Khớp chính xác từng khoản thu."}
+{"row_idx": 288, "real_label": "CLEAN", "reason": "Dịch đúng đối tượng quan viên, dân đinh."}
+{"row_idx": 289, "real_label": "CLEAN", "reason": "Khớp nghĩa 'giống như trên'."}
+{"row_idx": 290, "real_label": "CLEAN", "reason": "Đúng các mức thuế và phần miễn giảm."}
+{"row_idx": 291, "real_label": "CLEAN", "reason": "Dịch đúng số liệu về gạo và tiền biếu."}
+{"row_idx": 292, "real_label": "CLEAN", "reason": "Khớp tên địa danh và tiền gạo cước."}
+{"row_idx": 293, "real_label": "CLEAN", "reason": "Dịch chuẩn xác các hạng người và mức đóng góp."}
+{"row_idx": 294, "real_label": "CLEAN", "reason": "Đúng số lượng và quy đổi tiền nộp thay."}
+{"row_idx": 295, "real_label": "CLEAN", "reason": "Dịch đúng lệ thuế của thuộc Tịch tượng."}
+{"row_idx": 296, "real_label": "CLEAN", "reason": "Khớp đầy đủ các hạng chiếu trơn và quy định năm."}
+{"row_idx": 297, "real_label": "CLEAN", "reason": "Dịch chuẩn xác tiền suất và các khoản lễ sưu."}
+{"row_idx": 298, "real_label": "CLEAN", "reason": "Khớp trọn vẹn số lượng chiếu tiết liệu."}
+{"row_idx": 299, "real_label": "CLEAN", "reason": "Khớp chính xác số phu và chiếu trơn tổng cộng."}
+{"row_idx": 300, "real_label": "PARTIAL", "reason": "Sai lệch ranh giới câu và nội dung chi tiết số liệu"}
+{"row_idx": 301, "real_label": "PARTIAL", "reason": "Lệch ranh giới câu và danh mục phu đinh"}
+{"row_idx": 302, "real_label": "PARTIAL", "reason": "Vế Hán và Việt dịch chưa hoàn toàn khớp xác"}
+{"row_idx": 303, "real_label": "CLEAN", "reason": "Nội dung phản ánh đúng đoạn văn bàn về lệ thuế Quảng Nam"}
+{"row_idx": 304, "real_label": "CLEAN", "reason": "Dịch trọn vẹn ý nghĩa phần quan lại nhũng nhiễu"}
+{"row_idx": 305, "real_label": "CLEAN", "reason": "Khớp chính xác về việc thêm bót nhiễu dân"}
+{"row_idx": 306, "real_label": "PARTIAL", "reason": "Trượt ranh giới dịch tên phủ Quảng Ngãi"}
+{"row_idx": 307, "real_label": "PARTIAL", "reason": "Nội dung các khoản nộp bị trượt dòng liên tiếp"}
+{"row_idx": 308, "real_label": "PARTIAL", "reason": "Trượt ranh giới câu về lệ thuyền bè"}
+{"row_idx": 309, "real_label": "PARTIAL", "reason": "Lệch nghĩa và ranh giới câu đôi chỗ"}
+{"row_idx": 310, "real_label": "PARTIAL", "reason": "Khớp phần chính nhưng trượt ranh giới số liệu gạo"}
+{"row_idx": 311, "real_label": "PARTIAL", "reason": "Trượt ranh giới các đối tượng cấp gạo"}
+{"row_idx": 312, "real_label": "PARTIAL", "reason": "Khớp lõi nội dung phân chia gạo các hạng"}
+{"row_idx": 313, "real_label": "PARTIAL", "reason": "Lệch ranh giới dịch lệ trường tư và Nội phủ"}
+{"row_idx": 314, "real_label": "PARTIAL", "reason": "Dịch đúng định mức nhưng trượt ranh giới câu"}
+{"row_idx": 315, "real_label": "PARTIAL", "reason": "Khớp nghĩa cơ bản về tiền sưu, kho Kiển Dương"}
+{"row_idx": 316, "real_label": "CLEAN", "reason": "Dịch đúng quy định mức thu theo quy mô xã"}
+{"row_idx": 317, "real_label": "CLEAN", "reason": "Khớp trọn vẹn số liệu tiền gạo các loại xã"}
+{"row_idx": 318, "real_label": "PARTIAL", "reason": "Khớp nội dung giáo phường nhưng trượt nhẹ ranh giới"}
+{"row_idx": 319, "real_label": "PARTIAL", "reason": "Dịch phần thuế tiền trầu và gạo tám có trượt ranh giới"}
+{"row_idx": 320, "real_label": "PARTIAL", "reason": "Phần cuối câu Hán chứa cụm chữ của câu sau (chiết khiếm)."}
+{"row_idx": 321, "real_label": "PARTIAL", "reason": "Bản Hán bị thiếu cụm từ đầu câu (chiết khiếm) do nằm ở câu trước."}
+{"row_idx": 322, "real_label": "PARTIAL", "reason": "Cuối bản Hán dính chữ của tên thuộc ở câu kế tiếp."}
+{"row_idx": 323, "real_label": "PARTIAL", "reason": "Bản Hán bị hụt địa danh ở cả đầu và cuối câu."}
+{"row_idx": 324, "real_label": "PARTIAL", "reason": "Đầu bản Hán dính địa danh Xuân Trúc thuộc mệnh đề câu trước."}
+{"row_idx": 325, "real_label": "PARTIAL", "reason": "Cuối bản Hán dính cụm từ (bất cụ) được dịch ở đầu câu sau."}
+{"row_idx": 326, "real_label": "PARTIAL", "reason": "Cuối bản Hán dính mệnh đề khách hộ dịch ở câu kế."}
+{"row_idx": 327, "real_label": "PARTIAL", "reason": "Bản Hán thiếu mệnh đề khách hộ ở đầu do dính vào câu trước."}
+{"row_idx": 328, "real_label": "CLEAN", "reason": "Hai vế Hán - Việt tương ứng hoàn toàn chính xác."}
+{"row_idx": 329, "real_label": "CLEAN", "reason": "Nội dung trọn vẹn, ranh giới câu khớp."}
+{"row_idx": 330, "real_label": "CLEAN", "reason": "Nội dung ngắn gọn, hai bên dịch trọn vẹn."}
+{"row_idx": 331, "real_label": "CLEAN", "reason": "Khớp trọn vẹn ngữ nghĩa và ranh giới câu."}
+{"row_idx": 332, "real_label": "PARTIAL", "reason": "Cuối bản Việt dính cụm diện tích thuộc đầu câu Hán sau."}
+{"row_idx": 333, "real_label": "PARTIAL", "reason": "Đầu câu Hán dính số diện tích thuộc bản Việt câu trước."}
+{"row_idx": 334, "real_label": "PARTIAL", "reason": "Cuối bản Việt dính khoản tiền cước thuộc đầu câu Hán sau."}
+{"row_idx": 335, "real_label": "PARTIAL", "reason": "Đầu câu Hán dính khoản tiền cước đã dịch ở câu trước."}
+{"row_idx": 336, "real_label": "CLEAN", "reason": "Dịch đúng trọn vẹn, ranh giới câu khớp."}
+{"row_idx": 337, "real_label": "CLEAN", "reason": "Khớp trọn vẹn ngữ nghĩa hai bên."}
+{"row_idx": 338, "real_label": "CLEAN", "reason": "Dịch trọn vẹn các định mức thuế và đèn sưu."}
+{"row_idx": 339, "real_label": "CLEAN", "reason": "Nội dung và ranh giới câu hoàn toàn chuẩn xác."}
+{"row_idx": 340, "real_label": "PARTIAL", "reason": "Hán thừa cụm 前社長 (xã trưởng cũ) thuộc về vế Việt câu 341."}
+{"row_idx": 341, "real_label": "PARTIAL", "reason": "Việt dính cụm xã trưởng cũ nằm ở câu Hán 340."}
+{"row_idx": 342, "real_label": "CLEAN", "reason": "Hai vế Hán Việt dịch khớp trọn vẹn, đúng ranh giới."}
+{"row_idx": 343, "real_label": "CLEAN", "reason": "Hai vế Hán Việt dịch khớp trọn vẹn, đúng ranh giới."}
+{"row_idx": 344, "real_label": "PARTIAL", "reason": "Việt dính thêm tiền thập vật ở câu Hán 345."}
+{"row_idx": 345, "real_label": "PARTIAL", "reason": "Hán chứa cụm 什物 thuộc về vế Việt câu 344."}
+{"row_idx": 346, "real_label": "PARTIAL", "reason": "Việt dính cụm không có đèn sưu nằm ở câu Hán 347."}
+{"row_idx": 347, "real_label": "PARTIAL", "reason": "Hán thừa cụm 而稷灯 thuộc về câu Việt 346."}
+{"row_idx": 348, "real_label": "PARTIAL", "reason": "Hán thừa mệnh đề tráng xin xuống hạng cùng sang câu Việt 349."}
+{"row_idx": 349, "real_label": "PARTIAL", "reason": "Việt dính mệnh đề từ câu Hán 348."}
+{"row_idx": 350, "real_label": "MISMATCH", "reason": "Nội dung Hán (lễ Đoan ngọ) và Việt (Thủy Du xin hạng bán) lệch hoàn toàn."}
+{"row_idx": 351, "real_label": "CLEAN", "reason": "Hai vế Hán Việt dịch khớp trọn vẹn nội dung các thôn."}
+{"row_idx": 352, "real_label": "PARTIAL", "reason": "Hán quá dài chứa nhiều nội dung trượt ranh giới câu."}
+{"row_idx": 353, "real_label": "PARTIAL", "reason": "Việt dính cụm tiền gà rượu thuộc về câu Hán 354."}
+{"row_idx": 354, "real_label": "PARTIAL", "reason": "Hán dính cụm 又雞 (tiền gà) thuộc về câu Việt 353."}
+{"row_idx": 355, "real_label": "CLEAN", "reason": "Hai vế Hán Việt dịch khớp trọn vẹn, chuẩn ranh giới."}
+{"row_idx": 356, "real_label": "CLEAN", "reason": "Hai vế Hán Việt dịch khớp trọn vẹn các khoản nộp."}
+{"row_idx": 357, "real_label": "CLEAN", "reason": "Hai vế Hán Việt dịch khớp trọn vẹn, ranh giới chuẩn."}
+{"row_idx": 358, "real_label": "CLEAN", "reason": "Hai vế Hán Việt dịch khớp trọn vẹn danh sách các đội."}
+{"row_idx": 359, "real_label": "CLEAN", "reason": "Hai vế Hán Việt dịch khớp trọn vẹn lệ thuế hai huyện."}
+{"row_idx": 360, "real_label": "PARTIAL", "reason": "Trượt ranh giới, vế tiền cước 1 tiền 12 đồng nằm ở câu Hán 361."}
+{"row_idx": 361, "real_label": "PARTIAL", "reason": "Trượt ranh giới, câu Hán chứa mệnh đề đã dịch ở bản Việt câu 360."}
+{"row_idx": 362, "real_label": "PARTIAL", "reason": "Trượt ranh giới, cụm gạo 7 thưng thuộc về bản Việt câu 361."}
+{"row_idx": 363, "real_label": "PARTIAL", "reason": "Trượt ranh giới, mệnh đề gạo 5 thưng thuộc về câu Việt 362."}
+{"row_idx": 364, "real_label": "PARTIAL", "reason": "Trượt ranh giới ở cả hai đầu câu so với bản dịch."}
+{"row_idx": 365, "real_label": "PARTIAL", "reason": "Trượt ranh giới, đầu câu Hán thiếu tên thuộc Tân An hạ."}
+{"row_idx": 366, "real_label": "PARTIAL", "reason": "Trượt ranh giới, câu Hán bắt đầu bằng cụm của câu Việt 365."}
+{"row_idx": 367, "real_label": "PARTIAL", "reason": "Trượt ranh giới, câu Hán dính cụm mỗi tấc 7 đồng của câu 366."}
+{"row_idx": 368, "real_label": "PARTIAL", "reason": "Trượt ranh giới, câu Hán dính cụm mỗi tấc 9 đồng của câu 367."}
+{"row_idx": 369, "real_label": "PARTIAL", "reason": "Trượt ranh giới, câu Hán dính tiền đầu quan 8 đồng của câu 368."}
+{"row_idx": 370, "real_label": "CLEAN", "reason": "Hai vế Hán và Việt dịch trọn vẹn, khớp ranh giới hoàn toàn."}
+{"row_idx": 371, "real_label": "PARTIAL", "reason": "Trượt ranh giới, bản Hán thiếu mệnh đề cuối của câu Việt."}
+{"row_idx": 372, "real_label": "PARTIAL", "reason": "Trượt ranh giới, đầu câu Hán chứa cụm thuộc về câu Việt 371."}
+{"row_idx": 373, "real_label": "PARTIAL", "reason": "Trượt ranh giới, cụm tiền 3 đồng ở cuối câu Việt nằm ở câu Hán 374."}
+{"row_idx": 374, "real_label": "PARTIAL", "reason": "Trượt ranh giới, đầu câu Hán dính cụm 3 đồng thuộc câu Việt 373."}
+{"row_idx": 375, "real_label": "PARTIAL", "reason": "Trượt ranh giới, vế như không có lương dân bị đẩy sang câu Hán 376."}
+{"row_idx": 376, "real_label": "PARTIAL", "reason": "Trượt ranh giới, đầu câu Hán chứa vế dịch thuộc về câu 375."}
+{"row_idx": 377, "real_label": "PARTIAL", "reason": "Trượt ranh giới, vế tiền gạo tám 6 đồng bị đẩy sang câu Hán 378."}
+{"row_idx": 378, "real_label": "PARTIAL", "reason": "Trượt ranh giới, đầu câu Hán dính vế gạo tám 6 đồng của câu 377."}
+{"row_idx": 379, "real_label": "PARTIAL", "reason": "Trượt ranh giới, vế chính hộ sưu mỗi người 2 tiền nằm ở Hán 378."}
+{"row_idx": 380, "real_label": "PARTIAL", "reason": "Vế Hán ở cuối chứa đoạn 'Chư Sơn...' thuộc về câu 381 bản Việt."}
+{"row_idx": 381, "real_label": "PARTIAL", "reason": "Bản Việt bắt đầu bằng cụm 'Chư Sơn...' vốn nằm ở cuối vế Hán câu 380."}
+{"row_idx": 382, "real_label": "CLEAN", "reason": "Hai vế Hán - Việt tương ứng chính xác nội dung và ranh giới câu."}
+{"row_idx": 383, "real_label": "PARTIAL", "reason": "Vế Hán chứa thêm tên các xã thuộc Nội Phú ở cuối, dịch sang câu 384."}
+{"row_idx": 384, "real_label": "PARTIAL", "reason": "Trượt ranh giới câu ở hai đầu: thiếu đầu câu 383 và dính đuôi câu 385."}
+{"row_idx": 385, "real_label": "PARTIAL", "reason": "Bản Việt chứa cụm 'Xã An Toàn...' bị trượt từ vế Hán câu 384 sang."}
+{"row_idx": 386, "real_label": "CLEAN", "reason": "Hai vế Hán - Việt dịch chính xác, trọn vẹn và chuẩn ranh giới."}
+{"row_idx": 387, "real_label": "PARTIAL", "reason": "Vế Hán bị ngắt cụm chỉ tiền 3 quan 8 tiền sang câu 388."}
+{"row_idx": 388, "real_label": "PARTIAL", "reason": "Đầu vế Hán dính cụm tiền sưu của hạng dân thuộc câu 387 bản Việt."}
+{"row_idx": 389, "real_label": "CLEAN", "reason": "Hai vế Hán - Việt khớp chính xác nội dung các hạng dân đính, hạng cùng."}
+{"row_idx": 390, "real_label": "CLEAN", "reason": "Hai vế Hán - Việt khớp đúng nội dung hạng đào 1 quan."}
+{"row_idx": 391, "real_label": "CLEAN", "reason": "Hai vế Hán - Việt tương ứng chính xác các khoản tiền thuế."}
+{"row_idx": 392, "real_label": "PARTIAL", "reason": "Cuối vế Hán dính cụm 'tướng thần xã trưởng đình việc' thuộc câu 393."}
+{"row_idx": 393, "real_label": "PARTIAL", "reason": "Đầu bản Việt chứa cụm 'tướng thần xã trưởng đình việc' từ câu 392."}
+{"row_idx": 394, "real_label": "CLEAN", "reason": "Hai vế Hán - Việt dịch chuẩn xác trọn vẹn từng khoản tiền."}
+{"row_idx": 395, "real_label": "PARTIAL", "reason": "Cuối vế Hán dính chữ 'tiền cước 5 tiền' thuộc đầu câu 396 bản Việt."}
+{"row_idx": 396, "real_label": "PARTIAL", "reason": "Lệch ranh giới câu ở hai đầu giữa vế Hán và bản dịch Việt."}
+{"row_idx": 397, "real_label": "PARTIAL", "reason": "Đầu bản Việt chứa vế 'cố hạng nhất...' thuộc cuối Hán câu 396."}
+{"row_idx": 398, "real_label": "CLEAN", "reason": "Hai vế Hán - Việt tương ứng trọn vẹn nội dung con cháu quan viên, hạng quân."}
+{"row_idx": 399, "real_label": "CLEAN", "reason": "Hai vế Hán - Việt khớp đúng nội dung tướng thần và xã trưởng cũ."}
+{"row_idx": 400, "real_label": "CLEAN", "reason": "Dịch khớp trọn vẹn nội dung các mức thuế."}
+{"row_idx": 401, "real_label": "CLEAN", "reason": "Dịch đúng và trọn vẹn nghĩa của câu."}
+{"row_idx": 402, "real_label": "CLEAN", "reason": "Dịch chuẩn xác, khớp hoàn toàn."}
+{"row_idx": 403, "real_label": "CLEAN", "reason": "Khớp trọn vẹn các mức thuế chiết khiếm."}
+{"row_idx": 404, "real_label": "PARTIAL", "reason": "Lệch ranh giới: vế nộp tiền 2 quan 4 tiền bị đẩy sang câu sau."}
+{"row_idx": 405, "real_label": "PARTIAL", "reason": "Lệch ranh giới: bản Việt dính cụm nộp tiền từ câu trước."}
+{"row_idx": 406, "real_label": "CLEAN", "reason": "Nội dung lõi khớp trọn vẹn dù Hán OCR nhiễu."}
+{"row_idx": 407, "real_label": "CLEAN", "reason": "Dịch chính xác và khớp trọn vẹn."}
+{"row_idx": 408, "real_label": "CLEAN", "reason": "Khớp trọn vẹn nghĩa các mức nộp gạo và vàng."}
+{"row_idx": 409, "real_label": "CLEAN", "reason": "Dịch đúng trọn vẹn nội dung câu."}
+{"row_idx": 410, "real_label": "CLEAN", "reason": "Dịch chuẩn xác, ranh giới rõ ràng."}
+{"row_idx": 411, "real_label": "PARTIAL", "reason": "Lệch ranh giới: bản Việt bị ngắt sớm, hụt mệnh đề hạng quân."}
+{"row_idx": 412, "real_label": "PARTIAL", "reason": "Lệch ranh giới: bản Việt dính mệnh đề từ câu trước."}
+{"row_idx": 413, "real_label": "PARTIAL", "reason": "Lệch ranh giới: bản Việt dính mệnh đề chiết khiếm hạng nhất từ Hán câu trước."}
+{"row_idx": 414, "real_label": "CLEAN", "reason": "Dịch đúng và trọn vẹn về lệ sai dư."}
+{"row_idx": 415, "real_label": "CLEAN", "reason": "Dịch chuẩn xác về thuế thuyền."}
+{"row_idx": 416, "real_label": "CLEAN", "reason": "Nội dung các nghề lưới dịch trọn vẹn."}
+{"row_idx": 417, "real_label": "CLEAN", "reason": "Khớp trọn vẹn nội dung câu."}
+{"row_idx": 418, "real_label": "PARTIAL", "reason": "Lệch ranh giới: bản Hán thừa cụm nghề đan tre sang câu 419."}
+{"row_idx": 419, "real_label": "PARTIAL", "reason": "Lệch ranh giới: bản Việt dính cụm nghề đan tre từ câu trước."}
+{"row_idx": 420, "real_label": "CLEAN", "reason": "Khớp nghĩa các nghề câu và mức thuế."}
+{"row_idx": 421, "real_label": "CLEAN", "reason": "Khớp nội dung các nghề đăng võng và thuế."}
+{"row_idx": 422, "real_label": "CLEAN", "reason": "Khớp nội dung các loại lưới và lệ thuế muối, hàng."}
+{"row_idx": 423, "real_label": "CLEAN", "reason": "Khớp nội dung thuế vườn dừa và ruộng bỏ hoang, xâm canh."}
+{"row_idx": 424, "real_label": "CLEAN", "reason": "Khớp nội dung ruộng mới cấy, đất dâu mía và gạo."}
+{"row_idx": 425, "real_label": "CLEAN", "reason": "Khớp nội dung tô ruộng và thóc điển trang."}
+{"row_idx": 426, "real_label": "CLEAN", "reason": "Khớp nội dung gạo thường tân và lệ thuế điển bộ."}
+{"row_idx": 427, "real_label": "CLEAN", "reason": "Khớp nội dung lệ giáp Đông xã Phúc Toàn và tô ruộng."}
+{"row_idx": 428, "real_label": "CLEAN", "reason": "Khớp nội dung gạo đầu mẫu và gạo cung đốn."}
+{"row_idx": 429, "real_label": "CLEAN", "reason": "Khớp nội dung gạo thường tân."}
+{"row_idx": 430, "real_label": "CLEAN", "reason": "Khớp nội dung các phủ Bình Khang, Bình Thuận..."}
+{"row_idx": 431, "real_label": "CLEAN", "reason": "Khớp nội dung tiền khoán khố Quảng Nam năm Kỷ Sửu."}
+{"row_idx": 432, "real_label": "CLEAN", "reason": "Khớp nội dung số liệu các phủ."}
+{"row_idx": 433, "real_label": "CLEAN", "reason": "Khớp nội dung số liệu phủ Qui Nhơn, Phú Yên."}
+{"row_idx": 434, "real_label": "CLEAN", "reason": "Khớp nội dung tổng cộng số tiền."}
+{"row_idx": 435, "real_label": "CLEAN", "reason": "Khớp nội dung các phủ không phải nộp."}
+{"row_idx": 436, "real_label": "CLEAN", "reason": "Khớp nội dung số người và thuế 9 phủ xứ Quảng Nam."}
+{"row_idx": 437, "real_label": "CLEAN", "reason": "Khớp nội dung phần trừ các loại miễn giảm."}
+{"row_idx": 438, "real_label": "CLEAN", "reason": "Khớp nội dung thực nộp thuế và số liệu huyện Phú Châu."}
+{"row_idx": 439, "real_label": "CLEAN", "reason": "Khớp nội dung thuộc Tịch Tượng và số liệu thu nộp."}
+{"row_idx": 440, "real_label": "CLEAN", "reason": "Hai vế khớp nội dung và số liệu."}
+{"row_idx": 441, "real_label": "PARTIAL", "reason": "Bản Việt bị dính thêm nội dung của câu sau."}
+{"row_idx": 442, "real_label": "PARTIAL", "reason": "Trượt ranh giới dịch lộn xộn các vế số liệu."}
+{"row_idx": 443, "real_label": "CLEAN", "reason": "Hai vế tương ứng chính xác số liệu."}
+{"row_idx": 444, "real_label": "CLEAN", "reason": "Dịch đúng thông tin xã và số thuế."}
+{"row_idx": 445, "real_label": "CLEAN", "reason": "Khớp tên địa danh, nhân khẩu và thuế."}
+{"row_idx": 446, "real_label": "CLEAN", "reason": "Khớp phường dệt và sản phẩm thu."}
+{"row_idx": 447, "real_label": "CLEAN", "reason": "Khớp thông tin huyện Tân Phúc và số thuế."}
+{"row_idx": 448, "real_label": "CLEAN", "reason": "Khớp châu Đông An và số liệu thu."}
+{"row_idx": 449, "real_label": "PARTIAL", "reason": "Bản Việt bị cắt đứt đoạn sang câu sau."}
+{"row_idx": 450, "real_label": "PARTIAL", "reason": "Bản Việt nhận phần tiếp theo của câu trước."}
+{"row_idx": 451, "real_label": "CLEAN", "reason": "Khớp phường Thanh An và số liệu."}
+{"row_idx": 452, "real_label": "CLEAN", "reason": "Khớp phường Xuân Cảnh và số liệu."}
+{"row_idx": 453, "real_label": "CLEAN", "reason": "Khớp thợ dệt lụa và số liệu."}
+{"row_idx": 454, "real_label": "CLEAN", "reason": "Khớp đội 1 thợ bồ hoa và chi tiết giá."}
+{"row_idx": 455, "real_label": "CLEAN", "reason": "Khớp loại tơ và tổng số tấm."}
+{"row_idx": 456, "real_label": "CLEAN", "reason": "Khớp đội 2 thợ bồ hoa và chi tiết."}
+{"row_idx": 457, "real_label": "CLEAN", "reason": "Khớp tiếp tục chi tiết các loại vải."}
+{"row_idx": 458, "real_label": "CLEAN", "reason": "Khớp thợ lĩnh hoa và số lượng."}
+{"row_idx": 459, "real_label": "CLEAN", "reason": "Khớp thợ dệt lụa và số lượng."}
+{"row_idx": 460, "real_label": "CLEAN", "reason": "Dịch đúng và khớp nội dung"}
+{"row_idx": 461, "real_label": "CLEAN", "reason": "Dịch đúng và khớp nội dung"}
+{"row_idx": 462, "real_label": "CLEAN", "reason": "Dịch đúng và khớp nội dung"}
+{"row_idx": 463, "real_label": "CLEAN", "reason": "Dịch đúng và khớp nội dung"}
+{"row_idx": 464, "real_label": "CLEAN", "reason": "Dịch đúng và khớp nội dung"}
+{"row_idx": 465, "real_label": "CLEAN", "reason": "Dịch đúng và khớp nội dung"}
+{"row_idx": 466, "real_label": "CLEAN", "reason": "Dịch đúng và khớp nội dung"}
+{"row_idx": 467, "real_label": "CLEAN", "reason": "Dịch đúng và khớp nội dung"}
+{"row_idx": 468, "real_label": "CLEAN", "reason": "Dịch đúng và khớp nội dung"}
+{"row_idx": 469, "real_label": "CLEAN", "reason": "Dịch đúng và khớp nội dung"}
+{"row_idx": 470, "real_label": "CLEAN", "reason": "Dịch đúng và khớp nội dung"}
+{"row_idx": 471, "real_label": "CLEAN", "reason": "Dịch đúng và khớp nội dung"}
+{"row_idx": 472, "real_label": "CLEAN", "reason": "Dịch đúng và khớp nội dung"}
+{"row_idx": 473, "real_label": "CLEAN", "reason": "Dịch đúng và khớp nội dung"}
+{"row_idx": 474, "real_label": "CLEAN", "reason": "Dịch đúng và khớp nội dung"}
+{"row_idx": 475, "real_label": "CLEAN", "reason": "Dịch đúng và khớp nội dung"}
+{"row_idx": 476, "real_label": "CLEAN", "reason": "Dịch đúng và khớp nội dung"}
+{"row_idx": 477, "real_label": "CLEAN", "reason": "Dịch đúng và khớp nội dung"}
+{"row_idx": 478, "real_label": "CLEAN", "reason": "Dịch đúng và khớp nội dung"}
+{"row_idx": 479, "real_label": "CLEAN", "reason": "Dịch đúng và khớp nội dung"}
+{"row_idx": 480, "real_label": "CLEAN", "reason": "Dịch đúng và khớp nội dung."}
+{"row_idx": 481, "real_label": "CLEAN", "reason": "Dịch đúng và khớp nội dung."}
+{"row_idx": 482, "real_label": "CLEAN", "reason": "Dịch đúng số liệu và sản vật."}
+{"row_idx": 483, "real_label": "CLEAN", "reason": "Khớp địa danh các trại."}
+{"row_idx": 484, "real_label": "CLEAN", "reason": "Dịch đúng thợ và số thuế."}
+{"row_idx": 485, "real_label": "CLEAN", "reason": "Khớp số liệu hai thôn."}
+{"row_idx": 486, "real_label": "CLEAN", "reason": "Khớp xã và đội thợ chiếu."}
+{"row_idx": 487, "real_label": "CLEAN", "reason": "Dịch đúng nhân khẩu và vàng."}
+{"row_idx": 488, "real_label": "CLEAN", "reason": "Khớp số liệu năm Giáp Thân."}
+{"row_idx": 489, "real_label": "CLEAN", "reason": "Khớp phủ Bình Khang và huyện."}
+{"row_idx": 490, "real_label": "CLEAN", "reason": "Khớp số liệu nộp thuế và gạo."}
+{"row_idx": 491, "real_label": "CLEAN", "reason": "Khớp phủ Diên Khánh."}
+{"row_idx": 492, "real_label": "CLEAN", "reason": "Dịch đúng phần thu tiền."}
+{"row_idx": 493, "real_label": "CLEAN", "reason": "Dịch đúng số lượng gạo."}
+{"row_idx": 494, "real_label": "CLEAN", "reason": "Khớp phủ Bình Thuận và huyện."}
+{"row_idx": 495, "real_label": "CLEAN", "reason": "Khớp số thuế thu được."}
+{"row_idx": 496, "real_label": "CLEAN", "reason": "Khớp thôn Yên Mô, Tứ Chính."}
+{"row_idx": 497, "real_label": "CLEAN", "reason": "Khớp trường Phan Rí, Phan Rang."}
+{"row_idx": 498, "real_label": "CLEAN", "reason": "Khớp số liệu thuế và dầu cá."}
+{"row_idx": 499, "real_label": "CLEAN", "reason": "Khớp thôn Cảnh Dương, An Hải."}
+{"row_idx": 500, "real_label": "CLEAN", "reason": "Hai vế dịch khớp nội dung và số liệu."}
+{"row_idx": 501, "real_label": "CLEAN", "reason": "Hai vế dịch khớp nội dung và số liệu."}
+{"row_idx": 502, "real_label": "CLEAN", "reason": "Hai vế dịch khớp nội dung và số liệu."}
+{"row_idx": 503, "real_label": "CLEAN", "reason": "Hai vế dịch khớp nội dung."}
+{"row_idx": 504, "real_label": "CLEAN", "reason": "Hai vế dịch khớp nội dung số liệu."}
+{"row_idx": 505, "real_label": "PARTIAL", "reason": "Bản dịch bị tách dòng và trượt ranh giới câu kế cận."}
+{"row_idx": 506, "real_label": "PARTIAL", "reason": "Lệch ranh giới dịch số liệu và đơn vị đo lường."}
+{"row_idx": 507, "real_label": "PARTIAL", "reason": "Lệch ranh giới các khoản mục sản vật."}
+{"row_idx": 508, "real_label": "CLEAN", "reason": "Hai vế dịch khớp nghĩa đoạn tổng kết."}
+{"row_idx": 509, "real_label": "CLEAN", "reason": "Hai vế dịch đúng nội dung thuế đầu nguồn."}
+{"row_idx": 510, "real_label": "CLEAN", "reason": "Hai vế dịch chuẩn xác về quy chế binh lính."}
+{"row_idx": 511, "real_label": "CLEAN", "reason": "Hai vế dịch khớp nội dung về hàng xã và trốn tránh."}
+{"row_idx": 512, "real_label": "CLEAN", "reason": "Hai vế dịch khớp nội dung công đường và kỳ hạn."}
+{"row_idx": 513, "real_label": "CLEAN", "reason": "Hai vế dịch khớp nội dung nã binh lính."}
+{"row_idx": 514, "real_label": "CLEAN", "reason": "Hai vế dịch khớp nội dung số hạn lấy lính."}
+{"row_idx": 515, "real_label": "CLEAN", "reason": "Hai vế dịch khớp nghĩa về lính trốn."}
+{"row_idx": 516, "real_label": "CLEAN", "reason": "Hai vế dịch khớp đề mục khoan sức dân."}
+{"row_idx": 517, "real_label": "CLEAN", "reason": "Hai vế dịch đúng nội dung dân mới đến."}
+{"row_idx": 518, "real_label": "CLEAN", "reason": "Hai vế dịch đúng nội dung cấm ẩn lậu."}
+{"row_idx": 519, "real_label": "CLEAN", "reason": "Hai vế dịch đúng nội dung xử lý ẩn lậu."}
+{"row_idx": 520, "real_label": "PARTIAL", "reason": "Trượt ranh giới vế câu và danh sách thuyền."}
+{"row_idx": 521, "real_label": "PARTIAL", "reason": "Trượt ranh giới văn bản và dịch dài dòng."}
+{"row_idx": 522, "real_label": "PARTIAL", "reason": "Lệch ranh giới câu và địa danh."}
+{"row_idx": 523, "real_label": "PARTIAL", "reason": "Các vế địa danh bị dịch lệch dòng."}
+{"row_idx": 524, "real_label": "CLEAN", "reason": "Đúng quy định định cấp lính và tuổi."}
+{"row_idx": 525, "real_label": "PARTIAL", "reason": "Trượt ranh giới câu kết và câu sau."}
+{"row_idx": 526, "real_label": "PARTIAL", "reason": "Khớp nội dung chính nhưng lệch ranh giới."}
+{"row_idx": 527, "real_label": "PARTIAL", "reason": "Đoạn dài bị dính ranh giới điều khoản."}
+{"row_idx": 528, "real_label": "PARTIAL", "reason": "Trượt ranh giới câu cuối đoạn."}
+{"row_idx": 529, "real_label": "PARTIAL", "reason": "Khớp ý chính nhưng lệch ranh giới."}
+{"row_idx": 530, "real_label": "PARTIAL", "reason": "Trượt ranh giới tiêu đề và nội dung."}
+{"row_idx": 531, "real_label": "CLEAN", "reason": "Khớp nghĩa vật liệu và cấm lấn chiếm."}
+{"row_idx": 532, "real_label": "CLEAN", "reason": "Dịch trọn vẹn quy định vườn nhà riêng."}
+{"row_idx": 533, "real_label": "CLEAN", "reason": "Dịch chuẩn xác câu tổng kết."}
+{"row_idx": 534, "real_label": "PARTIAL", "reason": "Danh sách đội thuyền bị dính ranh giới."}
+{"row_idx": 535, "real_label": "CLEAN", "reason": "Khớp chính xác tên các đội thuyền."}
+{"row_idx": 536, "real_label": "CLEAN", "reason": "Khớp tên các đội đao và trạch."}
+{"row_idx": 537, "real_label": "PARTIAL", "reason": "Trượt ranh giới tên các đội nhuệ."}
+{"row_idx": 538, "real_label": "CLEAN", "reason": "Khớp tên các đội chí nhuệ và súng."}
+{"row_idx": 539, "real_label": "CLEAN", "reason": "Khớp tên các đội súng và kiếm."}
+{"row_idx": 540, "real_label": "PARTIAL", "reason": "Vế chữ Hán và tiếng Việt có sự lệch thứ tự danh xưng lính."}
+{"row_idx": 541, "real_label": "PARTIAL", "reason": "Trượt ranh giới các đội lính vệ và tráng."}
+{"row_idx": 542, "real_label": "PARTIAL", "reason": "Lệch ranh giới câu dịch tên các bộ và sai."}
+{"row_idx": 543, "real_label": "PARTIAL", "reason": "Lệch số liệu nhân số và tên gọi các đội."}
+{"row_idx": 544, "real_label": "PARTIAL", "reason": "Danh sách tên thuyền và số lượng nhân sự bị lệch dòng."}
+{"row_idx": 545, "real_label": "PARTIAL", "reason": "Lệch ranh giới dịch tên thuyền và cơ lính."}
+{"row_idx": 546, "real_label": "PARTIAL", "reason": "Trượt ranh giới dịch các loại thuyền và súng."}
+{"row_idx": 547, "real_label": "PARTIAL", "reason": "Khớp nội dung lõi nhưng lệch cách ngắt câu và số liệu."}
+{"row_idx": 548, "real_label": "PARTIAL", "reason": "Lệch tên các loại thuyền thuỷ quân."}
+{"row_idx": 549, "real_label": "PARTIAL", "reason": "Trượt ranh giới dịch các thuyền kính và thủy quân."}
+{"row_idx": 550, "real_label": "PARTIAL", "reason": "Lệch tên địa danh và sông núi."}
+{"row_idx": 551, "real_label": "PARTIAL", "reason": "Lệch tên các thuyền và địa danh."}
+{"row_idx": 552, "real_label": "PARTIAL", "reason": "Trượt danh sách tên thuyền và các gia."}
+{"row_idx": 553, "real_label": "PARTIAL", "reason": "Lệch thứ tự tên các thuyền tiệp và bác vọng."}
+{"row_idx": 554, "real_label": "PARTIAL", "reason": "Trượt danh sách tên thuyền ủy, tráng, thủy."}
+{"row_idx": 555, "real_label": "PARTIAL", "reason": "Lệch danh sách tên thuyền định, trà, chạo."}
+{"row_idx": 556, "real_label": "PARTIAL", "reason": "Lệch danh sách thuyền súng và số liệu cơ lính."}
+{"row_idx": 557, "real_label": "PARTIAL", "reason": "Trượt ranh giới dịch các loại đao."}
+{"row_idx": 558, "real_label": "PARTIAL", "reason": "Lệch danh sách đao, súng và nhân số thuyền."}
+{"row_idx": 559, "real_label": "PARTIAL", "reason": "Trượt ranh giới tên các thuyền tráng và súng."}
+{"row_idx": 560, "real_label": "CLEAN", "reason": "Khớp chính xác nội dung liệt kê thuyền và quân số."}
+{"row_idx": 561, "real_label": "CLEAN", "reason": "Khớp chính xác tên đội và số lượng thuyền, quân số."}
+{"row_idx": 562, "real_label": "CLEAN", "reason": "Bản dịch tiếng Việt tương ứng với đoạn Hán văn về cơ Hữu trung bộ."}
+{"row_idx": 563, "real_label": "CLEAN", "reason": "Khớp hoàn toàn danh sách thuyền và tổng số người."}
+{"row_idx": 564, "real_label": "CLEAN", "reason": "Dịch đúng phần cơ Tiền trung bộ và các thuyền."}
+{"row_idx": 565, "real_label": "CLEAN", "reason": "Khớp chính xác tên các thuyền và tổng số người."}
+{"row_idx": 566, "real_label": "CLEAN", "reason": "Bản dịch tương ứng hoàn toàn với Hán văn cơ Hậu trung bộ."}
+{"row_idx": 567, "real_label": "CLEAN", "reason": "Khớp số liệu thuyền và quân số."}
+{"row_idx": 568, "real_label": "CLEAN", "reason": "Khớp chính xác đội Tả trung bộ và số liệu thuyền."}
+{"row_idx": 569, "real_label": "CLEAN", "reason": "Khớp chính xác đội Hữu trung bộ và số liệu thuyền."}
+{"row_idx": 570, "real_label": "CLEAN", "reason": "Dịch đúng phần đội Tiền trung bộ và các thuyền."}
+{"row_idx": 571, "real_label": "CLEAN", "reason": "Khớp thông tin đội Hậu trung bộ và các thuyền."}
+{"row_idx": 572, "real_label": "CLEAN", "reason": "Khớp số liệu thuyền và quân số tương ứng."}
+{"row_idx": 573, "real_label": "CLEAN", "reason": "Khớp đội Tả kiên bộ và Hữu kiên bộ."}
+{"row_idx": 574, "real_label": "CLEAN", "reason": "Khớp thông tin Hữu kiên đao và số liệu."}
+{"row_idx": 575, "real_label": "CLEAN", "reason": "Khớp danh sách các đội và tổng quân số."}
+{"row_idx": 576, "real_label": "CLEAN", "reason": "Khớp số liệu thuyền, quân số của dực."}
+{"row_idx": 577, "real_label": "CLEAN", "reason": "Khớp chính xác số liệu các đội thủy quân."}
+{"row_idx": 578, "real_label": "CLEAN", "reason": "Khớp thông tin các cơ nội bộ và số liệu."}
+{"row_idx": 579, "real_label": "CLEAN", "reason": "Khớp thông tin số thuyền và tổng quân số cuối đoạn."}
+{"row_idx": 580, "real_label": "PARTIAL", "reason": "Lệch ranh giới câu do lỗi OCR văn bản Hán"}
+{"row_idx": 581, "real_label": "PARTIAL", "reason": "Lệch ranh giới câu so với bản dịch"}
+{"row_idx": 582, "real_label": "PARTIAL", "reason": "Trượt ranh giới đoạn dịch Hán Việt"}
+{"row_idx": 583, "real_label": "PARTIAL", "reason": "Lệch ranh giới dòng dữ liệu thống kê"}
+{"row_idx": 584, "real_label": "PARTIAL", "reason": "Khớp một phần nội dung, lệch dòng"}
+{"row_idx": 585, "real_label": "PARTIAL", "reason": "Trượt ranh giới câu danh sách thuyền"}
+{"row_idx": 586, "real_label": "PARTIAL", "reason": "Lệch ranh giới nội dung thống kê"}
+{"row_idx": 587, "real_label": "PARTIAL", "reason": "Không khớp chính xác ranh giới câu"}
+{"row_idx": 588, "real_label": "PARTIAL", "reason": "Lệch ranh giới đoạn tượng binh"}
+{"row_idx": 589, "real_label": "PARTIAL", "reason": "Trượt ranh giới dịch nghĩa"}
+{"row_idx": 590, "real_label": "PARTIAL", "reason": "Lệch ranh giới do bản Hán OCR dài"}
+{"row_idx": 591, "real_label": "PARTIAL", "reason": "Trượt ranh giới so khớp câu"}
+{"row_idx": 592, "real_label": "PARTIAL", "reason": "Lệch ranh giới tên thuyền và cơ"}
+{"row_idx": 593, "real_label": "PARTIAL", "reason": "Trượt ranh giới thông tin thống kê"}
+{"row_idx": 594, "real_label": "PARTIAL", "reason": "Lệch ranh giới các địa danh và thuyền"}
+{"row_idx": 595, "real_label": "CLEAN", "reason": "Hán và Việt khớp trọn vẹn ý nghĩa"}
+{"row_idx": 596, "real_label": "PARTIAL", "reason": "Trượt ranh giới tên các loại súng"}
+{"row_idx": 597, "real_label": "PARTIAL", "reason": "Lệch ranh giới đao kiếm và số thuyền"}
+{"row_idx": 598, "real_label": "CLEAN", "reason": "Khớp chính xác thông tin các tượng cơ"}
+{"row_idx": 599, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn số liệu"}
+{"row_idx": 600, "real_label": "PARTIAL", "reason": "Sai lệch tên địa danh và số lượng quân"}
+{"row_idx": 601, "real_label": "PARTIAL", "reason": "Lệch ranh giới câu và nội dung dịch"}
+{"row_idx": 602, "real_label": "PARTIAL", "reason": "Khớp một phần số liệu và tên thuyền"}
+{"row_idx": 603, "real_label": "CLEAN", "reason": "Nội dung và số lượng quân khớp khá tốt"}
+{"row_idx": 604, "real_label": "PARTIAL", "reason": "Trượt ranh giới tên đội và số lượng"}
+{"row_idx": 605, "real_label": "CLEAN", "reason": "Dịch đúng ý và số lượng quân"}
+{"row_idx": 606, "real_label": "CLEAN", "reason": "Các loại thuyền và số người tương ứng"}
+{"row_idx": 607, "real_label": "PARTIAL", "reason": "Sai lệch tên thuyền Tân Sài và số liệu"}
+{"row_idx": 608, "real_label": "PARTIAL", "reason": "Dịch lệch tên thuyền và sái phu"}
+{"row_idx": 609, "real_label": "PARTIAL", "reason": "Sai lệch tên phủ và số lượng người"}
+{"row_idx": 610, "real_label": "PARTIAL", "reason": "Trượt ranh giới đoạn liệt kê các ty thợ"}
+{"row_idx": 611, "real_label": "PARTIAL", "reason": "Lệch tên các ty thợ và thuyền"}
+{"row_idx": 612, "real_label": "PARTIAL", "reason": "Bản Việt bị tóm tắt ngắn hơn bản Hán"}
+{"row_idx": 613, "real_label": "PARTIAL", "reason": "Bản Việt tóm tắt quá ngắn so với Hán"}
+{"row_idx": 614, "real_label": "CLEAN", "reason": "Khớp số liệu thuyền và đội thủ thành"}
+{"row_idx": 615, "real_label": "CLEAN", "reason": "Khớp cơ tượng và số lượng quân"}
+{"row_idx": 616, "real_label": "CLEAN", "reason": "Khớp danh sách các ty thợ thủ công"}
+{"row_idx": 617, "real_label": "CLEAN", "reason": "Khớp ty thợ khí giới và thuyền thuộc nội"}
+{"row_idx": 618, "real_label": "PARTIAL", "reason": "Lệch một số con số về thợ mộc"}
+{"row_idx": 619, "real_label": "CLEAN", "reason": "Khớp danh sách thợ và kho Thạch Hãn"}
+{"row_idx": 620, "real_label": "CLEAN", "reason": "Dịch đúng trọn vẹn ý nghĩa câu văn."}
+{"row_idx": 621, "real_label": "PARTIAL", "reason": "Khớp cơ bản nhưng lệch danh sách tên đội."}
+{"row_idx": 622, "real_label": "PARTIAL", "reason": "Trượt ranh giới tên các đội lính."}
+{"row_idx": 623, "real_label": "PARTIAL", "reason": "Khớp ý chính nhưng lệch ranh giới tên đội."}
+{"row_idx": 624, "real_label": "PARTIAL", "reason": "Trượt ranh giới tên đội và số lượng."}
+{"row_idx": 625, "real_label": "PARTIAL", "reason": "Khớp số lượng voi và lính nhưng lệch ranh giới."}
+{"row_idx": 626, "real_label": "PARTIAL", "reason": "Trượt ranh giới tên đội thuyền."}
+{"row_idx": 627, "real_label": "PARTIAL", "reason": "Lệch ranh giới tên cơ và đội thuyền."}
+{"row_idx": 628, "real_label": "PARTIAL", "reason": "Trượt ranh giới tên đội và số lượng."}
+{"row_idx": 629, "real_label": "PARTIAL", "reason": "Lệch ranh giới tên thuyền và cơ."}
+{"row_idx": 630, "real_label": "PARTIAL", "reason": "Trượt ranh giới danh sách súng trụ."}
+{"row_idx": 631, "real_label": "PARTIAL", "reason": "Khớp tên đội cơ nhưng trượt ranh giới."}
+{"row_idx": 632, "real_label": "PARTIAL", "reason": "Lệch ranh giới tên cơ và số lượng lính."}
+{"row_idx": 633, "real_label": "PARTIAL", "reason": "Trượt ranh giới tên cơ và thuyền."}
+{"row_idx": 634, "real_label": "PARTIAL", "reason": "Khớp tên cơ và thuyền nhưng trượt ranh giới."}
+{"row_idx": 635, "real_label": "PARTIAL", "reason": "Trượt ranh giới tên cơ và các trụ."}
+{"row_idx": 636, "real_label": "PARTIAL", "reason": "Khớp cơ và số lượng nhưng trượt ranh giới."}
+{"row_idx": 637, "real_label": "PARTIAL", "reason": "Trượt ranh giới địa danh và tên đội."}
+{"row_idx": 638, "real_label": "PARTIAL", "reason": "Khớp tên súng và đội nhưng lệch ranh giới."}
+{"row_idx": 639, "real_label": "PARTIAL", "reason": "Khớp thông tin tượng binh và mã đội nhưng trượt ranh giới."}
+{"row_idx": 640, "real_label": "CLEAN", "reason": "Nội dung Hán và Việt tương ứng chính xác."}
+{"row_idx": 641, "real_label": "PARTIAL", "reason": "Lệch ranh giới câu dịch so với bản Hán."}
+{"row_idx": 642, "real_label": "PARTIAL", "reason": "Sai lệch ranh giới đoạn dịch."}
+{"row_idx": 643, "real_label": "PARTIAL", "reason": "Trượt ranh giới các ý trong câu."}
+{"row_idx": 644, "real_label": "PARTIAL", "reason": "Trượt ranh giới mệnh đề dịch."}
+{"row_idx": 645, "real_label": "PARTIAL", "reason": "Lệch ranh giới câu bản Hán và Việt."}
+{"row_idx": 646, "real_label": "PARTIAL", "reason": "Thiếu hụt hoặc lệch ranh giới câu."}
+{"row_idx": 647, "real_label": "PARTIAL", "reason": "Trượt ranh giới đoạn so với bản Hán."}
+{"row_idx": 648, "real_label": "PARTIAL", "reason": "Lệch ranh giới dịch."}
+{"row_idx": 649, "real_label": "PARTIAL", "reason": "Trượt ranh giới mệnh đề."}
+{"row_idx": 650, "real_label": "CLEAN", "reason": "Danh sách địa danh và tên đội khớp."}
+{"row_idx": 651, "real_label": "PARTIAL", "reason": "Trượt ranh giới câu dịch."}
+{"row_idx": 652, "real_label": "CLEAN", "reason": "Hán Việt khớp nhau về đội thuyền."}
+{"row_idx": 653, "real_label": "CLEAN", "reason": "Hai vế tương ứng chính xác."}
+{"row_idx": 654, "real_label": "CLEAN", "reason": "Nội dung dịch chuẩn xác."}
+{"row_idx": 655, "real_label": "PARTIAL", "reason": "Bị dính thêm phần câu tiếp theo."}
+{"row_idx": 656, "real_label": "PARTIAL", "reason": "Trượt ranh giới câu so với bản Hán."}
+{"row_idx": 657, "real_label": "CLEAN", "reason": "Thông tin quân số, kho tàng khớp nhau."}
+{"row_idx": 658, "real_label": "PARTIAL", "reason": "Lệch ranh giới câu giữa Hán và Việt."}
+{"row_idx": 659, "real_label": "CLEAN", "reason": "Nội dung tên thuyền và cơ khớp."}
+{"row_idx": 660, "real_label": "PARTIAL", "reason": "Trượt ranh giới câu do bản dịch gộp nhầm đoạn."}
+{"row_idx": 661, "real_label": "PARTIAL", "reason": "Lệch ranh giới câu Hán và Việt."}
+{"row_idx": 662, "real_label": "PARTIAL", "reason": "Trượt ranh giới câu, dịch dính các thuyền."}
+{"row_idx": 663, "real_label": "PARTIAL", "reason": "Lệch ranh giới câu, sai sót nhỏ tên đội."}
+{"row_idx": 664, "real_label": "PARTIAL", "reason": "Khớp lõi nhưng trượt ranh giới câu."}
+{"row_idx": 665, "real_label": "CLEAN", "reason": "Nội dung và ranh giới câu khớp nhau tốt."}
+{"row_idx": 666, "real_label": "CLEAN", "reason": "Dịch đúng và trọn vẹn ý về phủ Quảng Ngãi."}
+{"row_idx": 667, "real_label": "CLEAN", "reason": "Nội dung phủ Quy Nhơn khớp hoàn toàn."}
+{"row_idx": 668, "real_label": "CLEAN", "reason": "Phủ Phú Yên dịch đúng nội dung các thuyền."}
+{"row_idx": 669, "real_label": "PARTIAL", "reason": "Trượt ranh giới câu sang dòng kế tiếp."}
+{"row_idx": 670, "real_label": "PARTIAL", "reason": "Khớp ý danh sách thuyền nhưng lệch dòng."}
+{"row_idx": 671, "real_label": "PARTIAL", "reason": "Lệch ranh giới câu với phần trước và sau."}
+{"row_idx": 672, "real_label": "CLEAN", "reason": "Hai vế đối chiếu khớp ý và tên thuyền."}
+{"row_idx": 673, "real_label": "PARTIAL", "reason": "Thiếu sót hoặc lệch một phần tên thuyền."}
+{"row_idx": 674, "real_label": "PARTIAL", "reason": "Trượt ranh giới câu Hán Việt."}
+{"row_idx": 675, "real_label": "CLEAN", "reason": "Dịch trọn vẹn đội Kiên thủy và tạm binh."}
+{"row_idx": 676, "real_label": "PARTIAL", "reason": "Dính dòng, trượt ranh giới câu."}
+{"row_idx": 677, "real_label": "PARTIAL", "reason": "Khớp ý chức quan nhưng trượt ranh giới."}
+{"row_idx": 678, "real_label": "PARTIAL", "reason": "Lệch ranh giới câu danh sách thuyền."}
+{"row_idx": 679, "real_label": "PARTIAL", "reason": "Khớp ý cửa Mù U và đội Súng bộ."}
+{"row_idx": 680, "real_label": "CLEAN", "reason": "Dịch đúng trọn vẹn thông tin về thuyền Trạch và tạm binh."}
+{"row_idx": 681, "real_label": "CLEAN", "reason": "Nội dung Hán Việt khớp hoàn toàn về thuyền Tiền thuận."}
+{"row_idx": 682, "real_label": "CLEAN", "reason": "Khớp chính xác thông tin về Phiên vương trấn Thuận Thành."}
+{"row_idx": 683, "real_label": "CLEAN", "reason": "Dịch chính xác tên phủ Gia Định và các thuyền cơ sở."}
+{"row_idx": 684, "real_label": "CLEAN", "reason": "Khớp tên súng đao và số lượng thuyền."}
+{"row_idx": 685, "real_label": "CLEAN", "reason": "Dịch chuẩn xác đội Bình bộ và các thuyền."}
+{"row_idx": 686, "real_label": "CLEAN", "reason": "Khớp đội Súng bộ và các thuyền."}
+{"row_idx": 687, "real_label": "CLEAN", "reason": "Khớp đội Kiên thuỷ và các thuyền Tráng, Hữu hùng."}
+{"row_idx": 688, "real_label": "CLEAN", "reason": "Khớp đội Tân tiệp và nhiệm vụ giữ Côn Lôn."}
+{"row_idx": 689, "real_label": "CLEAN", "reason": "Khớp đội Hùng ngự và các thuyền Nhuệ."}
+{"row_idx": 690, "real_label": "CLEAN", "reason": "Khớp đội Tráng ngự, Long Cốt và thông tin thổ dân."}
+{"row_idx": 691, "real_label": "CLEAN", "reason": "Khớp chính xác chế độ đội trưởng và tiền gạo."}
+{"row_idx": 692, "real_label": "CLEAN", "reason": "Khớp dinh Phiên Trấn và các thuyền."}
+{"row_idx": 693, "real_label": "CLEAN", "reason": "Khớp thông tin quản thuyền của các chức quan."}
+{"row_idx": 694, "real_label": "CLEAN", "reason": "Khớp đội Tân nhừng và Thắng thuỷ."}
+{"row_idx": 695, "real_label": "CLEAN", "reason": "Khớp đội Tả Long và các thuyền Thanh."}
+{"row_idx": 696, "real_label": "CLEAN", "reason": "Khớp đội Tả tiệp và các thuyền Tráng."}
+{"row_idx": 697, "real_label": "CLEAN", "reason": "Khớp đội Hữu tiệp và xứ Đồng Tranh."}
+{"row_idx": 698, "real_label": "CLEAN", "reason": "Khớp đội Tiền tiệp, Hậu tiệp và xứ Cần Thơ."}
+{"row_idx": 699, "real_label": "CLEAN", "reason": "Khớp tổng số thuyền, nhân định và chế độ."}
+{"row_idx": 700, "real_label": "PARTIAL", "reason": "Lệch trật tự tên thuyền và chi tiết Hán Việt"}
+{"row_idx": 701, "real_label": "CLEAN", "reason": "Nội dung khớp chính xác đội An bộ và 5 thuyền"}
+{"row_idx": 702, "real_label": "CLEAN", "reason": "Dịch đủ đội Cường bộ và Minh bộ"}
+{"row_idx": 703, "real_label": "CLEAN", "reason": "Khớp trọn vẹn đội Tân thắng và số quân, miễn gạo"}
+{"row_idx": 704, "real_label": "PARTIAL", "reason": "OCR Hán văn sai lệch nhiều nhưng dịch bám sát"}
+{"row_idx": 705, "real_label": "PARTIAL", "reason": "Danh sách địa danh và thuyền có chỗ dịch thoáng"}
+{"row_idx": 706, "real_label": "CLEAN", "reason": "Khớp tên thuyền và số lượng tổng binh quản"}
+{"row_idx": 707, "real_label": "CLEAN", "reason": "Khớp các đội thuỷ thắng, hùng bộ"}
+{"row_idx": 708, "real_label": "CLEAN", "reason": "Dịch đúng quy định lĩnh lương kho nhà nước"}
+{"row_idx": 709, "real_label": "CLEAN", "reason": "Khớp phủ Thăng Hóa, Điện Bàn và kho Tân An"}
+{"row_idx": 710, "real_label": "CLEAN", "reason": "Khớp phủ Quảng Ngãi và các kho"}
+{"row_idx": 711, "real_label": "CLEAN", "reason": "Khớp các kho Quy Nhơn và Đạm Thuỷ"}
+{"row_idx": 712, "real_label": "CLEAN", "reason": "Khớp số người trên thuyền"}
+{"row_idx": 713, "real_label": "CLEAN", "reason": "Khớp chi tiết các kho và quân số"}
+{"row_idx": 714, "real_label": "CLEAN", "reason": "Khớp kho Gia Định và kết luận xứ Quảng Nam"}
+{"row_idx": 715, "real_label": "CLEAN", "reason": "Dịch đúng ý chính binh ít, lương phát rõ"}
+{"row_idx": 716, "real_label": "CLEAN", "reason": "Khớp ý tạm binh, thuộc binh"}
+{"row_idx": 717, "real_label": "PARTIAL", "reason": "Vế Hán và Việt lệch một số chi tiết định danh"}
+{"row_idx": 718, "real_label": "CLEAN", "reason": "Khớp nội dung quy phục và khai báo quân số"}
+{"row_idx": 719, "real_label": "CLEAN", "reason": "Dịch chuẩn xác công cuộc mở cõi phương Nam"}
+{"row_idx": 720, "real_label": "CLEAN", "reason": "Nội dung Hán và Việt tương ứng khớp nhau."}
+{"row_idx": 721, "real_label": "PARTIAL", "reason": "Vế Hán và Việt có sự lệch ranh giới số lượng thuyền."}
+{"row_idx": 722, "real_label": "CLEAN", "reason": "Dịch nghĩa và thông tin địa danh, thuyền ngựa khớp nhau."}
+{"row_idx": 723, "real_label": "CLEAN", "reason": "Số liệu quân số và chiến thuyền dịch chuẩn xác."}
+{"row_idx": 724, "real_label": "CLEAN", "reason": "Số liệu tạm binh và chiến thuyền khớp nhau."}
+{"row_idx": 725, "real_label": "CLEAN", "reason": "Thông tin thôn xã, dân số và thuế ruộng đúng nghĩa."}
+{"row_idx": 726, "real_label": "CLEAN", "reason": "Các nậu Canh Dương, Thiên Mụ, Hoàng Lạp khớp nghĩa."}
+{"row_idx": 727, "real_label": "CLEAN", "reason": "Thông tin nậu Ô Tất và thảo trường khớp nhau."}
+{"row_idx": 728, "real_label": "CLEAN", "reason": "Số đội, thuyền và nhân đinh cửa Tác Khái khớp nhau."}
+{"row_idx": 729, "real_label": "PARTIAL", "reason": "Trượt ranh giới các thủ sở và số liệu quân."}
+{"row_idx": 730, "real_label": "CLEAN", "reason": "Thủ Tuyên Uy, Bà Rịa, Mỗi Xoài tương ứng chính xác."}
+{"row_idx": 731, "real_label": "CLEAN", "reason": "Quân dinh Phiên Trấn, tinh binh và số người khớp nhau."}
+{"row_idx": 732, "real_label": "PARTIAL", "reason": "Dính dòng và trượt ranh giới số lượng thuyền."}
+{"row_idx": 733, "real_label": "PARTIAL", "reason": "Gộp chung thông tin tạm binh và huyện Tân Bình."}
+{"row_idx": 734, "real_label": "CLEAN", "reason": "Số thôn huyện Qui An và thuế ruộng khớp nghĩa."}
+{"row_idx": 735, "real_label": "CLEAN", "reason": "Thông tin Tam Lạch khớp chính xác."}
+{"row_idx": 736, "real_label": "CLEAN", "reason": "Thông tin 3 trại Bả Canh, Bà Lai, Rạch Kiến khớp nghĩa."}
+{"row_idx": 737, "real_label": "CLEAN", "reason": "Thủ cửa Soài Rạp và số liệu quân đội khớp nhau."}
+{"row_idx": 738, "real_label": "CLEAN", "reason": "Các cửa biển Đồng Tranh, Đại, Tiểu tương ứng đúng."}
+{"row_idx": 739, "real_label": "CLEAN", "reason": "Thủ Trường Đồn ở Mỹ Tho khớp nghĩa hoàn toàn."}
+{"row_idx": 740, "real_label": "PARTIAL", "reason": "Vế dịch và bản Hán lệch ranh giới câu nhẹ"}
+{"row_idx": 741, "real_label": "PARTIAL", "reason": "Đoạn dịch bị đảo trật tự và lệch nội dung"}
+{"row_idx": 742, "real_label": "PARTIAL", "reason": "Bản dịch thiếu sót một số địa danh chữ Hán"}
+{"row_idx": 743, "real_label": "CLEAN", "reason": "Hai vế khớp đúng trọn vẹn số liệu và nghĩa"}
+{"row_idx": 744, "real_label": "CLEAN", "reason": "Hai vế tương ứng chính xác số liệu chiến thuyền"}
+{"row_idx": 745, "real_label": "CLEAN", "reason": "Các thủ ngự dịch đúng tên và cấu trúc"}
+{"row_idx": 746, "real_label": "CLEAN", "reason": "Nội dung quân số chiến thuyền khớp hoàn toàn"}
+{"row_idx": 747, "real_label": "CLEAN", "reason": "Nội dung dịch chuẩn xác thủ ngự cửa biển"}
+{"row_idx": 748, "real_label": "PARTIAL", "reason": "Trượt ranh giới câu giữa các cửa biển"}
+{"row_idx": 749, "real_label": "PARTIAL", "reason": "Dịch ý đúng nhưng bị lệch dòng ghép"}
+{"row_idx": 750, "real_label": "PARTIAL", "reason": "Vế Hán chứa nhiều lỗi OCR, dịch bám sát ý"}
+{"row_idx": 751, "real_label": "CLEAN", "reason": "Các thủ ngự miền Hậu Giang dịch đúng"}
+{"row_idx": 752, "real_label": "PARTIAL", "reason": "Vế dịch bị lệch nội dung so với chữ Hán"}
+{"row_idx": 753, "real_label": "CLEAN", "reason": "Ý nghĩa dịch tương đương bản Hán cổ"}
+{"row_idx": 754, "real_label": "CLEAN", "reason": "Dịch trọn vẹn ý nghĩa đoạn thế tộc"}
+{"row_idx": 755, "real_label": "CLEAN", "reason": "Dịch đúng câu tục ngữ"}
+{"row_idx": 756, "real_label": "CLEAN", "reason": "Dịch đúng ý nghĩa con em nhà quan"}
+{"row_idx": 757, "real_label": "CLEAN", "reason": "Dịch chính xác mốc thời gian Cảnh Hưng"}
+{"row_idx": 758, "real_label": "CLEAN", "reason": "Khớp số liệu tổng dân số và binh lính"}
+{"row_idx": 759, "real_label": "CLEAN", "reason": "Khớp số liệu dân số phủ Thăng Hoa hoàn toàn"}
+{"row_idx": 760, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn số liệu dân phủ Điện Bàn"}
+{"row_idx": 761, "real_label": "CLEAN", "reason": "Hai vế khớp chính xác các thành phần trừ và số dân"}
+{"row_idx": 762, "real_label": "CLEAN", "reason": "Khớp nghĩa hoàn toàn về các loại dân và chế độ lính"}
+{"row_idx": 763, "real_label": "PARTIAL", "reason": "Bản dịch nhầm số 30 thành 38 cơ đội"}
+{"row_idx": 764, "real_label": "CLEAN", "reason": "Dịch đúng các cơ, đội và số thuyền tương ứng"}
+{"row_idx": 765, "real_label": "CLEAN", "reason": "Khớp chính xác các dinh, số thuyền và đội quân"}
+{"row_idx": 766, "real_label": "CLEAN", "reason": "Dịch đúng tổng số thuyền và các loại dân không tính"}
+{"row_idx": 767, "real_label": "CLEAN", "reason": "Khớp chính xác số liệu dân phủ Quảng Ngãi và các loại trừ"}
+{"row_idx": 768, "real_label": "CLEAN", "reason": "Dịch đúng tổng số thực chịu lính và số cơ đội"}
+{"row_idx": 769, "real_label": "CLEAN", "reason": "Khớp các loại đội bộ, súng và thuyền"}
+{"row_idx": 770, "real_label": "CLEAN", "reason": "Khớp số người mỗi thuyền, tổng số thuyền và dân phải thế"}
+{"row_idx": 771, "real_label": "CLEAN", "reason": "Khớp các khoản ngụ lộc dư, lính kho và nhiêu phu"}
+{"row_idx": 772, "real_label": "CLEAN", "reason": "Khớp số liệu phủ Quy Nhơn và các thành phần trừ"}
+{"row_idx": 773, "real_label": "CLEAN", "reason": "Khớp chính xác số dân thực chịu lính của phủ"}
+{"row_idx": 774, "real_label": "CLEAN", "reason": "Dịch đúng các cơ đội Nhuệ thủy, Phụ thủy, Thuộc kiên"}
+{"row_idx": 775, "real_label": "CLEAN", "reason": "Khớp số thuyền và số người mỗi thuyền của dinh Quảng Nam"}
+{"row_idx": 776, "real_label": "CLEAN", "reason": "Khớp tổng số quân, số thuyền và dân dư"}
+{"row_idx": 777, "real_label": "CLEAN", "reason": "Dịch đúng tổng số dân phủ Phú Yên"}
+{"row_idx": 778, "real_label": "CLEAN", "reason": "Khớp số trừ nội phủ và dân bản phủ thực chịu lính"}
+{"row_idx": 779, "real_label": "CLEAN", "reason": "Dịch đúng số cơ đội, Phụ thủy và Nội thủy"}
+{"row_idx": 780, "real_label": "CLEAN", "reason": "Hai vế phản ánh số liệu dân số và lính phù hợp."}
+{"row_idx": 781, "real_label": "PARTIAL", "reason": "Trượt ranh giới địa danh và nội dung tâu bày."}
+{"row_idx": 782, "real_label": "CLEAN", "reason": "Nội dung bàn về việc coi trọng dân đúng trọn vẹn."}
+{"row_idx": 783, "real_label": "PARTIAL", "reason": "Bản Việt dịch ý thoáng, có chênh lệch mệnh đề nhỏ."}
+{"row_idx": 784, "real_label": "CLEAN", "reason": "Nội dung nói về việc cấp lính, nuôi voi, nộp án khớp nhau."}
+{"row_idx": 785, "real_label": "PARTIAL", "reason": "Ý nghĩa tương đối nhưng cấu trúc câu dịch thoát."}
+{"row_idx": 786, "real_label": "PARTIAL", "reason": "Danh sách các khoản thu bị dính lệch ranh giới câu kế tiếp."}
+{"row_idx": 787, "real_label": "PARTIAL", "reason": "Các lệnh và ty sở bị trượt ranh giới dịch."}
+{"row_idx": 788, "real_label": "CLEAN", "reason": "Câu thành ngữ nghèo khổ thất nghiệp dịch chính xác."}
+{"row_idx": 789, "real_label": "CLEAN", "reason": "Nội dung lòng dân dao động và 4 điều tâu khớp nhau."}
+{"row_idx": 790, "real_label": "CLEAN", "reason": "Điều 1 về phủ huyện gần dân dịch chuẩn xác."}
+{"row_idx": 791, "real_label": "PARTIAL", "reason": "Trượt ranh giới ý nghĩa giữa quan huyện và dân chịu lệnh."}
+{"row_idx": 792, "real_label": "PARTIAL", "reason": "Các khoản thuế và điều 2 bị dính chèn lẫn nhau."}
+{"row_idx": 793, "real_label": "CLEAN", "reason": "Xin định cấp lộc thường dịch đúng nghĩa."}
+{"row_idx": 794, "real_label": "CLEAN", "reason": "Điều 3 về các hạng dân lậu khớp hoàn toàn."}
+{"row_idx": 795, "real_label": "CLEAN", "reason": "Ý thu thuế và sợ hãi trộm cướp dịch trọn vẹn."}
+{"row_idx": 796, "real_label": "CLEAN", "reason": "Miễn thuế cho dân cùng khốn khớp nghĩa."}
+{"row_idx": 797, "real_label": "CLEAN", "reason": "Điều 4 bàn về dân yên hay động dịch chuẩn xác."}
+{"row_idx": 798, "real_label": "CLEAN", "reason": "Nội dung đi săn bắn rừng núi nhiễu dân khớp nhau."}
+{"row_idx": 799, "real_label": "CLEAN", "reason": "Xin giấy tờ bằng tích trình quan địa phương khớp trọn."}
+{"row_idx": 800, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn, nội dung tương ứng chính xác."}
+{"row_idx": 801, "real_label": "CLEAN", "reason": "Nội dung chữ Hán và tiếng Việt khớp nhau hoàn toàn."}
+{"row_idx": 802, "real_label": "CLEAN", "reason": "Dịch đúng và đủ ý nghĩa của câu chữ Hán."}
+{"row_idx": 803, "real_label": "CLEAN", "reason": "Nội dung câu đối chiếu chính xác, không bị lệch ranh giới."}
+{"row_idx": 804, "real_label": "CLEAN", "reason": "Dịch chuẩn xác các chi tiết về sự việc năm Bính Thân."}
+{"row_idx": 805, "real_label": "PARTIAL", "reason": "Bản Việt bị đảo lộn thứ tự địa danh so với chữ Hán."}
+{"row_idx": 806, "real_label": "PARTIAL", "reason": "Các số liệu địa danh bị trượt so với dòng gốc Hán."}
+{"row_idx": 807, "real_label": "CLEAN", "reason": "Khớp trọn vẹn số liệu Nam Bố Chính và tổng cộng."}
+{"row_idx": 808, "real_label": "CLEAN", "reason": "Hai vế tương ứng chính xác về nghĩa."}
+{"row_idx": 809, "real_label": "CLEAN", "reason": "Dịch đúng danh sách các huyện và lệ cấp lính."}
+{"row_idx": 810, "real_label": "CLEAN", "reason": "Nội dung quy định số người cấp lính khớp hoàn toàn."}
+{"row_idx": 811, "real_label": "CLEAN", "reason": "Dịch đúng chi tiết nộp tiền thay cho số người không đủ."}
+{"row_idx": 812, "real_label": "CLEAN", "reason": "Khớp chính xác nội dung về mua vật liệu và miễn lệ."}
+{"row_idx": 813, "real_label": "CLEAN", "reason": "Dịch đúng quy định phiên làm việc và nộp tiền thay."}
+{"row_idx": 814, "real_label": "CLEAN", "reason": "Nội dung đối chiếu chính xác hoàn toàn."}
+{"row_idx": 815, "real_label": "CLEAN", "reason": "Dịch chuẩn xác mốc thời gian và số liệu tiền tàu voi ngựa."}
+{"row_idx": 816, "real_label": "CLEAN", "reason": "Khớp trọn vẹn ý nghĩa các con số tiền bạc."}
+{"row_idx": 817, "real_label": "CLEAN", "reason": "Dịch đúng nội dung cấp nhiêu phu và nộp kho."}
+{"row_idx": 818, "real_label": "CLEAN", "reason": "Khớp chính xác các chi tiết về năm Kỷ Sửu và số nhiêu phu."}
+{"row_idx": 819, "real_label": "CLEAN", "reason": "Dịch đúng các vế về thuyền Tả thủy và số tiền sưu."}
+{"row_idx": 820, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn nội dung của nhau."}
+{"row_idx": 821, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn nội dung của nhau."}
+{"row_idx": 822, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn nội dung của nhau."}
+{"row_idx": 823, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn nội dung của nhau."}
+{"row_idx": 824, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn nội dung của nhau."}
+{"row_idx": 825, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn nội dung của nhau."}
+{"row_idx": 826, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn nội dung của nhau."}
+{"row_idx": 827, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn nội dung của nhau."}
+{"row_idx": 828, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn nội dung của nhau."}
+{"row_idx": 829, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn nội dung của nhau."}
+{"row_idx": 830, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn nội dung của nhau."}
+{"row_idx": 831, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn nội dung của nhau."}
+{"row_idx": 832, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn nội dung của nhau."}
+{"row_idx": 833, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn nội dung của nhau."}
+{"row_idx": 834, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn nội dung của nhau."}
+{"row_idx": 835, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn nội dung của nhau."}
+{"row_idx": 836, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn nội dung của nhau."}
+{"row_idx": 837, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn nội dung của nhau."}
+{"row_idx": 838, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn nội dung của nhau."}
+{"row_idx": 839, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn nội dung của nhau."}
+{"row_idx": 840, "real_label": "CLEAN", "reason": "Hai vế dịch đúng nội dung lịch sử."}
+{"row_idx": 841, "real_label": "CLEAN", "reason": "Bản dịch khớp nghĩa phần Cư Trinh."}
+{"row_idx": 842, "real_label": "CLEAN", "reason": "Khớp nghĩa mười bài thơ vịnh Hà Tiên."}
+{"row_idx": 843, "real_label": "CLEAN", "reason": "Khớp câu thơ chữ Hán và bản dịch."}
+{"row_idx": 844, "real_label": "CLEAN", "reason": "Khớp nghĩa thơ ca song ngữ."}
+{"row_idx": 845, "real_label": "CLEAN", "reason": "Khớp nghĩa thơ ca song ngữ."}
+{"row_idx": 846, "real_label": "CLEAN", "reason": "Khớp bài thơ thứ hai Bình sơn."}
+{"row_idx": 847, "real_label": "CLEAN", "reason": "Khớp nội dung thơ chữ Hán và Việt."}
+{"row_idx": 848, "real_label": "CLEAN", "reason": "Khớp nội dung thơ chữ Hán và Việt."}
+{"row_idx": 849, "real_label": "CLEAN", "reason": "Khớp nghĩa thơ ca song ngữ."}
+{"row_idx": 850, "real_label": "CLEAN", "reason": "Khớp nghĩa thơ ca song ngữ."}
+{"row_idx": 851, "real_label": "CLEAN", "reason": "Khớp bài thơ thứ tư Giang thành."}
+{"row_idx": 852, "real_label": "CLEAN", "reason": "Khớp nội dung thơ chữ Hán và Việt."}
+{"row_idx": 853, "real_label": "CLEAN", "reason": "Khớp bài thơ thứ năm Thạch động."}
+{"row_idx": 854, "real_label": "CLEAN", "reason": "Khớp nội dung thơ chữ Hán và Việt."}
+{"row_idx": 855, "real_label": "CLEAN", "reason": "Khớp nội dung thơ chữ Hán và Việt."}
+{"row_idx": 856, "real_label": "CLEAN", "reason": "Khớp bài thơ thứ sáu Châu nham."}
+{"row_idx": 857, "real_label": "CLEAN", "reason": "Khớp nội dung thơ chữ Hán và Việt."}
+{"row_idx": 858, "real_label": "CLEAN", "reason": "Khớp nội dung thơ chữ Hán và Việt."}
+{"row_idx": 859, "real_label": "CLEAN", "reason": "Khớp bài thơ thứ bảy Đông hồ."}
+{"row_idx": 860, "real_label": "CLEAN", "reason": "Hai vế dịch đúng nghĩa và khớp ranh giới câu."}
+{"row_idx": 861, "real_label": "CLEAN", "reason": "Bản dịch tương ứng sát với nghĩa chữ Hán."}
+{"row_idx": 862, "real_label": "PARTIAL", "reason": "Nội dung có liên quan nhưng ranh giới câu dịch bị lệch."}
+{"row_idx": 863, "real_label": "PARTIAL", "reason": "Bản dịch dài và lệch ranh giới so với câu gốc."}
+{"row_idx": 864, "real_label": "MISMATCH", "reason": "Đoạn Hán và Việt bị lệch nội dung hoàn toàn."}
+{"row_idx": 865, "real_label": "MISMATCH", "reason": "Nội dung câu Hán và Việt không tương ứng nhau."}
+{"row_idx": 866, "real_label": "MISMATCH", "reason": "Nội dung chữ Hán và tiếng Việt bị lệch."}
+{"row_idx": 867, "real_label": "PARTIAL", "reason": "Khớp một phần ý nhưng ranh giới câu lộn xộn."}
+{"row_idx": 868, "real_label": "PARTIAL", "reason": "Ý nghĩa có liên quan tới chú thích nhưng dịch thoáng."}
+{"row_idx": 869, "real_label": "CLEAN", "reason": "Các câu thơ dịch khớp khá sát nghĩa chữ Hán."}
+{"row_idx": 870, "real_label": "CLEAN", "reason": "Vế câu ngắn được dịch đúng nghĩa."}
+{"row_idx": 871, "real_label": "CLEAN", "reason": "Dịch đúng ý thơ tả cảnh rồng múa hạc bay."}
+{"row_idx": 872, "real_label": "PARTIAL", "reason": "Nội dung tương đồng nhưng câu chữ dịch khá lộn xộn."}
+{"row_idx": 873, "real_label": "PARTIAL", "reason": "Ý tứ có khớp phần cuối nhưng cấu trúc bị lệch."}
+{"row_idx": 874, "real_label": "PARTIAL", "reason": "Khớp ý thơ vịnh tứ thú nhưng ranh giới bị lệch."}
+{"row_idx": 875, "real_label": "PARTIAL", "reason": "Bản dịch gộp nhiều ý của phần văn xuôi và thơ."}
+{"row_idx": 876, "real_label": "PARTIAL", "reason": "Ý thơ có liên quan nhưng dịch khá tự do."}
+{"row_idx": 877, "real_label": "CLEAN", "reason": "Cặp câu thơ tả cảnh hoàng hôn khớp nhau."}
+{"row_idx": 878, "real_label": "PARTIAL", "reason": "Nội dung bám sát một phần, bị pha tạp OCR."}
+{"row_idx": 879, "real_label": "CLEAN", "reason": "Câu thơ dịch đúng ý sách kinh treo sừng trâu."}
+{"row_idx": 880, "real_label": "CLEAN", "reason": "Hai vế thơ chữ Hán và dịch nghĩa khớp chính xác."}
+{"row_idx": 881, "real_label": "PARTIAL", "reason": "Bản dịch thơ chữ Hán thơ cổ có phần dịch thoát ý lệch ranh giới."}
+{"row_idx": 882, "real_label": "PARTIAL", "reason": "Ý thơ chữ Hán và bản dịch Việt tương đối nhưng ranh giới hơi chệch."}
+{"row_idx": 883, "real_label": "PARTIAL", "reason": "Văn bản chữ Hán OCR lỗi nhiều, bản dịch cố gắng bám sát nhưng lệch."}
+{"row_idx": 884, "real_label": "CLEAN", "reason": "Nội dung hai vế tương ứng khá tốt về mặt ý nghĩa thơ."}
+{"row_idx": 885, "real_label": "CLEAN", "reason": "Ý nghĩa hai bên tương đương, dịch chuẩn xác."}
+{"row_idx": 886, "real_label": "CLEAN", "reason": "Dịch đúng ý nghĩa câu thơ uống rượu đêm."}
+{"row_idx": 887, "real_label": "PARTIAL", "reason": "Chữ Hán OCR lỗi nặng, bản dịch cố gắng bám sát nhưng có đoạn chệch."}
+{"row_idx": 888, "real_label": "CLEAN", "reason": "Hai vế dịch tương đối trọn vẹn ý thơ."}
+{"row_idx": 889, "real_label": "CLEAN", "reason": "Nội dung dịch nghĩa sát với câu chữ Hán."}
+{"row_idx": 890, "real_label": "MISMATCH", "reason": "Bản dịch xuất hiện ký tự lạ và sai lệch hẳn nội dung."}
+{"row_idx": 891, "real_label": "PARTIAL", "reason": "Phần tự sự chữ Hán và bản dịch tiếng Việt có độ chênh lệch."}
+{"row_idx": 892, "real_label": "CLEAN", "reason": "Nội dung câu đối ứng thời gian khá khớp."}
+{"row_idx": 893, "real_label": "CLEAN", "reason": "Ý miêu tả sen tàn liễu gãy khớp với chữ Hán."}
+{"row_idx": 894, "real_label": "CLEAN", "reason": "Dịch nghĩa sát câu chữ Hán về cảnh vật."}
+{"row_idx": 895, "real_label": "CLEAN", "reason": "Hai vế dịch đúng ý nghĩa miêu tả."}
+{"row_idx": 896, "real_label": "CLEAN", "reason": "Dịch chuẩn xác mệnh đề áo tay giấy tờ."}
+{"row_idx": 897, "real_label": "CLEAN", "reason": "Vế câu dịch tương ứng trọn vẹn."}
+{"row_idx": 898, "real_label": "PARTIAL", "reason": "Văn bản Hán OCR dài phức tạp, bản dịch bị ngắt quãng ý."}
+{"row_idx": 899, "real_label": "CLEAN", "reason": "Hai vế đối chiếu ý nghĩa khá sát."}
+{"row_idx": 900, "real_label": "CLEAN", "reason": "Hai vế tương ứng chính xác về nghĩa."}
+{"row_idx": 901, "real_label": "CLEAN", "reason": "Hai vế tương ứng chính xác về nghĩa."}
+{"row_idx": 902, "real_label": "CLEAN", "reason": "Hai vế tương ứng chính xác về nghĩa."}
+{"row_idx": 903, "real_label": "CLEAN", "reason": "Hai vế tương ứng chính xác về nghĩa."}
+{"row_idx": 904, "real_label": "CLEAN", "reason": "Hai vế tương ứng chính xác về nghĩa."}
+{"row_idx": 905, "real_label": "CLEAN", "reason": "Hai vế tương ứng chính xác về nghĩa."}
+{"row_idx": 906, "real_label": "CLEAN", "reason": "Bản dịch bám sát nội dung Hán văn."}
+{"row_idx": 907, "real_label": "CLEAN", "reason": "Bản dịch bám sát nội dung Hán văn."}
+{"row_idx": 908, "real_label": "CLEAN", "reason": "Bản dịch bám sát nội dung Hán văn."}
+{"row_idx": 909, "real_label": "CLEAN", "reason": "Bản dịch bám sát nội dung Hán văn."}
+{"row_idx": 910, "real_label": "CLEAN", "reason": "Bản dịch bám sát nội dung Hán văn."}
+{"row_idx": 911, "real_label": "CLEAN", "reason": "Bản dịch bám sát nội dung Hán văn."}
+{"row_idx": 912, "real_label": "CLEAN", "reason": "Bản dịch bám sát nội dung Hán văn."}
+{"row_idx": 913, "real_label": "CLEAN", "reason": "Bản dịch bám sát nội dung Hán văn."}
+{"row_idx": 914, "real_label": "CLEAN", "reason": "Bản dịch bám sát nội dung Hán văn."}
+{"row_idx": 915, "real_label": "CLEAN", "reason": "Bản dịch bám sát nội dung Hán văn."}
+{"row_idx": 916, "real_label": "CLEAN", "reason": "Bản dịch bám sát nội dung Hán văn."}
+{"row_idx": 917, "real_label": "CLEAN", "reason": "Bản dịch bám sát nội dung Hán văn."}
+{"row_idx": 918, "real_label": "CLEAN", "reason": "Bản dịch bám sát nội dung Hán văn."}
+{"row_idx": 919, "real_label": "CLEAN", "reason": "Bản dịch bám sát nội dung Hán văn."}
+{"row_idx": 920, "real_label": "CLEAN", "reason": "Hai vế dịch đúng nghĩa và tương ứng."}
+{"row_idx": 921, "real_label": "CLEAN", "reason": "Hai vế dịch đúng nghĩa và tương ứng."}
+{"row_idx": 922, "real_label": "CLEAN", "reason": "Hai vế dịch đúng nghĩa và tương ứng."}
+{"row_idx": 923, "real_label": "CLEAN", "reason": "Hai vế dịch đúng nghĩa và tương ứng."}
+{"row_idx": 924, "real_label": "CLEAN", "reason": "Hai vế dịch đúng nghĩa và tương ứng."}
+{"row_idx": 925, "real_label": "CLEAN", "reason": "Hai vế dịch đúng nghĩa và tương ứng."}
+{"row_idx": 926, "real_label": "CLEAN", "reason": "Hai vế dịch đúng nghĩa và tương ứng."}
+{"row_idx": 927, "real_label": "CLEAN", "reason": "Hai vế dịch đúng nghĩa và tương ứng."}
+{"row_idx": 928, "real_label": "CLEAN", "reason": "Hai vế dịch đúng nghĩa và tương ứng."}
+{"row_idx": 929, "real_label": "CLEAN", "reason": "Hai vế dịch đúng nghĩa và tương ứng."}
+{"row_idx": 930, "real_label": "CLEAN", "reason": "Hai vế dịch đúng nghĩa và tương ứng."}
+{"row_idx": 931, "real_label": "CLEAN", "reason": "Hai vế dịch đúng nghĩa và tương ứng."}
+{"row_idx": 932, "real_label": "CLEAN", "reason": "Hai vế dịch đúng nghĩa và tương ứng."}
+{"row_idx": 933, "real_label": "CLEAN", "reason": "Hai vế dịch đúng nghĩa và tương ứng."}
+{"row_idx": 934, "real_label": "CLEAN", "reason": "Hai vế dịch đúng nghĩa và tương ứng."}
+{"row_idx": 935, "real_label": "CLEAN", "reason": "Hai vế dịch đúng nghĩa và tương ứng."}
+{"row_idx": 936, "real_label": "CLEAN", "reason": "Hai vế dịch đúng nghĩa và tương ứng."}
+{"row_idx": 937, "real_label": "CLEAN", "reason": "Hai vế dịch đúng nghĩa và tương ứng."}
+{"row_idx": 938, "real_label": "CLEAN", "reason": "Hai vế dịch đúng nghĩa và tương ứng."}
+{"row_idx": 939, "real_label": "CLEAN", "reason": "Hai vế dịch đúng nghĩa và tương ứng."}
+{"row_idx": 940, "real_label": "PARTIAL", "reason": "Nội dung vế dịch bị lệch nghĩa so với chữ Hán"}
+{"row_idx": 941, "real_label": "CLEAN", "reason": "Bản dịch khớp tương đối với văn bản gốc"}
+{"row_idx": 942, "real_label": "CLEAN", "reason": "Dịch sát nghĩa và đúng ranh giới"}
+{"row_idx": 943, "real_label": "CLEAN", "reason": "Ý nghĩa hai vế tương ứng tốt"}
+{"row_idx": 944, "real_label": "CLEAN", "reason": "Dịch đúng nghĩa cơ bản của câu"}
+{"row_idx": 945, "real_label": "CLEAN", "reason": "Dịch thoát ý chính xác nội dung so sánh"}
+{"row_idx": 946, "real_label": "CLEAN", "reason": "Bản dịch bám sát ý văn bản"}
+{"row_idx": 947, "real_label": "CLEAN", "reason": "Khớp trọn vẹn ngữ nghĩa hai vế"}
+{"row_idx": 948, "real_label": "PARTIAL", "reason": "Có đoạn dịch lướt và lệch đôi chút"}
+{"row_idx": 949, "real_label": "CLEAN", "reason": "Khớp đúng địa danh và người dịch"}
+{"row_idx": 950, "real_label": "CLEAN", "reason": "Dịch chuẩn xác từng vế câu"}
+{"row_idx": 951, "real_label": "CLEAN", "reason": "Khớp nghĩa các thời kỳ thơ ca"}
+{"row_idx": 952, "real_label": "CLEAN", "reason": "Liệt kê và dịch đúng cấu trúc"}
+{"row_idx": 953, "real_label": "CLEAN", "reason": "Dịch trọn vẹn phần kết luận"}
+{"row_idx": 954, "real_label": "PARTIAL", "reason": "Bản dịch bị cụt ý ở cuối câu"}
+{"row_idx": 955, "real_label": "CLEAN", "reason": "Dịch đúng ý nghĩa văn bản"}
+{"row_idx": 956, "real_label": "CLEAN", "reason": "Bản dịch bám sát văn bản khá tốt"}
+{"row_idx": 957, "real_label": "CLEAN", "reason": "Dịch đúng ngữ cảnh bận việc quân"}
+{"row_idx": 958, "real_label": "CLEAN", "reason": "Dịch thoát ý mạch lạc"}
+{"row_idx": 959, "real_label": "CLEAN", "reason": "Dịch đúng lời gửi gắm cuối bài"}
+{"row_idx": 960, "real_label": "CLEAN", "reason": "Hai vế Hán và Việt dịch khớp đúng nội dung"}
+{"row_idx": 961, "real_label": "PARTIAL", "reason": "Trượt ranh giới nội dung câu chữ Hán và Việt"}
+{"row_idx": 962, "real_label": "PARTIAL", "reason": "Nội dung dịch bị lệch dòng so với bản Hán"}
+{"row_idx": 963, "real_label": "PARTIAL", "reason": "Ranh giới câu dịch và bản gốc chưa khớp hoàn toàn"}
+{"row_idx": 964, "real_label": "CLEAN", "reason": "Nội dung hai vế tương ứng chính xác"}
+{"row_idx": 965, "real_label": "CLEAN", "reason": "Bản dịch nghĩa sát và khớp ranh giới câu"}
+{"row_idx": 966, "real_label": "PARTIAL", "reason": "Ý nghĩa tương đối khớp nhưng lệch ranh giới đoạn"}
+{"row_idx": 967, "real_label": "PARTIAL", "reason": "Có sự lệch nhẹ về câu chữ giữa Hán và Việt"}
+{"row_idx": 968, "real_label": "PARTIAL", "reason": "Vế câu dịch và bản gốc bị trượt ranh giới"}
+{"row_idx": 969, "real_label": "PARTIAL", "reason": "Nội dung dịch bị lệch câu so với chữ Hán"}
+{"row_idx": 970, "real_label": "CLEAN", "reason": "Khớp đúng ý nghĩa ngắn gọn của câu"}
+{"row_idx": 971, "real_label": "CLEAN", "reason": "Phiên âm và dịch nghĩa tên tước hiệu Xiêm La"}
+{"row_idx": 972, "real_label": "CLEAN", "reason": "Hai vế tương ứng trọn vẹn về nghĩa"}
+{"row_idx": 973, "real_label": "CLEAN", "reason": "Bản dịch thể hiện đúng văn phong ngoại giao"}
+{"row_idx": 974, "real_label": "PARTIAL", "reason": "Bản dịch bị ngắt dòng hơi lệch so với bản gốc"}
+{"row_idx": 975, "real_label": "CLEAN", "reason": "Phần phiên âm tên chức sắc và dịch nghĩa tương đối khớp"}
+{"row_idx": 976, "real_label": "CLEAN", "reason": "Các danh từ phiên âm và vế câu dịch khớp nhau"}
+{"row_idx": 977, "real_label": "CLEAN", "reason": "Nội dung dịch rõ nghĩa và đúng bản gốc"}
+{"row_idx": 978, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn ý của nhau"}
+{"row_idx": 979, "real_label": "CLEAN", "reason": "Bản dịch chính xác nội dung buôn bán giao thương"}
+{"row_idx": 989, "real_label": "MISMATCH", "reason": "Khuyết một vế (MISSING)"}
+{"row_idx": 980, "real_label": "PARTIAL", "reason": "Lệch ranh giới câu nhẹ với dòng lân cận"}
+{"row_idx": 981, "real_label": "PARTIAL", "reason": "Lệch ranh giới câu giữa chữ Hán và Việt"}
+{"row_idx": 982, "real_label": "CLEAN", "reason": "Nội dung Hán và Việt hoàn toàn khớp nhau"}
+{"row_idx": 983, "real_label": "PARTIAL", "reason": "Trượt ranh giới ý so với bản gốc Hán"}
+{"row_idx": 984, "real_label": "PARTIAL", "reason": "Vế câu dịch bị lệch dòng so với chữ Hán"}
+{"row_idx": 985, "real_label": "CLEAN", "reason": "Dịch trọn vẹn, đúng nội dung"}
+{"row_idx": 986, "real_label": "CLEAN", "reason": "Khớp ý nghĩa và ranh giới câu"}
+{"row_idx": 987, "real_label": "CLEAN", "reason": "Đúng trọn vẹn ngữ nghĩa hai vế"}
+{"row_idx": 988, "real_label": "CLEAN", "reason": "Bản dịch tương ứng chính xác bản Hán"}
+{"row_idx": 990, "real_label": "CLEAN", "reason": "Khớp trọn vẹn câu nói của Mạnh Tử"}
+{"row_idx": 991, "real_label": "CLEAN", "reason": "Nội dung dịch chuẩn xác"}
+{"row_idx": 992, "real_label": "CLEAN", "reason": "Đúng nghĩa câu triết lý"}
+{"row_idx": 993, "real_label": "PARTIAL", "reason": "Ý nghĩa lõi khớp nhưng lệch ranh giới đoạn dài"}
+{"row_idx": 994, "real_label": "CLEAN", "reason": "Khớp nghĩa và ranh giới câu"}
+{"row_idx": 995, "real_label": "CLEAN", "reason": "Dịch đúng các danh từ riêng và sự việc"}
+{"row_idx": 996, "real_label": "CLEAN", "reason": "Hai vế khớp chính xác ý nghĩa"}
+{"row_idx": 997, "real_label": "CLEAN", "reason": "Nội dung dài nhưng gióng hàng chính xác"}
+{"row_idx": 998, "real_label": "CLEAN", "reason": "Bản dịch bám sát văn bản Hán"}
+{"row_idx": 999, "real_label": "CLEAN", "reason": "Đúng trọn vẹn ý kết luận sự việc"}
+{"row_idx": 1000, "real_label": "CLEAN", "reason": "Hai vế dịch tương ứng chính xác về nội dung."}
+{"row_idx": 1001, "real_label": "PARTIAL", "reason": "Trượt ranh giới vế câu sang câu kế cận."}
+{"row_idx": 1002, "real_label": "PARTIAL", "reason": "Ranh giới câu dịch bị lệch nhẹ so với bản Hán."}
+{"row_idx": 1003, "real_label": "CLEAN", "reason": "Nội dung và ranh giới câu khớp đúng."}
+{"row_idx": 1004, "real_label": "CLEAN", "reason": "Dịch trọn vẹn ý nghĩa của đoạn chữ Hán."}
+{"row_idx": 1005, "real_label": "CLEAN", "reason": "Bản dịch khớp chính xác ý nghĩa."}
+{"row_idx": 1006, "real_label": "CLEAN", "reason": "Các điển tích và ý nghĩa được dịch đúng."}
+{"row_idx": 1007, "real_label": "CLEAN", "reason": "Vế Hán và Việt tương ứng trọn vẹn."}
+{"row_idx": 1008, "real_label": "CLEAN", "reason": "Nội dung dịch nghĩa chính xác."}
+{"row_idx": 1009, "real_label": "CLEAN", "reason": "Khớp nghĩa hoàn toàn."}
+{"row_idx": 1010, "real_label": "CLEAN", "reason": "Dịch đúng các chi tiết năm và nhân vật."}
+{"row_idx": 1011, "real_label": "CLEAN", "reason": "Nội dung và số liệu khớp nhau tốt."}
+{"row_idx": 1012, "real_label": "PARTIAL", "reason": "Danh mục vật phẩm bạc dịch có phần lệch dài dòng."}
+{"row_idx": 1013, "real_label": "PARTIAL", "reason": "Danh sách đồ vật dịch bị xáo trộn ranh giới."}
+{"row_idx": 1014, "real_label": "CLEAN", "reason": "Khớp nghĩa phần tổng kết đoạn."}
+{"row_idx": 1015, "real_label": "CLEAN", "reason": "Dịch đúng thông tin sự việc và số liệu."}
+{"row_idx": 1016, "real_label": "CLEAN", "reason": "Khớp nội dung chi tiết đồ vật và kết luận."}
+{"row_idx": 1017, "real_label": "CLEAN", "reason": "Tổng kết số liệu chính xác."}
+{"row_idx": 1018, "real_label": "CLEAN", "reason": "Sự kiện và nhân vật dịch đúng."}
+{"row_idx": 1019, "real_label": "CLEAN", "reason": "Nội dung câu đầu tương ứng."}
+{"row_idx": 1020, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn nghĩa cho nhau"}
+{"row_idx": 1021, "real_label": "PARTIAL", "reason": "Trượt ranh giới câu, dịch lấn sang đoạn khác"}
+{"row_idx": 1022, "real_label": "PARTIAL", "reason": "Nội dung khớp lõi nhưng lệch ranh giới câu"}
+{"row_idx": 1023, "real_label": "PARTIAL", "reason": "Vế dịch có sự trượt ranh giới và đảo ý"}
+{"row_idx": 1024, "real_label": "PARTIAL", "reason": "Trượt ranh giới câu do OCR phức tạp"}
+{"row_idx": 1025, "real_label": "PARTIAL", "reason": "Khớp nghĩa cơ bản nhưng lệch câu rõ rệt"}
+{"row_idx": 1026, "real_label": "PARTIAL", "reason": "Vế dịch bị lệch ranh giới với câu gốc"}
+{"row_idx": 1027, "real_label": "PARTIAL", "reason": "Nội dung tương đối nhưng lệch biên giới dòng"}
+{"row_idx": 1028, "real_label": "PARTIAL", "reason": "Dịch lệch dòng và trượt ranh giới ý"}
+{"row_idx": 1029, "real_label": "PARTIAL", "reason": "Khớp một phần, trượt ranh giới mệnh đề"}
+{"row_idx": 1030, "real_label": "PARTIAL", "reason": "Bản dịch bị lệch sang ý câu lân cận"}
+{"row_idx": 1031, "real_label": "PARTIAL", "reason": "Đoạn dài dịch gộp và lệch ranh giới"}
+{"row_idx": 1032, "real_label": "CLEAN", "reason": "Hai vế khớp khá tốt nghĩa và ranh giới"}
+{"row_idx": 1033, "real_label": "CLEAN", "reason": "Dịch sát nghĩa và đúng ranh giới câu"}
+{"row_idx": 1034, "real_label": "PARTIAL", "reason": "Khớp nội dung chính nhưng hơi lệch ranh giới"}
+{"row_idx": 1035, "real_label": "PARTIAL", "reason": "Ý nghĩa tương đối khớp nhưng trượt ranh giới"}
+{"row_idx": 1036, "real_label": "CLEAN", "reason": "Nội dung ngắn tương ứng chính xác"}
+{"row_idx": 1037, "real_label": "PARTIAL", "reason": "Dịch ý đúng nhưng lệch ranh giới với dòng"}
+{"row_idx": 1038, "real_label": "PARTIAL", "reason": "Trượt ranh giới câu và địa danh"}
+{"row_idx": 1039, "real_label": "PARTIAL", "reason": "Khớp phần lõi nhưng lệch ranh giới câu"}
+{"row_idx": 1040, "real_label": "CLEAN", "reason": "Dịch đúng trọn vẹn ngữ nghĩa và ranh giới câu."}
+{"row_idx": 1041, "real_label": "CLEAN", "reason": "Nội dung Hán và Việt tương ứng chính xác."}
+{"row_idx": 1042, "real_label": "CLEAN", "reason": "Khớp trọn vẹn ý nghĩa từng vế câu."}
+{"row_idx": 1043, "real_label": "CLEAN", "reason": "Hai vế dịch đúng và đủ nội dung tương ứng."}
+{"row_idx": 1044, "real_label": "CLEAN", "reason": "Dịch chuẩn xác nghĩa của đoạn văn."}
+{"row_idx": 1045, "real_label": "CLEAN", "reason": "Ý nghĩa hai bên khớp nhau hoàn toàn."}
+{"row_idx": 1046, "real_label": "CLEAN", "reason": "Bản dịch sát nghĩa, không lệch ranh giới."}
+{"row_idx": 1047, "real_label": "CLEAN", "reason": "Liệt kê số lượng thổ sản chính xác."}
+{"row_idx": 1048, "real_label": "CLEAN", "reason": "Dịch đúng phần phụ giao lễ vật và lời kính dâng."}
+{"row_idx": 1049, "real_label": "CLEAN", "reason": "Khớp hoàn toàn nội dung công văn ngoại giao."}
+{"row_idx": 1050, "real_label": "CLEAN", "reason": "Dịch chuẩn xác phần đề từ và chức tước."}
+{"row_idx": 1051, "real_label": "CLEAN", "reason": "Nội dung tương ứng trọn vẹn."}
+{"row_idx": 1052, "real_label": "CLEAN", "reason": "Dịch đúng lời giao kết bang giao giữa hai nước."}
+{"row_idx": 1053, "real_label": "CLEAN", "reason": "Khớp nghĩa hoàn toàn về việc đưa quân dân giạt về nước."}
+{"row_idx": 1054, "real_label": "CLEAN", "reason": "Dịch đúng nội dung thắc mắc về thủy quân và dân xiêu."}
+{"row_idx": 1055, "real_label": "CLEAN", "reason": "Ý nghĩa hai bên khớp nhau chính xác."}
+{"row_idx": 1056, "real_label": "CLEAN", "reason": "Dịch đúng ý về các năm Bính Dần, Mậu Thìn."}
+{"row_idx": 1057, "real_label": "CLEAN", "reason": "Khớp trọn vẹn nội dung về kỷ luật và phép nước."}
+{"row_idx": 1058, "real_label": "CLEAN", "reason": "Dịch đúng ý tra cứu sự việc qua thời gian."}
+{"row_idx": 1059, "real_label": "CLEAN", "reason": "Bản dịch kết câu chính xác, đúng ngữ cảnh."}
+{"row_idx": 1060, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn nghĩa của nhau."}
+{"row_idx": 1061, "real_label": "CLEAN", "reason": "Hai vế khớp chính xác nội dung câu."}
+{"row_idx": 1062, "real_label": "CLEAN", "reason": "Dịch trọn vẹn, ranh giới câu chuẩn xác."}
+{"row_idx": 1063, "real_label": "CLEAN", "reason": "Nội dung Hán và Việt tương ứng hoàn toàn."}
+{"row_idx": 1064, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn nghĩa."}
+{"row_idx": 1065, "real_label": "CLEAN", "reason": "Câu ngạn ngữ được dịch chính xác."}
+{"row_idx": 1066, "real_label": "CLEAN", "reason": "Khớp trọn vẹn nội dung hai bên."}
+{"row_idx": 1067, "real_label": "CLEAN", "reason": "Dịch đúng nghĩa và sát ranh giới."}
+{"row_idx": 1068, "real_label": "CLEAN", "reason": "Hai vế song song khớp ý nhau."}
+{"row_idx": 1069, "real_label": "CLEAN", "reason": "Ý nghĩa đoạn văn được dịch đầy đủ."}
+{"row_idx": 1070, "real_label": "CLEAN", "reason": "Khớp trọn vẹn nội dung câu."}
+{"row_idx": 1071, "real_label": "PARTIAL", "reason": "Trượt ranh giới do bản dịch gộp đoạn dài."}
+{"row_idx": 1072, "real_label": "PARTIAL", "reason": "Vế dài dịch gom nội dung từ câu lân cận."}
+{"row_idx": 1073, "real_label": "PARTIAL", "reason": "Trượt ranh giới ý giữa Hán và Việt."}
+{"row_idx": 1074, "real_label": "CLEAN", "reason": "Nghi phẩm đem tặng vâng thu nhận khớp chuẩn."}
+{"row_idx": 1075, "real_label": "CLEAN", "reason": "Dịch đúng ý nghĩa về quân dân bị xiêu dạt."}
+{"row_idx": 1076, "real_label": "CLEAN", "reason": "Khớp trọn vẹn ý nghĩa láng giềng."}
+{"row_idx": 1077, "real_label": "CLEAN", "reason": "Đưa thổ sản giao sứ thần dịch chính xác."}
+{"row_idx": 1078, "real_label": "CLEAN", "reason": "Thuận Hoá năm ấy có thư trả lời chuẩn xác."}
+{"row_idx": 1079, "real_label": "CLEAN", "reason": "Thư rằng vua nước An Nam khớp hoàn toàn."}
+{"row_idx": 1080, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn"}
+{"row_idx": 1081, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn"}
+{"row_idx": 1082, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn"}
+{"row_idx": 1083, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn"}
+{"row_idx": 1084, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn"}
+{"row_idx": 1085, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn"}
+{"row_idx": 1086, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn"}
+{"row_idx": 1087, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn"}
+{"row_idx": 1088, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn"}
+{"row_idx": 1089, "real_label": "PARTIAL", "reason": "Trượt ranh giới dịch với câu kế cận"}
+{"row_idx": 1090, "real_label": "PARTIAL", "reason": "Trượt ranh giới dịch với câu lân cận"}
+{"row_idx": 1091, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn"}
+{"row_idx": 1092, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn"}
+{"row_idx": 1093, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn"}
+{"row_idx": 1094, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn"}
+{"row_idx": 1095, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn"}
+{"row_idx": 1096, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn"}
+{"row_idx": 1097, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn"}
+{"row_idx": 1098, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn"}
+{"row_idx": 1099, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn"}
+{"row_idx": 1100, "real_label": "CLEAN", "reason": "Dịch đúng trọn vẹn nội dung câu chữ Hán"}
+{"row_idx": 1101, "real_label": "PARTIAL", "reason": "Bản dịch bị lỗi OCR và trượt ranh giới vế câu"}
+{"row_idx": 1102, "real_label": "CLEAN", "reason": "Dịch chính xác câu ngắn"}
+{"row_idx": 1103, "real_label": "CLEAN", "reason": "Dịch đúng nghĩa về định nghĩa phú cống"}
+{"row_idx": 1104, "real_label": "CLEAN", "reason": "Dịch đúng nghĩa hai chữ hướng hoá"}
+{"row_idx": 1105, "real_label": "PARTIAL", "reason": "Bản Hán văn OCR sai nhiều nhưng bản Việt cố gắng dịch thoát"}
+{"row_idx": 1106, "real_label": "PARTIAL", "reason": "Trượt ranh giới ý nghĩa với câu lân cận"}
+{"row_idx": 1107, "real_label": "PARTIAL", "reason": "Bản dịch bị gộp ranh giới câu với vế trước"}
+{"row_idx": 1108, "real_label": "CLEAN", "reason": "Dịch sát nghĩa phần trách mứcs"}
+{"row_idx": 1109, "real_label": "CLEAN", "reason": "Dịch đúng nội dung câu hỏi tu từ"}
+{"row_idx": 1110, "real_label": "CLEAN", "reason": "Dịch đúng ý cảm ơn quà biếu"}
+{"row_idx": 1111, "real_label": "CLEAN", "reason": "Dịch đúng thời gian và quốc thư"}
+{"row_idx": 1112, "real_label": "PARTIAL", "reason": "Bản Hán OCR nát, bản dịch đoán nghĩa tương đối"}
+{"row_idx": 1113, "real_label": "CLEAN", "reason": "Dịch đúng ý cáo phó láng giềng"}
+{"row_idx": 1114, "real_label": "PARTIAL", "reason": "Lỗi OCR chữ Hán nhiều, bản dịch thoát ý"}
+{"row_idx": 1115, "real_label": "PARTIAL", "reason": "Trượt ranh giới mệnh đề so với bản Hán"}
+{"row_idx": 1116, "real_label": "PARTIAL", "reason": "Hán văn OCR hỏng nặng, bản dịch dựa theo ngữ cảnh"}
+{"row_idx": 1117, "real_label": "CLEAN", "reason": "Dịch khá sát ý nghĩa Cao Mền"}
+{"row_idx": 1118, "real_label": "CLEAN", "reason": "Dịch đúng sự kiện Ông Thâm"}
+{"row_idx": 1119, "real_label": "CLEAN", "reason": "Dịch đúng đoạn kết thư cáo chiến tranh"}
+{"row_idx": 1120, "real_label": "CLEAN", "reason": "Dịch đúng trọn vẹn ngữ nghĩa từng vế câu"}
+{"row_idx": 1121, "real_label": "CLEAN", "reason": "Dịch sát nghĩa và chuẩn ranh giới"}
+{"row_idx": 1122, "real_label": "CLEAN", "reason": "Nội dung Hán và Việt hoàn toàn tương ứng"}
+{"row_idx": 1123, "real_label": "CLEAN", "reason": "Dịch đúng ý nghĩa đoạn văn Hán cổ"}
+{"row_idx": 1124, "real_label": "CLEAN", "reason": "Hai vế khớp trọn vẹn nội dung"}
+{"row_idx": 1125, "real_label": "CLEAN", "reason": "Dịch chuẩn xác từng phần"}
+{"row_idx": 1126, "real_label": "CLEAN", "reason": "Nội dung câu hỏi và dịch nghĩa hoàn toàn khớp"}
+{"row_idx": 1127, "real_label": "CLEAN", "reason": "Dịch đúng ý và mạch văn"}
+{"row_idx": 1128, "real_label": "CLEAN", "reason": "Khớp trọn vẹn ý nghĩa hai vế"}
+{"row_idx": 1129, "real_label": "CLEAN", "reason": "Dịch chuẩn xác ngữ cảnh lịch sử"}
+{"row_idx": 1130, "real_label": "CLEAN", "reason": "Hai vế tương ứng chính xác"}
+{"row_idx": 1131, "real_label": "CLEAN", "reason": "Dịch đúng nghĩa lời kết ngoại giao"}
+{"row_idx": 1132, "real_label": "CLEAN", "reason": "Dịch đúng các tên riêng và địa danh"}
+{"row_idx": 1133, "real_label": "CLEAN", "reason": "Khớp chính xác thông tin lịch sử"}
+{"row_idx": 1134, "real_label": "CLEAN", "reason": "Dịch đúng tên Chúa và chức tước"}
+{"row_idx": 1135, "real_label": "CLEAN", "reason": "Dịch trọn vẹn ý đoạn văn"}
+{"row_idx": 1136, "real_label": "CLEAN", "reason": "Dịch chính xác phần liệt kê và nhận xét"}
+{"row_idx": 1137, "real_label": "CLEAN", "reason": "Dịch thơ Nôm sát nguyên tác"}
+{"row_idx": 1138, "real_label": "CLEAN", "reason": "Dịch thơ Nôm chính xác"}
+{"row_idx": 1139, "real_label": "CLEAN", "reason": "Dịch thơ Nôm trọn vẹn"}
+{"row_idx": 1140, "real_label": "CLEAN", "reason": "Dịch thơ chữ Hán thơ Nôm tương đối sát nghĩa"}
+{"row_idx": 1141, "real_label": "PARTIAL", "reason": "Nội dung có liên quan nhưng lệch ý nghĩa từng vế"}
+{"row_idx": 1142, "real_label": "PARTIAL", "reason": "Bản dịch dài hơn, có thêm chi tiết ngoài văn bản"}
+{"row_idx": 1143, "real_label": "CLEAN", "reason": "Dịch đúng nội dung lịch sử nhân vật Mạc Thiên Tứ"}
+{"row_idx": 1144, "real_label": "CLEAN", "reason": "Dịch sát ý vế chữ Hán về lòng trung nghĩa"}
+{"row_idx": 1145, "real_label": "PARTIAL", "reason": "Danh sách tên người Hán và Việt có nhiều sai lệch OCR"}
+{"row_idx": 1146, "real_label": "PARTIAL", "reason": "Liệt kê danh sách tên người dịch chưa chuẩn xác hoàn toàn"}
+{"row_idx": 1147, "real_label": "PARTIAL", "reason": "Danh sách tên người và số lượng có độ chênh lệch"}
+{"row_idx": 1148, "real_label": "CLEAN", "reason": "Khớp số lượng người và tổng số bài thơ"}
+{"row_idx": 1149, "real_label": "CLEAN", "reason": "Dịch trọn vẹn phần mở đầu bài tựa của Mạc Thiên Tứ"}
+{"row_idx": 1150, "real_label": "CLEAN", "reason": "Dịch sát ý đoạn miêu tả thời gian và hoàn cảnh sáng tác"}
+{"row_idx": 1151, "real_label": "CLEAN", "reason": "Dịch đúng sự kiện khách phương xa đến ngâm vịnh"}
+{"row_idx": 1152, "real_label": "CLEAN", "reason": "Dịch đúng ý Trần Tử khởi xướng phong nhã"}
+{"row_idx": 1153, "real_label": "CLEAN", "reason": "Dịch sát vế việc gửi thơ về và khắc in"}
+{"row_idx": 1154, "real_label": "CLEAN", "reason": "Dịch đúng ý nghĩa ca ngợi núi sông và danh sĩ"}
+{"row_idx": 1155, "real_label": "PARTIAL", "reason": "Bản dịch tóm tắt ý chính của đoạn kết bài tựa"}
+{"row_idx": 1156, "real_label": "CLEAN", "reason": "Dịch thơ Đường luật đối ứng rõ ràng"}
+{"row_idx": 1157, "real_label": "CLEAN", "reason": "Dịch câu thơ đối rất chính xác"}
+{"row_idx": 1158, "real_label": "CLEAN", "reason": "Dịch thơ vịnh cảnh Kim Sơn trôi chảy"}
+{"row_idx": 1159, "real_label": "CLEAN", "reason": "Dịch câu kết bài thơ miêu tả sóng gió"}
+{"row_idx": 1160, "real_label": "CLEAN", "reason": "Dịch đúng và đủ ý nghĩa hai vế."}
+{"row_idx": 1161, "real_label": "CLEAN", "reason": "Bản dịch tương ứng sát với câu chữ Hán."}
+{"row_idx": 1162, "real_label": "CLEAN", "reason": "Hai vế khớp nghĩa hoàn toàn."}
+{"row_idx": 1163, "real_label": "CLEAN", "reason": "Dịch trọn vẹn thơ hoạ."}
+{"row_idx": 1164, "real_label": "CLEAN", "reason": "Khớp nghĩa và ranh giới câu."}
+{"row_idx": 1165, "real_label": "CLEAN", "reason": "Đúng nội dung câu thơ chữ Hán."}
+{"row_idx": 1166, "real_label": "CLEAN", "reason": "Dịch đúng ý nghĩa cảnh quan."}
+{"row_idx": 1167, "real_label": "CLEAN", "reason": "Khớp trọn vẹn văn bản."}
+{"row_idx": 1168, "real_label": "CLEAN", "reason": "Thông tin tiểu sử dịch rất chuẩn."}
+{"row_idx": 1169, "real_label": "CLEAN", "reason": "Dịch đúng đoạn tiểu sử và tác phẩm."}
+{"row_idx": 1170, "real_label": "CLEAN", "reason": "Khớp bài thơ Vịnh An Đế."}
+{"row_idx": 1171, "real_label": "CLEAN", "reason": "Dịch đúng câu thơ tiếp theo."}
+{"row_idx": 1172, "real_label": "CLEAN", "reason": "Khớp câu đối ứng."}
+{"row_idx": 1173, "real_label": "CLEAN", "reason": "Dịch đúng vế tiếp."}
+{"row_idx": 1174, "real_label": "CLEAN", "reason": "Khớp nghĩa câu chữ Hán."}
+{"row_idx": 1175, "real_label": "CLEAN", "reason": "Dịch đúng ý thơ."}
+{"row_idx": 1176, "real_label": "CLEAN", "reason": "Khớp câu thơ chữ Hán."}
+{"row_idx": 1177, "real_label": "CLEAN", "reason": "Dịch trọn vẹn nghĩa."}
+{"row_idx": 1178, "real_label": "CLEAN", "reason": "Khớp nội dung thơ."}
+{"row_idx": 1179, "real_label": "CLEAN", "reason": "Dịch đúng phần thơ vịnh sử."}
+{"row_idx": 1180, "real_label": "CLEAN", "reason": "Hai vế dịch đúng nghĩa và khớp ranh giới."}
+{"row_idx": 1181, "real_label": "CLEAN", "reason": "Hai vế tương ứng tốt về nội dung."}
+{"row_idx": 1182, "real_label": "PARTIAL", "reason": "Nội dung lõi khớp nhưng dịch thơ thoáng."}
+{"row_idx": 1183, "real_label": "PARTIAL", "reason": "Trượt ranh giới phân chia câu thơ."}
+{"row_idx": 1184, "real_label": "CLEAN", "reason": "Dịch đúng ý thơ Tương Dương."}
+{"row_idx": 1185, "real_label": "CLEAN", "reason": "Cặp câu thơ chữ Hán và Việt tương ứng."}
+{"row_idx": 1186, "real_label": "CLEAN", "reason": "Khớp nghĩa và cấu trúc thơ."}
+{"row_idx": 1187, "real_label": "CLEAN", "reason": "Đoạn dịch trọn vẹn câu văn xuôi và thơ."}
+{"row_idx": 1188, "real_label": "CLEAN", "reason": "Khớp ý nghĩa bài từ khúc."}
+{"row_idx": 1189, "real_label": "PARTIAL", "reason": "Có chút sai lệch OCR và dịch phóng khoáng."}
+{"row_idx": 1190, "real_label": "CLEAN", "reason": "Khớp ý nuôi dưỡng quần sinh."}
+{"row_idx": 1191, "real_label": "PARTIAL", "reason": "Bản dịch bị thiếu vế sau của câu Hán."}
+{"row_idx": 1192, "real_label": "CLEAN", "reason": "Dịch đúng ý thơ vịnh gió."}
+{"row_idx": 1193, "real_label": "PARTIAL", "reason": "Trượt ranh giới câu giữa chữ Hán và Việt."}
+{"row_idx": 1194, "real_label": "PARTIAL", "reason": "Lệch ranh giới dòng thơ."}
+{"row_idx": 1195, "real_label": "CLEAN", "reason": "Khớp câu thơ rèm ngọc."}
+{"row_idx": 1196, "real_label": "PARTIAL", "reason": "Bản dịch tóm lược ý thơ."}
+{"row_idx": 1197, "real_label": "PARTIAL", "reason": "Trượt ranh giới phân tách câu."}
+{"row_idx": 1198, "real_label": "CLEAN", "reason": "Dịch trọn vẹn đoạn văn sự kiện lịch sử."}
+{"row_idx": 1199, "real_label": "CLEAN", "reason": "Dịch chính xác đoạn kết."}
+{"row_idx": 1200, "real_label": "PARTIAL", "reason": "Thiếu vế niên hiệu và mốc thời gian trong bản Việt."}
+{"row_idx": 1201, "real_label": "PARTIAL", "reason": "Trượt mốc thời gian và sai lệch một phần câu chữ."}
+{"row_idx": 1202, "real_label": "PARTIAL", "reason": "Bản dịch đảo lộn và gộp nhiều từ Hán-Việt."}
+{"row_idx": 1203, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn ý nghĩa cho nhau."}
+{"row_idx": 1204, "real_label": "CLEAN", "reason": "Hai vế khớp nghĩa chính xác."}
+{"row_idx": 1205, "real_label": "CLEAN", "reason": "Nội dung tương ứng chính xác."}
+{"row_idx": 1206, "real_label": "PARTIAL", "reason": "OCR Hán tự bị lỗi nhiều, bản dịch cố gắng giải nghĩa."}
+{"row_idx": 1207, "real_label": "CLEAN", "reason": "Nội dung dịch tương đối chuẩn xác so với bản Hán."}
+{"row_idx": 1208, "real_label": "CLEAN", "reason": "Hai vế khớp ý nghĩa trọn vẹn."}
+{"row_idx": 1209, "real_label": "PARTIAL", "reason": "Chữ Hán OCR lỗi nặng, bản dịch thoát ý phần cuối."}
+{"row_idx": 1210, "real_label": "CLEAN", "reason": "Nội dung hoàn toàn khớp nhau."}
+{"row_idx": 1211, "real_label": "CLEAN", "reason": "Dịch đúng và đủ ý nghĩa các vế."}
+{"row_idx": 1212, "real_label": "CLEAN", "reason": "Khớp nghĩa các chi tiết dâng biểu, cống vật."}
+{"row_idx": 1213, "real_label": "CLEAN", "reason": "Các định lượng sản vật dịch tương đối chuẩn."}
+{"row_idx": 1214, "real_label": "PARTIAL", "reason": "Tên sản vật Hán tự lỗi OCR, bản dịch có chú thích nghi vấn."}
+{"row_idx": 1215, "real_label": "CLEAN", "reason": "Dịch đúng phần liệt kê cống vật."}
+{"row_idx": 1216, "real_label": "CLEAN", "reason": "Nội dung khớp nhau rõ ràng."}
+{"row_idx": 1217, "real_label": "CLEAN", "reason": "Vế Hán và Việt tương ứng chính xác."}
+{"row_idx": 1218, "real_label": "CLEAN", "reason": "Dịch trọn vẹn ý tạ ơn hoàng đế."}
+{"row_idx": 1219, "real_label": "CLEAN", "reason": "Câu kết biểu tâu được dịch đầy đủ chính xác."}
+{"row_idx": 1220, "real_label": "CLEAN", "reason": "Hai vế dịch đúng nghĩa hoàn toàn."}
+{"row_idx": 1221, "real_label": "PARTIAL", "reason": "Bản dịch có phần diễn giải thêm địa danh và chức quan."}
+{"row_idx": 1222, "real_label": "PARTIAL", "reason": "Văn bản biền ngẫu khó dịch, có sự lệch ranh giới câu."}
+{"row_idx": 1223, "real_label": "PARTIAL", "reason": "Đoạn biền ngẫu chữ Hán và bản dịch lệch nghĩa tương đối."}
+{"row_idx": 1224, "real_label": "CLEAN", "reason": "Hai vế khớp nghĩa ngắn gọn."}
+{"row_idx": 1225, "real_label": "CLEAN", "reason": "Hai vế tương đương nghĩa cơ bản."}
+{"row_idx": 1226, "real_label": "PARTIAL", "reason": "Bản dịch có phần phóng bút so với nguyên tác."}
+{"row_idx": 1227, "real_label": "CLEAN", "reason": "Hai vế tương đương nội dung cầu xin."}
+{"row_idx": 1228, "real_label": "PARTIAL", "reason": "Ý nghĩa có sự dịch thoát lệch từ chữ Hán."}
+{"row_idx": 1229, "real_label": "CLEAN", "reason": "Hai vế tương ứng phần kết thư."}
+{"row_idx": 1230, "real_label": "CLEAN", "reason": "Hai vế dịch đúng ý mở đầu thư điếu."}
+{"row_idx": 1231, "real_label": "PARTIAL", "reason": "Đoạn chữ Hán dài nhưng bản dịch bị ngắn và lệch ranh giới."}
+{"row_idx": 1232, "real_label": "PARTIAL", "reason": "Lệch ranh giới câu do cấu trúc biền ngẫu phức tạp."}
+{"row_idx": 1233, "real_label": "PARTIAL", "reason": "Ý nghĩa bản dịch không sát hoàn toàn mặt chữ Hán."}
+{"row_idx": 1234, "real_label": "PARTIAL", "reason": "Bản Việt tóm lược một đoạn văn điếu khá dài."}
+{"row_idx": 1235, "real_label": "PARTIAL", "reason": "Nội dung kể chuyện lịch sử có sự lệch ranh giới câu."}
+{"row_idx": 1236, "real_label": "CLEAN", "reason": "Hai vế tương ứng khá sát về nghĩa."}
+{"row_idx": 1237, "real_label": "PARTIAL", "reason": "Bản dịch bị ngắt quãng, thiếu vế cuối."}
+{"row_idx": 1238, "real_label": "PARTIAL", "reason": "Dịch thoáng nhiều so với nguyên văn chữ Hán."}
+{"row_idx": 1239, "real_label": "CLEAN", "reason": "Hai vế tương đương phần mở đầu thư thăm hỏi."}
+{"row_idx": 1240, "real_label": "CLEAN", "reason": "Dịch đúng trọn vẹn ý nghĩa của vế Hán."}
+{"row_idx": 1241, "real_label": "PARTIAL", "reason": "Trượt ranh giới dịch tên nhân vật và địa danh."}
+{"row_idx": 1242, "real_label": "CLEAN", "reason": "Nội dung Hán và Việt tương ứng chính xác."}
+{"row_idx": 1243, "real_label": "CLEAN", "reason": "Dịch chuẩn xác ý nghĩa câu chữ."}
+{"row_idx": 1244, "real_label": "CLEAN", "reason": "Hai vế khớp nghĩa trọn vẹn."}
+{"row_idx": 1245, "real_label": "PARTIAL", "reason": "Đoạn dài có sự dịch thoát ý và lệch ranh giới."}
+{"row_idx": 1246, "real_label": "CLEAN", "reason": "Bản dịch bám sát nội dung Hán."}
+{"row_idx": 1247, "real_label": "CLEAN", "reason": "Khớp trọn vẹn ngữ nghĩa."}
+{"row_idx": 1248, "real_label": "CLEAN", "reason": "Nội dung tương ứng chính xác."}
+{"row_idx": 1249, "real_label": "PARTIAL", "reason": "Đoạn chữ Hán phức tạp OCR khó, bản dịch tương đối."}
+{"row_idx": 1250, "real_label": "CLEAN", "reason": "Dịch đúng nghĩa đen câu."}
+{"row_idx": 1251, "real_label": "CLEAN", "reason": "Khớp tên người và sự việc."}
+{"row_idx": 1252, "real_label": "CLEAN", "reason": "Dịch trọn vẹn ý nghĩa đoạn văn."}
+{"row_idx": 1253, "real_label": "CLEAN", "reason": "Hai vế khớp nội dung với nhau."}
+{"row_idx": 1254, "real_label": "CLEAN", "reason": "Dịch đúng câu thơ/câu đối."}
+{"row_idx": 1255, "real_label": "CLEAN", "reason": "Danh mục sản vật khớp chính xác."}
+{"row_idx": 1256, "real_label": "CLEAN", "reason": "Liệt kê sản vật và định lượng đúng."}
+{"row_idx": 1257, "real_label": "CLEAN", "reason": "Dịch nghĩa biểu đạt đúng."}
+{"row_idx": 1258, "real_label": "CLEAN", "reason": "Khớp trọn vẹn ý văn."}
+{"row_idx": 1259, "real_label": "CLEAN", "reason": "Lời kết thư tương ứng chính xác."}
+{"row_idx": 1260, "real_label": "CLEAN", "reason": "Dịch đúng trọn vẹn ngày tháng năm."}
+{"row_idx": 1261, "real_label": "CLEAN", "reason": "Dịch sát nghĩa thông tin về nhân vật."}
+{"row_idx": 1262, "real_label": "CLEAN", "reason": "Dịch đúng ý từ chối quan lộ."}
+{"row_idx": 1263, "real_label": "CLEAN", "reason": "Dịch khớp tên tác phẩm và đánh giá."}
+{"row_idx": 1264, "real_label": "CLEAN", "reason": "Dịch đúng nội dung đoạn đề từ về gió và trúc."}
+{"row_idx": 1265, "real_label": "CLEAN", "reason": "Dịch chính xác quan hệ nhân quả của tiếng gió và trúc."}
+{"row_idx": 1266, "real_label": "CLEAN", "reason": "Dịch đúng kết luận âm thanh tại gió không tại trúc."}
+{"row_idx": 1267, "real_label": "CLEAN", "reason": "Dịch các âm thanh so sánh phong phú."}
+{"row_idx": 1268, "real_label": "CLEAN", "reason": "Dịch ý nghĩa thanh lọc tâm hồn của âm thanh vô tâm."}
+{"row_idx": 1269, "real_label": "CLEAN", "reason": "Dịch đúng ý người nghe tự đắc, không can gì đến trúc."}
+{"row_idx": 1270, "real_label": "CLEAN", "reason": "Dịch ý sở đắc tại trúc."}
+{"row_idx": 1271, "real_label": "CLEAN", "reason": "Dịch đoạn giới thiệu bài tựa của Nguyễn Dưỡng Hào."}
+{"row_idx": 1272, "real_label": "CLEAN", "reason": "Dịch phân biệt thiên thanh và nhân thanh."}
+{"row_idx": 1273, "real_label": "CLEAN", "reason": "Dịch ý nhân thanh cầu thiên thanh."}
+{"row_idx": 1274, "real_label": "CLEAN", "reason": "Dịch đúng ý cảm xúc hòa hợp thành thơ."}
+{"row_idx": 1275, "real_label": "CLEAN", "reason": "Dịch ý phản diện của tiếng người."}
+{"row_idx": 1276, "real_label": "CLEAN", "reason": "Dịch các loại âm thanh tự nhiên của trời đất."}
+{"row_idx": 1277, "real_label": "CLEAN", "reason": "Dịch cảm giác thanh cao khi nghe tiếng trúc gió."}
+{"row_idx": 1278, "real_label": "CLEAN", "reason": "Dịch kết luận so sánh như trời với đất."}
+{"row_idx": 1279, "real_label": "CLEAN", "reason": "Dịch tiểu sử và chí hướng của Ngô quân Hoàn Phác."}
+{"row_idx": 1280, "real_label": "PARTIAL", "reason": "Trượt ranh giới câu, dịch lẹm sang câu kế"}
+{"row_idx": 1281, "real_label": "PARTIAL", "reason": "Trượt ranh giới câu dịch lệch vế"}
+{"row_idx": 1282, "real_label": "PARTIAL", "reason": "Trượt ranh giới đoạn dịch chưa khớp"}
+{"row_idx": 1283, "real_label": "PARTIAL", "reason": "Lệch ranh giới câu dịch dính dòng"}
+{"row_idx": 1284, "real_label": "CLEAN", "reason": "Hán Việt khớp nhau khá tốt"}
+{"row_idx": 1285, "real_label": "CLEAN", "reason": "Nội dung dịch chuẩn xác"}
+{"row_idx": 1286, "real_label": "CLEAN", "reason": "Nội dung hai vế tương ứng"}
+{"row_idx": 1287, "real_label": "PARTIAL", "reason": "OCR Hán bị lỗi nhiều, dịch hơi thoát ý"}
+{"row_idx": 1288, "real_label": "CLEAN", "reason": "Dịch đúng ý nghĩa đoạn văn dài"}
+{"row_idx": 1289, "real_label": "CLEAN", "reason": "Khớp trọn vẹn ngữ nghĩa hai bên"}
+{"row_idx": 1290, "real_label": "CLEAN", "reason": "Dịch chuẩn xác câu văn xuôi"}
+{"row_idx": 1291, "real_label": "CLEAN", "reason": "Ý nghĩa hai bên tương đương"}
+{"row_idx": 1292, "real_label": "CLEAN", "reason": "Dịch đúng nội dung miêu tả"}
+{"row_idx": 1293, "real_label": "CLEAN", "reason": "Khớp nghĩa hoàn toàn"}
+{"row_idx": 1294, "real_label": "PARTIAL", "reason": "Trượt nhẹ ranh giới câu kế bên"}
+{"row_idx": 1295, "real_label": "PARTIAL", "reason": "Trượt ranh giới phân chia câu"}
+{"row_idx": 1296, "real_label": "CLEAN", "reason": "Đúng nghĩa đoạn văn"}
+{"row_idx": 1297, "real_label": "CLEAN", "reason": "Khớp nhau về ý nghĩa câu hỏi"}
+{"row_idx": 1298, "real_label": "CLEAN", "reason": "Dịch trọn vẹn ý"}
+{"row_idx": 1299, "real_label": "CLEAN", "reason": "Khớp trọn vẹn kết bài"}
+{"row_idx": 1300, "real_label": "CLEAN", "reason": "Hai vế tương ứng chính xác về thơ ca"}
+{"row_idx": 1301, "real_label": "CLEAN", "reason": "Bản dịch nghĩa khớp nội dung chữ Hán"}
+{"row_idx": 1302, "real_label": "CLEAN", "reason": "Nội dung thơ Hán và Việt tương ứng tốt"}
+{"row_idx": 1303, "real_label": "CLEAN", "reason": "Các câu thơ được dịch sát nghĩa"}
+{"row_idx": 1304, "real_label": "CLEAN", "reason": "Dịch đúng ý thơ Hán"}
+{"row_idx": 1305, "real_label": "CLEAN", "reason": "Khớp nghĩa trọn vẹn"}
+{"row_idx": 1306, "real_label": "CLEAN", "reason": "Nội dung tương ứng khá tốt"}
+{"row_idx": 1307, "real_label": "CLEAN", "reason": "Bản dịch thơ đối chiếu chính xác"}
+{"row_idx": 1308, "real_label": "CLEAN", "reason": "Các câu thơ được dịch tương đương"}
+{"row_idx": 1309, "real_label": "CLEAN", "reason": "Khớp ý nghĩa câu thơ"}
+{"row_idx": 1310, "real_label": "CLEAN", "reason": "Dịch sát nội dung tâm sự"}
+{"row_idx": 1311, "real_label": "CLEAN", "reason": "Khớp hoàn toàn vế thơ"}
+{"row_idx": 1312, "real_label": "CLEAN", "reason": "Ý nghĩa tương ứng chính xác"}
+{"row_idx": 1313, "real_label": "CLEAN", "reason": "Dịch đúng ý điển tích Lỗ thánh"}
+{"row_idx": 1314, "real_label": "CLEAN", "reason": "Khớp câu thơ chữ Hán và bản dịch"}
+{"row_idx": 1315, "real_label": "CLEAN", "reason": "Tự sự khớp nghĩa"}
+{"row_idx": 1316, "real_label": "CLEAN", "reason": "Dịch địa danh và ý thơ đúng"}
+{"row_idx": 1317, "real_label": "CLEAN", "reason": "Cặp câu đối thơ tương ứng"}
+{"row_idx": 1318, "real_label": "CLEAN", "reason": "Khớp hoàn toàn hai vế"}
+{"row_idx": 1319, "real_label": "CLEAN", "reason": "Dịch đúng trọn vẹn ý thơ"}
+{"row_idx": 1320, "real_label": "CLEAN", "reason": "Hai vế dịch đúng nghĩa và tương ứng."}
+{"row_idx": 1321, "real_label": "CLEAN", "reason": "Bản Hán và bản Việt khớp nhau về nội dung thơ văn."}
+{"row_idx": 1322, "real_label": "CLEAN", "reason": "Cặp câu đối song ngữ khớp nghĩa trọn vẹn."}
+{"row_idx": 1323, "real_label": "PARTIAL", "reason": "Vế OCR chữ Hán và bản dịch có phần lệch ranh giới."}
+{"row_idx": 1324, "real_label": "CLEAN", "reason": "Hai vế tương ứng sát nghĩa."}
+{"row_idx": 1325, "real_label": "PARTIAL", "reason": "Bản dịch có thêm phần nội dung câu kế tiếp."}
+{"row_idx": 1326, "real_label": "PARTIAL", "reason": "Sai lệch OCR nhiều nhưng nội dung vẫn bám sát nhau."}
+{"row_idx": 1327, "real_label": "CLEAN", "reason": "Dịch tương đối sát nghĩa các câu thơ."}
+{"row_idx": 1328, "real_label": "CLEAN", "reason": "Hai vế tương ứng chính xác về nghĩa."}
+{"row_idx": 1329, "real_label": "CLEAN", "reason": "Ý nghĩa hai vế tương đương nhau."}
+{"row_idx": 1330, "real_label": "CLEAN", "reason": "Dịch đúng trọn vẹn ý thơ."}
+{"row_idx": 1331, "real_label": "CLEAN", "reason": "Hai vế đối chiếu chính xác."}
+{"row_idx": 1332, "real_label": "CLEAN", "reason": "Dịch đúng và khớp trọn vẹn nghĩa."}
+{"row_idx": 1333, "real_label": "CLEAN", "reason": "Cặp câu đối tương ứng hoàn toàn."}
+{"row_idx": 1334, "real_label": "CLEAN", "reason": "Dịch chuẩn xác theo ngữ cảnh thơ."}
+{"row_idx": 1335, "real_label": "CLEAN", "reason": "Khớp trọn vẹn ý nghĩa."}
+{"row_idx": 1336, "real_label": "CLEAN", "reason": "Hai vế dịch đúng tương đương."}
+{"row_idx": 1337, "real_label": "CLEAN", "reason": "Ý nghĩa hai bên khớp hoàn toàn."}
+{"row_idx": 1338, "real_label": "CLEAN", "reason": "Dịch đúng ý nghĩa câu thơ."}
+{"row_idx": 1339, "real_label": "CLEAN", "reason": "Hai vế khớp nội dung với nhau."}
+{"row_idx": 1340, "real_label": "PARTIAL", "reason": "Vế Việt bị dịch sai lệch nghĩa và thừa từ."}
+{"row_idx": 1341, "real_label": "CLEAN", "reason": "Bản Hán và bản Việt khớp nghĩa thơ Đường luật."}
+{"row_idx": 1342, "real_label": "MISMATCH", "reason": "OCR hỏng nặng, bản dịch tiếng Việt bị lệch nhiều."}
+{"row_idx": 1343, "real_label": "PARTIAL", "reason": "Nội dung thơ Hán và Việt trượt ranh giới do OCR."}
+{"row_idx": 1344, "real_label": "MISMATCH", "reason": "Hán văn và bản dịch tiếng Việt không khớp nghĩa."}
+{"row_idx": 1345, "real_label": "CLEAN", "reason": "Hai vế tương ứng chính xác về nghĩa."}
+{"row_idx": 1346, "real_label": "PARTIAL", "reason": "Bản dịch có ý tương đương nhưng chữ Hán bị lỗi."}
+{"row_idx": 1347, "real_label": "PARTIAL", "reason": "Văn bản gốc lỗi OCR nặng, dịch bám ý đại khái."}
+{"row_idx": 1348, "real_label": "CLEAN", "reason": "Hai vế đối ý nhau khá chuẩn xác."}
+{"row_idx": 1349, "real_label": "PARTIAL", "reason": "Bản dịch bám sát nhưng OCR chữ Hán bị sai lệch."}
+{"row_idx": 1350, "real_label": "CLEAN", "reason": "Dịch đúng ý nghĩa câu thơ chữ Hán."}
+{"row_idx": 1351, "real_label": "PARTIAL", "reason": "Chữ Hán lỗi nhiều, bản dịch bám ý thô."}
+{"row_idx": 1352, "real_label": "CLEAN", "reason": "Hai câu thơ tả cảnh dịch đúng nghĩa."}
+{"row_idx": 1353, "real_label": "MISMATCH", "reason": "Bản Việt lệch hoàn toàn so với dòng Hán văn."}
+{"row_idx": 1354, "real_label": "PARTIAL", "reason": "Ranh giới dịch bị lệch sang câu kế cận."}
+{"row_idx": 1355, "real_label": "CLEAN", "reason": "Ý thơ bài vịnh dịch khớp nghĩa."}
+{"row_idx": 1356, "real_label": "CLEAN", "reason": "Hai vế tương đương nghĩa."}
+{"row_idx": 1357, "real_label": "PARTIAL", "reason": "Bản Hán lỗi OCR nhiều, dịch thoát ý."}
+{"row_idx": 1358, "real_label": "PARTIAL", "reason": "Ý thơ tương đối khớp nhưng cấu trúc lệch."}
+{"row_idx": 1359, "real_label": "CLEAN", "reason": "Bản dịch tương đối sát ý câu chữ Hán."}
+{"row_idx": 1360, "real_label": "CLEAN", "reason": "Hai vế dịch đúng thơ vịnh Văn Quân"}
+{"row_idx": 1361, "real_label": "CLEAN", "reason": "Hai vế khớp nội dung lá hồng đề thơ"}
+{"row_idx": 1362, "real_label": "CLEAN", "reason": "Hai vế tương đương về nghĩa"}
+{"row_idx": 1363, "real_label": "CLEAN", "reason": "Hai vế dịch đúng nghĩa thơ"}
+{"row_idx": 1364, "real_label": "CLEAN", "reason": "Bản dịch khớp nghĩa câu chữ Hán"}
+{"row_idx": 1365, "real_label": "PARTIAL", "reason": "Trượt ranh giới câu dịch đoạn thư Ngô Thế Lân"}
+{"row_idx": 1366, "real_label": "PARTIAL", "reason": "Lệch ranh giới câu so với bản Hán"}
+{"row_idx": 1367, "real_label": "PARTIAL", "reason": "Dịch trượt ranh giới câu Trung Dung"}
+{"row_idx": 1368, "real_label": "PARTIAL", "reason": "Trượt ranh giới câu dịch đoạn dưới"}
+{"row_idx": 1369, "real_label": "PARTIAL", "reason": "Trượt ranh giới câu của học giả quân tử"}
+{"row_idx": 1370, "real_label": "PARTIAL", "reason": "Lệch ranh giới câu đại thần đời xưa"}
+{"row_idx": 1371, "real_label": "PARTIAL", "reason": "Trượt ranh giới câu học giả"}
+{"row_idx": 1372, "real_label": "PARTIAL", "reason": "Lệch ranh giới câu luận tiền tệ"}
+{"row_idx": 1373, "real_label": "CLEAN", "reason": "Khớp trọn vẹn đoạn tiên chúa mở mang"}
+{"row_idx": 1374, "real_label": "CLEAN", "reason": "Khớp nghĩa phòng thủ Hoành Sơn"}
+{"row_idx": 1375, "real_label": "CLEAN", "reason": "Khớp nghĩa thiên hạ bình định"}
+{"row_idx": 1376, "real_label": "CLEAN", "reason": "Khớp nghĩa ruộng Phiên Trấn"}
+{"row_idx": 1377, "real_label": "CLEAN", "reason": "Khớp nghĩa từ năm Mậu Tý"}
+{"row_idx": 1378, "real_label": "CLEAN", "reason": "Khớp nghĩa tiền kẽm gây nên"}
+{"row_idx": 1379, "real_label": "CLEAN", "reason": "Khớp nghĩa dân chạy về chỗ lợi"}
+{"row_idx": 1380, "real_label": "PARTIAL", "reason": "Lệch ranh giới câu nhẹ với phần đầu Hán Việt"}
+{"row_idx": 1381, "real_label": "CLEAN", "reason": "Dịch đúng trọn vẹn nghĩa của câu Hán"}
+{"row_idx": 1382, "real_label": "PARTIAL", "reason": "Trượt ranh giới vế câu kết nối tiếp theo"}
+{"row_idx": 1383, "real_label": "CLEAN", "reason": "Nội dung Hán và Việt tương ứng khớp nhau"}
+{"row_idx": 1384, "real_label": "CLEAN", "reason": "Dịch trọn vẹn ý chính của câu"}
+{"row_idx": 1385, "real_label": "CLEAN", "reason": "Khớp chính xác nội dung từng mệnh đề"}
+{"row_idx": 1386, "real_label": "CLEAN", "reason": "Hai vế ăn khớp nghĩa hoàn toàn"}
+{"row_idx": 1387, "real_label": "PARTIAL", "reason": "Bản Hán có 2 câu nhưng bản Việt gộp chung"}
+{"row_idx": 1388, "real_label": "CLEAN", "reason": "Dịch đúng ý nghĩa cơ bản của câu"}
+{"row_idx": 1389, "real_label": "CLEAN", "reason": "Khớp nghĩa trọn vẹn"}
+{"row_idx": 1390, "real_label": "CLEAN", "reason": "Bản dịch bám sát nội dung lịch sử"}
+{"row_idx": 1391, "real_label": "CLEAN", "reason": "Dịch đúng ý chính"}
+{"row_idx": 1392, "real_label": "CLEAN", "reason": "Khớp nghĩa các địa danh và sự việc"}
+{"row_idx": 1393, "real_label": "CLEAN", "reason": "Dịch đúng nghĩa trọn vẹn"}
+{"row_idx": 1394, "real_label": "CLEAN", "reason": "Khớp logic ý nghĩa"}
+{"row_idx": 1395, "real_label": "CLEAN", "reason": "Đúng trọn vẹn các mệnh đề đói rét"}
+{"row_idx": 1396, "real_label": "CLEAN", "reason": "Khớp chính xác câu trích dẫn"}
+{"row_idx": 1397, "real_label": "CLEAN", "reason": "Dịch đúng ý bàn luận của tác giả"}
+{"row_idx": 1398, "real_label": "CLEAN", "reason": "Khớp chính xác phương án đề xuất"}
+{"row_idx": 1399, "real_label": "CLEAN", "reason": "Dịch trọn vẹn phép thường bình"}
+{"row_idx": 1400, "real_label": "CLEAN", "reason": "Dịch trọn vẹn ý nghĩa của vế Hán."}
+{"row_idx": 1401, "real_label": "CLEAN", "reason": "Nội dung khớp và tương ứng chính xác."}
+{"row_idx": 1402, "real_label": "CLEAN", "reason": "Dịch chuẩn xác câu thông báo thể lệ."}
+{"row_idx": 1403, "real_label": "PARTIAL", "reason": "Bản Hán OCR lỗi nhiều địa danh, bản dịch lược bớt một đoạn."}
+{"row_idx": 1404, "real_label": "CLEAN", "reason": "Dịch đúng ý nghĩa mua thóc thường bình."}
+{"row_idx": 1405, "real_label": "PARTIAL", "reason": "Bản Hán OCR nặng ở đoạn cuối, bản dịch cố gắng bám nghĩa."}
+{"row_idx": 1406, "real_label": "CLEAN", "reason": "Dịch thoát ý đoạn liệt kê lợi nhuận các địa phương."}
+{"row_idx": 1407, "real_label": "CLEAN", "reason": "Dịch đúng kết luận về phép Tuyên đế."}
+{"row_idx": 1408, "real_label": "CLEAN", "reason": "Dịch chuẩn xác sự kiện lập điện Tràng Lạc."}
+{"row_idx": 1409, "real_label": "CLEAN", "reason": "Dịch đúng nội dung năm Giáp Tuất và chữ viết trên tường."}
+{"row_idx": 1410, "real_label": "PARTIAL", "reason": "Lệch ranh giới câu thơ chữ Hán và bản dịch."}
+{"row_idx": 1411, "real_label": "CLEAN", "reason": "Dịch thơ tương ứng với đoạn Hán OCR."}
+{"row_idx": 1412, "real_label": "CLEAN", "reason": "Dịch thơ khớp nội dung cận thần."}
+{"row_idx": 1413, "real_label": "CLEAN", "reason": "Dịch thơ sát bản Hán."}
+{"row_idx": 1414, "real_label": "CLEAN", "reason": "Dịch thơ đúng cảnh trí cung điện."}
+{"row_idx": 1415, "real_label": "CLEAN", "reason": "Dịch thơ đúng mạch cảm xúc."}
+{"row_idx": 1416, "real_label": "CLEAN", "reason": "Dịch thơ phù hợp ngữ cảnh."}
+{"row_idx": 1417, "real_label": "CLEAN", "reason": "Dịch thơ bám sát vế Hán."}
+{"row_idx": 1418, "real_label": "CLEAN", "reason": "Dịch thơ đoạn kết."}
+{"row_idx": 1419, "real_label": "CLEAN", "reason": "Dịch câu cuối trọn vẹn."}
+{"row_idx": 1420, "real_label": "CLEAN", "reason": "Hai vế tương ứng nghĩa thơ tương đối khớp"}
+{"row_idx": 1421, "real_label": "PARTIAL", "reason": "Bản dịch đảo trật tự và dính một phần câu"}
+{"row_idx": 1422, "real_label": "PARTIAL", "reason": "Nhiều thơ chữ Hán gộp dịch lệch dòng"}
+{"row_idx": 1423, "real_label": "PARTIAL", "reason": "Trượt ranh giới thơ Hán Nôm và bản dịch"}
+{"row_idx": 1424, "real_label": "PARTIAL", "reason": "Đoạn thơ dịch bị xáo trộn vị trí"}
+{"row_idx": 1425, "real_label": "PARTIAL", "reason": "Trượt dòng thơ ca dịch song ngữ"}
+{"row_idx": 1426, "real_label": "PARTIAL", "reason": "Lệch ranh giới câu thơ dịch"}
+{"row_idx": 1427, "real_label": "PARTIAL", "reason": "Nội dung thơ Hán và Việt bị lệch dòng"}
+{"row_idx": 1428, "real_label": "PARTIAL", "reason": "Khớp ý lõi nhưng dịch trượt dòng"}
+{"row_idx": 1429, "real_label": "PARTIAL", "reason": "Ghép nối thơ Hán Việt bị lệch đoạn"}
+{"row_idx": 1430, "real_label": "CLEAN", "reason": "Hai vế dịch đúng câu thơ tương ứng"}
+{"row_idx": 1431, "real_label": "CLEAN", "reason": "Cặp câu thơ tương ứng khá chuẩn"}
+{"row_idx": 1432, "real_label": "PARTIAL", "reason": "Vế Hán và Việt bị dính các đoạn ghi chú"}
+{"row_idx": 1433, "real_label": "CLEAN", "reason": "Hai vế dịch trọn vẹn ý thơ"}
+{"row_idx": 1434, "real_label": "PARTIAL", "reason": "Trượt dòng dịch thơ Hán Việt"}
+{"row_idx": 1435, "real_label": "PARTIAL", "reason": "Trượt dòng dịch câu thơ"}
+{"row_idx": 1436, "real_label": "CLEAN", "reason": "Dịch đúng ý nghĩa đoạn thơ"}
+{"row_idx": 1437, "real_label": "CLEAN", "reason": "Hai câu thơ khớp nghĩa hoàn toàn"}
+{"row_idx": 1438, "real_label": "CLEAN", "reason": "Đoạn văn bản lịch sử dịch đúng trọn vẹn"}
+{"row_idx": 1439, "real_label": "CLEAN", "reason": "Văn xuôi lịch sử dịch chính xác"}
+{"row_idx": 1440, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn nghĩa"}
+{"row_idx": 1441, "real_label": "PARTIAL", "reason": "Trượt ranh giới câu so với bản Hán"}
+{"row_idx": 1442, "real_label": "PARTIAL", "reason": "Trượt ranh giới câu so với bản Hán"}
+{"row_idx": 1443, "real_label": "PARTIAL", "reason": "Bản Việt gộp dịch thiếu vài ý"}
+{"row_idx": 1444, "real_label": "CLEAN", "reason": "Nội dung Hán Việt khớp khá tốt"}
+{"row_idx": 1445, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn"}
+{"row_idx": 1446, "real_label": "CLEAN", "reason": "Nội dung tương ứng chính xác"}
+{"row_idx": 1447, "real_label": "CLEAN", "reason": "Bản dịch sát nghĩa từng câu"}
+{"row_idx": 1448, "real_label": "CLEAN", "reason": "Khớp trọn vẹn ý nghĩa nội dung"}
+{"row_idx": 1449, "real_label": "CLEAN", "reason": "Đúng nghĩa từng phần câu"}
+{"row_idx": 1450, "real_label": "CLEAN", "reason": "Nội dung dịch chính xác"}
+{"row_idx": 1451, "real_label": "CLEAN", "reason": "Khớp nghĩa hoàn toàn"}
+{"row_idx": 1452, "real_label": "PARTIAL", "reason": "Trượt ranh giới câu Hán và Việt"}
+{"row_idx": 1453, "real_label": "PARTIAL", "reason": "Lệch ranh giới câu dịch"}
+{"row_idx": 1454, "real_label": "CLEAN", "reason": "Đúng ý nghĩa của câu"}
+{"row_idx": 1455, "real_label": "CLEAN", "reason": "Dịch sát nghĩa từng vế"}
+{"row_idx": 1456, "real_label": "PARTIAL", "reason": "Trượt ranh giới câu so với bản Hán"}
+{"row_idx": 1457, "real_label": "CLEAN", "reason": "Khớp nội dung dịch"}
+{"row_idx": 1458, "real_label": "CLEAN", "reason": "Đúng nội dung chính"}
+{"row_idx": 1459, "real_label": "CLEAN", "reason": "Hai vế khớp trọn vẹn nghĩa"}
+{"row_idx": 1460, "real_label": "PARTIAL", "reason": "Dịch ý cơ bản đúng nhưng lệch ranh giới đoạn"}
+{"row_idx": 1461, "real_label": "PARTIAL", "reason": "Trượt ranh giới câu so với bản chữ Hán"}
+{"row_idx": 1462, "real_label": "CLEAN", "reason": "Nội dung Hán Việt khớp trọn vẹn ý nghĩa"}
+{"row_idx": 1463, "real_label": "CLEAN", "reason": "Hai vế dịch nghĩa chính xác và tương ứng"}
+{"row_idx": 1464, "real_label": "CLEAN", "reason": "Khớp trọn vẹn ý nghĩa biểu văn"}
+{"row_idx": 1465, "real_label": "PARTIAL", "reason": "Khớp phần đầu nhưng bị trượt ranh giới câu sau"}
+{"row_idx": 1466, "real_label": "CLEAN", "reason": "Nội dung dịch nghĩa bám sát và đúng"}
+{"row_idx": 1467, "real_label": "CLEAN", "reason": "Hai vế tương ứng hoàn toàn về mặt ý nghĩa"}
+{"row_idx": 1468, "real_label": "CLEAN", "reason": "Mốc thời gian và nội dung biểu văn khớp đúng"}
+{"row_idx": 1469, "real_label": "CLEAN", "reason": "Dịch trọn vẹn nội dung biểu văn của Nguyễn Phúc Thuần"}
+{"row_idx": 1470, "real_label": "PARTIAL", "reason": "Bản dịch bị khuyết thiếu một phần ý so với bản Hán"}
+{"row_idx": 1471, "real_label": "CLEAN", "reason": "Nội dung câu ngắn khớp hoàn toàn"}
+{"row_idx": 1472, "real_label": "CLEAN", "reason": "Số lượng vàng và nội dung khải văn khớp đúng"}
+{"row_idx": 1473, "real_label": "CLEAN", "reason": "Ý nghĩa đoạn dâng biểu được dịch chuẩn xác"}
+{"row_idx": 1474, "real_label": "CLEAN", "reason": "Dịch đúng ý dâng lễ tạ ơn"}
+{"row_idx": 1475, "real_label": "CLEAN", "reason": "Câu kết biểu văn khớp hoàn toàn"}
+{"row_idx": 1476, "real_label": "CLEAN", "reason": "Số lượng vàng và câu khải khớp đúng"}
+{"row_idx": 1477, "real_label": "CLEAN", "reason": "Dịch đúng phần đề từ thư trả lời"}
+{"row_idx": 1478, "real_label": "CLEAN", "reason": "Ý nghĩa lịch sử trấn thủ Quảng Nam khớp chính xác"}
+{"row_idx": 1479, "real_label": "CLEAN", "reason": "Đoạn cuối dịch thoát ý và chuẩn xác so với bản Hán"}
+{"row_idx": 1480, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn nghĩa của nhau."}
+{"row_idx": 1481, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn nghĩa của nhau."}
+{"row_idx": 1482, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn nghĩa của nhau."}
+{"row_idx": 1483, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn nghĩa của nhau."}
+{"row_idx": 1484, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn nghĩa của nhau."}
+{"row_idx": 1485, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn nghĩa của nhau."}
+{"row_idx": 1486, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn nghĩa của nhau."}
+{"row_idx": 1487, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn nghĩa của nhau."}
+{"row_idx": 1488, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn nghĩa của nhau."}
+{"row_idx": 1489, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn nghĩa của nhau."}
+{"row_idx": 1490, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn nghĩa của nhau."}
+{"row_idx": 1491, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn nghĩa của nhau."}
+{"row_idx": 1492, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn nghĩa của nhau."}
+{"row_idx": 1493, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn nghĩa của nhau."}
+{"row_idx": 1494, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn nghĩa của nhau."}
+{"row_idx": 1495, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn nghĩa của nhau."}
+{"row_idx": 1496, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn nghĩa của nhau."}
+{"row_idx": 1497, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn nghĩa của nhau."}
+{"row_idx": 1498, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn nghĩa của nhau."}
+{"row_idx": 1499, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn nghĩa của nhau."}
+{"row_idx": 1500, "real_label": "CLEAN", "reason": "Dịch thơ chữ Hán Nôm tương ứng sát nghĩa"}
+{"row_idx": 1501, "real_label": "CLEAN", "reason": "Cặp câu thơ dịch đúng nghĩa hai vế"}
+{"row_idx": 1502, "real_label": "CLEAN", "reason": "Hán Việt tương ứng câu thơ đi đường"}
+{"row_idx": 1503, "real_label": "PARTIAL", "reason": "Bản Việt dịch ý tóm tắt câu dài chữ Hán"}
+{"row_idx": 1504, "real_label": "CLEAN", "reason": "Nội dung kể chuyện khớp trọn vẹn"}
+{"row_idx": 1505, "real_label": "PARTIAL", "reason": "Đoạn văn dài, ranh giới dịch có hơi lệch nhẹ"}
+{"row_idx": 1506, "real_label": "CLEAN", "reason": "Dịch tiểu dẫn bài thơ hoàn toàn khớp"}
+{"row_idx": 1507, "real_label": "CLEAN", "reason": "Hai vế đối chiếu ý nghĩa sát nhau"}
+{"row_idx": 1508, "real_label": "CLEAN", "reason": "Bản dịch văn xuôi ý kiến tráng sĩ khớp"}
+{"row_idx": 1509, "real_label": "CLEAN", "reason": "Dịch đoạn thư từ dâng thơ rất sát"}
+{"row_idx": 1510, "real_label": "CLEAN", "reason": "Dịch lời tạ ơn cuối tiểu dẫn khớp"}
+{"row_idx": 1511, "real_label": "PARTIAL", "reason": "Thơ chữ Hán OCR mờ, bản dịch thơ bám sát ý"}
+{"row_idx": 1512, "real_label": "PARTIAL", "reason": "Đảo trật tự câu thơ dịch đôi chút"}
+{"row_idx": 1513, "real_label": "CLEAN", "reason": "Cặp câu thơ bài 1 khớp ý"}
+{"row_idx": 1514, "real_label": "CLEAN", "reason": "Cặp câu thơ bài 1 khớp ý"}
+{"row_idx": 1515, "real_label": "CLEAN", "reason": "Cặp câu thơ bài 1 khớp ý"}
+{"row_idx": 1516, "real_label": "CLEAN", "reason": "Thơ bài 2 dịch tương ứng chuẩn"}
+{"row_idx": 1517, "real_label": "CLEAN", "reason": "Thơ bài 2 dịch tương ứng chuẩn"}
+{"row_idx": 1518, "real_label": "CLEAN", "reason": "Dịch ý thơ bài 2 sát mạch văn"}
+{"row_idx": 1519, "real_label": "CLEAN", "reason": "Bài thơ thứ ba được dịch thoát ý trọn vẹn"}
+{"row_idx": 1520, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn ý nghĩa"}
+{"row_idx": 1521, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn ý nghĩa"}
+{"row_idx": 1522, "real_label": "CLEAN", "reason": "Bản dịch tương ứng chính xác với văn bản Hán"}
+{"row_idx": 1523, "real_label": "CLEAN", "reason": "Khớp đúng tên người, địa danh và nội dung"}
+{"row_idx": 1524, "real_label": "CLEAN", "reason": "Bản dịch văn biền ngẫu chính xác"}
+{"row_idx": 1525, "real_label": "CLEAN", "reason": "Khớp nghĩa các điển tích dịch sát"}
+{"row_idx": 1526, "real_label": "CLEAN", "reason": "Dịch đúng ý nghĩa đoạn văn"}
+{"row_idx": 1527, "real_label": "CLEAN", "reason": "Bản dịch bám sát văn bản Hán"}
+{"row_idx": 1528, "real_label": "CLEAN", "reason": "Dịch tương đối sát ý thơ văn"}
+{"row_idx": 1529, "real_label": "CLEAN", "reason": "Hai vế khớp trọn vẹn ngữ nghĩa"}
+{"row_idx": 1530, "real_label": "CLEAN", "reason": "Dịch đúng biểu ngữ chúc tụng"}
+{"row_idx": 1531, "real_label": "CLEAN", "reason": "Khớp nghĩa hoàn toàn"}
+{"row_idx": 1532, "real_label": "CLEAN", "reason": "Bản dịch sát ngữ cảnh biểu lý"}
+{"row_idx": 1533, "real_label": "CLEAN", "reason": "Dịch đúng ý nghĩa lịch sử"}
+{"row_idx": 1534, "real_label": "CLEAN", "reason": "Bản dịch bám sát cấu trúc câu"}
+{"row_idx": 1535, "real_label": "CLEAN", "reason": "Khớp trọn vẹn nội dung biểu bạch"}
+{"row_idx": 1536, "real_label": "CLEAN", "reason": "Dịch chuẩn xác hoàn cảnh cá nhân"}
+{"row_idx": 1537, "real_label": "CLEAN", "reason": "Bản dịch khớp nghĩa cốt lõi"}
+{"row_idx": 1538, "real_label": "CLEAN", "reason": "Dịch đúng nội dung cầu xin"}
+{"row_idx": 1539, "real_label": "CLEAN", "reason": "Khớp trọn vẹn kết bài biền văn"}
+{"row_idx": 1540, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn nghĩa."}
+{"row_idx": 1541, "real_label": "CLEAN", "reason": "Hai vế khớp nội dung và ranh giới câu."}
+{"row_idx": 1542, "real_label": "CLEAN", "reason": "Nội dung và địa danh, số lượng khớp hoàn toàn."}
+{"row_idx": 1543, "real_label": "CLEAN", "reason": "Danh sách sản vật và gỗ khớp chính xác."}
+{"row_idx": 1544, "real_label": "CLEAN", "reason": "Mô tả về gỗ ngật dịch chuẩn xác."}
+{"row_idx": 1545, "real_label": "CLEAN", "reason": "Ý nghĩa và thông tin cao mật dâu dịch đúng."}
+{"row_idx": 1546, "real_label": "CLEAN", "reason": "Mô tả cây và quả khớp hoàn toàn."}
+{"row_idx": 1547, "real_label": "CLEAN", "reason": "Cách chế biến và bảo quản dịch đúng."}
+{"row_idx": 1548, "real_label": "CLEAN", "reason": "Thông tin nhân sâm Phù Lưu, Tiên Lễ khớp."}
+{"row_idx": 1549, "real_label": "CLEAN", "reason": "Đặc tính và công dụng sâm dịch chuẩn xác."}
+{"row_idx": 1550, "real_label": "CLEAN", "reason": "Địa danh và loại gỗ táu dịch đúng."}
+{"row_idx": 1551, "real_label": "PARTIAL", "reason": "Trượt ranh giới câu do phân đoạn dịch."}
+{"row_idx": 1552, "real_label": "PARTIAL", "reason": "Trượt ranh giới ngắt câu so với bản gốc."}
+{"row_idx": 1553, "real_label": "CLEAN", "reason": "Dịch đúng phần công dụng làm đồ dùng."}
+{"row_idx": 1554, "real_label": "CLEAN", "reason": "Nguồn gỗ và tên gỗ dịch chuẩn."}
+{"row_idx": 1555, "real_label": "CLEAN", "reason": "Mô tả cột nhà và gỗ gụ khớp hoàn toàn."}
+{"row_idx": 1556, "real_label": "CLEAN", "reason": "Các loại gỗ trắng, đỏ, dạ dịch đúng."}
+{"row_idx": 1557, "real_label": "CLEAN", "reason": "Gỗ hoa mộc dịch chính xác."}
+{"row_idx": 1558, "real_label": "CLEAN", "reason": "Hoạt động buôn bán gỗ tháng 8 dịch đúng."}
+{"row_idx": 1559, "real_label": "CLEAN", "reason": "Giá cả và tên gọi cột lớn cột nhỏ khớp."}
+{"row_idx": 1560, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn"}
+{"row_idx": 1561, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn"}
+{"row_idx": 1562, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn"}
+{"row_idx": 1563, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn"}
+{"row_idx": 1564, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn"}
+{"row_idx": 1565, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn"}
+{"row_idx": 1566, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn"}
+{"row_idx": 1567, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn"}
+{"row_idx": 1568, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn"}
+{"row_idx": 1569, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn"}
+{"row_idx": 1570, "real_label": "PARTIAL", "reason": "Trượt ranh giới câu do lỗi OCR bản Hán"}
+{"row_idx": 1571, "real_label": "PARTIAL", "reason": "Trượt ranh giới nội dung câu"}
+{"row_idx": 1572, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn"}
+{"row_idx": 1573, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn"}
+{"row_idx": 1574, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn"}
+{"row_idx": 1575, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn"}
+{"row_idx": 1576, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn"}
+{"row_idx": 1577, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn"}
+{"row_idx": 1578, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn"}
+{"row_idx": 1579, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn"}
+{"row_idx": 1580, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn, nội dung khớp nhau."}
+{"row_idx": 1581, "real_label": "CLEAN", "reason": "Hai vế dịch sát nghĩa và đúng ranh giới."}
+{"row_idx": 1582, "real_label": "CLEAN", "reason": "Bản dịch tương ứng chính xác với nội dung chữ Hán."}
+{"row_idx": 1583, "real_label": "CLEAN", "reason": "Khớp hoàn toàn ý nghĩa và ranh giới câu."}
+{"row_idx": 1584, "real_label": "CLEAN", "reason": "Đầy đủ các địa danh và loại gỗ được liệt kê."}
+{"row_idx": 1585, "real_label": "CLEAN", "reason": "Dịch đúng tên địa danh và các loại gỗ."}
+{"row_idx": 1586, "real_label": "CLEAN", "reason": "Nội dung lịch sử và số liệu dịch chính xác."}
+{"row_idx": 1587, "real_label": "CLEAN", "reason": "Khớp nghĩa chặt chẽ về việc đốn củi và lấy gỗ."}
+{"row_idx": 1588, "real_label": "CLEAN", "reason": "Bản dịch tương ứng tốt với đoạn chữ Hán."}
+{"row_idx": 1589, "real_label": "CLEAN", "reason": "Dịch đúng ý nghĩa sử dụng làm phòng ốc."}
+{"row_idx": 1590, "real_label": "CLEAN", "reason": "Khớp nội dung về việc sai người đi lấy củi."}
+{"row_idx": 1591, "real_label": "CLEAN", "reason": "Đúng nghĩa về việc đốt than của trường tiền."}
+{"row_idx": 1592, "real_label": "CLEAN", "reason": "Khớp nội dung nói về gạch ngói."}
+{"row_idx": 1593, "real_label": "CLEAN", "reason": "Mô tả gỗ trắc mật tại Thuận Quảng chính xác."}
+{"row_idx": 1594, "real_label": "CLEAN", "reason": "Dịch đúng tính chất và công dụng của loại gỗ."}
+{"row_idx": 1595, "real_label": "CLEAN", "reason": "Mô tả loại gỗ có sắc trắng như ngà voi rất khớp."}
+{"row_idx": 1596, "real_label": "CLEAN", "reason": "Dịch đúng về gỗ hồng hay gỗ sơn."}
+{"row_idx": 1597, "real_label": "CLEAN", "reason": "Khớp hoàn toàn mô tả về gỗ giáng hương."}
+{"row_idx": 1598, "real_label": "CLEAN", "reason": "Dịch đúng địa danh và đặc điểm cây."}
+{"row_idx": 1599, "real_label": "CLEAN", "reason": "Mô tả lá, quả và hạt cây hoàn toàn khớp."}
+{"row_idx": 1600, "real_label": "CLEAN", "reason": "Hai vế dịch khớp nội dung và ranh giới."}
+{"row_idx": 1601, "real_label": "CLEAN", "reason": "Hai vế dịch khớp nội dung và ranh giới."}
+{"row_idx": 1602, "real_label": "CLEAN", "reason": "Hai vế tương đương nghĩa và bám sát nhau."}
+{"row_idx": 1603, "real_label": "CLEAN", "reason": "Dịch đúng ý, trọn vẹn mạch văn."}
+{"row_idx": 1604, "real_label": "CLEAN", "reason": "Khớp chính xác các con số và ý nghĩa."}
+{"row_idx": 1605, "real_label": "CLEAN", "reason": "Địa danh Cam Lộ và Đăng Xương khớp rõ."}
+{"row_idx": 1606, "real_label": "CLEAN", "reason": "Miêu tả cách lấy nhựa dầu rái ăn khớp tốt."}
+{"row_idx": 1607, "real_label": "CLEAN", "reason": "Dịch trọn vẹn quy trình lấy nhựa dầu."}
+{"row_idx": 1608, "real_label": "CLEAN", "reason": "Nội dung sắc dầu trắng và không nộp thuế khớp nhau."}
+{"row_idx": 1609, "real_label": "CLEAN", "reason": "Phú Yên, Quy Nhơn và dầu đen được dịch chuẩn."}
+{"row_idx": 1610, "real_label": "CLEAN", "reason": "Lệ nộp dầu thôn Phúc Yên khớp hoàn toàn."}
+{"row_idx": 1611, "real_label": "CLEAN", "reason": "Chi tiết mây/tre và số lượng bó khớp."}
+{"row_idx": 1612, "real_label": "CLEAN", "reason": "Hồ tiêu và thời gian thu hoạch khớp nhau."}
+{"row_idx": 1613, "real_label": "CLEAN", "reason": "Cách trồng hồ tiêu được dịch đúng."}
+{"row_idx": 1614, "real_label": "CLEAN", "reason": "Thời gian 5 năm có quả dịch sát nghĩa."}
+{"row_idx": 1615, "real_label": "CLEAN", "reason": "Đoan quận công mua chở về thành lệ."}
+{"row_idx": 1616, "real_label": "CLEAN", "reason": "Lệ mua hồ tiêu tháng 5 khớp chuẩn."}
+{"row_idx": 1617, "real_label": "CLEAN", "reason": "Giá tiền và việc chở về phố Thanh Hà khớp."}
+{"row_idx": 1618, "real_label": "CLEAN", "reason": "Hồ tiêu trắng đen và trọng lượng bao khớp."}
+{"row_idx": 1619, "real_label": "CLEAN", "reason": "Tổng Bái Trời và số mẫu ruộng khớp chuẩn."}
+{"row_idx": 1620, "real_label": "PARTIAL", "reason": "Dịch ý cơ bản nhưng lệch trượt ranh giới đoạn"}
+{"row_idx": 1621, "real_label": "CLEAN", "reason": "Hai vế khớp đúng nội dung và ý nghĩa"}
+{"row_idx": 1622, "real_label": "CLEAN", "reason": "Dịch trọn vẹn thông tin về gỗ mít và kích thước"}
+{"row_idx": 1623, "real_label": "PARTIAL", "reason": "Thiếu vế sau của câu Hán bị tràn sang dòng tiếp"}
+{"row_idx": 1624, "real_label": "PARTIAL", "reason": "Nhận phần nối tiếp từ câu Hán trước"}
+{"row_idx": 1625, "real_label": "CLEAN", "reason": "Dịch đúng câu thành ngữ cổ"}
+{"row_idx": 1626, "real_label": "CLEAN", "reason": "Liệt kê tên gọi các loại quả chính xác"}
+{"row_idx": 1627, "real_label": "CLEAN", "reason": "Dịch đúng các loại mít và xoài"}
+{"row_idx": 1628, "real_label": "CLEAN", "reason": "Khớp nghĩa về cau Thuận Hóa"}
+{"row_idx": 1629, "real_label": "CLEAN", "reason": "Khớp nghĩa cách trồng cau và trầu"}
+{"row_idx": 1630, "real_label": "CLEAN", "reason": "Dịch đúng đoạn cau mọc thành rừng ở Quảng Nam"}
+{"row_idx": 1631, "real_label": "CLEAN", "reason": "Dịch đúng các loại chuối ở Thuận Hóa"}
+{"row_idx": 1632, "real_label": "CLEAN", "reason": "Dịch đúng tên chuối sứ"}
+{"row_idx": 1633, "real_label": "CLEAN", "reason": "Dịch đúng chuối bà hương"}
+{"row_idx": 1634, "real_label": "CLEAN", "reason": "Dịch đúng chuối thanh tiêu"}
+{"row_idx": 1635, "real_label": "CLEAN", "reason": "Dịch đúng chuối dai"}
+{"row_idx": 1636, "real_label": "CLEAN", "reason": "Dịch đúng chuối cau"}
+{"row_idx": 1637, "real_label": "CLEAN", "reason": "Dịch đúng khoai sắp đường"}
+{"row_idx": 1638, "real_label": "CLEAN", "reason": "Dịch đúng khoai đầu hèm"}
+{"row_idx": 1639, "real_label": "CLEAN", "reason": "Dịch đúng khoai gừng"}
+{"row_idx": 1640, "real_label": "CLEAN", "reason": "Hai vế dịch đúng nội dung về cây củ nưa và cây dầu."}
+{"row_idx": 1641, "real_label": "CLEAN", "reason": "Bản dịch khớp chính xác địa danh và nội dung."}
+{"row_idx": 1642, "real_label": "CLEAN", "reason": "Nội dung thuế dầu sơn và các khoản miễn dịch khớp."}
+{"row_idx": 1643, "real_label": "CLEAN", "reason": "Khớp chính xác về nghề dệt chiếu lác ở Phù Trạch."}
+{"row_idx": 1644, "real_label": "CLEAN", "reason": "Dịch đúng xã Đại Phước và Tuy Lộc dệt chiếu cói."}
+{"row_idx": 1645, "real_label": "PARTIAL", "reason": "Trượt ranh giới câu do bản Việt dính thêm vế thời gian."}
+{"row_idx": 1646, "real_label": "CLEAN", "reason": "Liệt kê các loại chiếu và số lượng khớp nhau."}
+{"row_idx": 1647, "real_label": "CLEAN", "reason": "Liệt kê các loại chiếu tiếp theo khớp chính xác."}
+{"row_idx": 1648, "real_label": "PARTIAL", "reason": "Bản Việt có chú thích của NXB làm lệch ranh giới."}
+{"row_idx": 1649, "real_label": "PARTIAL", "reason": "Bản Việt chứa chú thích nhà xuất bản cắt ngang."}
+{"row_idx": 1650, "real_label": "CLEAN", "reason": "Khớp số liệu các loại chiếu hoa nộp miếu phủ."}
+{"row_idx": 1651, "real_label": "CLEAN", "reason": "Khớp thông tin xã Nha Phiên phủ Quy Nhơn nộp chiếu."}
+{"row_idx": 1652, "real_label": "CLEAN", "reason": "Khớp thông tin về chiếu ở phủ Phú Yên."}
+{"row_idx": 1653, "real_label": "CLEAN", "reason": "Khớp thuế chiếu mây ở Hải Lăng và các nguồn."}
+{"row_idx": 1654, "real_label": "CLEAN", "reason": "Khớp kích thước các loại chiếu ở Quảng Nam."}
+{"row_idx": 1655, "real_label": "CLEAN", "reason": "Khớp mô tả về chiếu giai văn xuất từ xứ Bắc."}
+{"row_idx": 1656, "real_label": "CLEAN", "reason": "Khớp mô tả về chiếu mây hoa."}
+{"row_idx": 1657, "real_label": "CLEAN", "reason": "Khớp mô tả nón ở Thuận Hoá."}
+{"row_idx": 1658, "real_label": "CLEAN", "reason": "Khớp mô tả nón ở Triều Sơn, Phú Vang."}
+{"row_idx": 1659, "real_label": "CLEAN", "reason": "Khớp nội dung nghề làm giấy ở Đốc Sơ và Phú Yên."}
+{"row_idx": 1660, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn"}
+{"row_idx": 1661, "real_label": "CLEAN", "reason": "Nội dung Hán Việt tương ứng chính xác"}
+{"row_idx": 1662, "real_label": "PARTIAL", "reason": "Bản dịch bị trộn lẫn các địa danh khác nhau"}
+{"row_idx": 1663, "real_label": "CLEAN", "reason": "Khớp đúng nghĩa và ranh giới câu"}
+{"row_idx": 1664, "real_label": "CLEAN", "reason": "Đầy đủ thông tin lương bổng và đội ngũ"}
+{"row_idx": 1665, "real_label": "CLEAN", "reason": "Khớp chính xác số lượng người thêm"}
+{"row_idx": 1666, "real_label": "PARTIAL", "reason": "Thiếu sót một vài chi tiết định mức cuối câu"}
+{"row_idx": 1667, "real_label": "CLEAN", "reason": "Dịch đúng định mức sắt và than"}
+{"row_idx": 1668, "real_label": "CLEAN", "reason": "Đúng thông tin về ty thợ nội súng Hoàng Giang"}
+{"row_idx": 1669, "real_label": "CLEAN", "reason": "Khớp lương lính"}
+{"row_idx": 1670, "real_label": "CLEAN", "reason": "Công việc làm như trên"}
+{"row_idx": 1671, "real_label": "CLEAN", "reason": "Phân chia công việc thợ thuyền chính xác"}
+{"row_idx": 1672, "real_label": "CLEAN", "reason": "Thuận Hóa hai đội ty thợ đúc"}
+{"row_idx": 1673, "real_label": "CLEAN", "reason": "Phường đúc Phú Xuân và các sản phẩm"}
+{"row_idx": 1674, "real_label": "CLEAN", "reason": "Đội than gỗ lập thời Vĩnh Khánh"}
+{"row_idx": 1675, "real_label": "CLEAN", "reason": "Số lượng quân nhân và thuế than"}
+{"row_idx": 1676, "real_label": "PARTIAL", "reason": "Bản Việt dịch gộp ý một số xã"}
+{"row_idx": 1677, "real_label": "PARTIAL", "reason": "Trượt ranh giới dịch tên xã và thợ thiếc"}
+{"row_idx": 1678, "real_label": "CLEAN", "reason": "Giá thiếc và sản phẩm đồ chạm vẽ"}
+{"row_idx": 1679, "real_label": "CLEAN", "reason": "Lễ vật dâng mừng ngày sinh nhật"}
+{"row_idx": 1680, "real_label": "MISMATCH", "reason": "Hai vế không khớp nội dung do lỗi OCR nặng."}
+{"row_idx": 1681, "real_label": "CLEAN", "reason": "Bản dịch khớp chính xác nội dung chữ Hán."}
+{"row_idx": 1682, "real_label": "CLEAN", "reason": "Nội dung và ngữ cảnh khớp hoàn toàn."}
+{"row_idx": 1683, "real_label": "CLEAN", "reason": "Vế Hán và Việt tương ứng chính xác."}
+{"row_idx": 1684, "real_label": "CLEAN", "reason": "Dịch đúng ý nghĩa câu sứ diêu biến."}
+{"row_idx": 1685, "real_label": "CLEAN", "reason": "Khớp trọn vẹn ý nghĩa đồng hồ Tây phương."}
+{"row_idx": 1686, "real_label": "CLEAN", "reason": "Dịch đúng miêu tả chi tiết chiếc đồng hồ."}
+{"row_idx": 1687, "real_label": "CLEAN", "reason": "Khớp nghĩa các phương vị giờ Tý, Ngọ, Mão, Dậu."}
+{"row_idx": 1688, "real_label": "CLEAN", "reason": "Dịch đúng phần chia bát can và tứ duy."}
+{"row_idx": 1689, "real_label": "CLEAN", "reason": "Khớp chính xác quy luật tính số khắc."}
+{"row_idx": 1690, "real_label": "CLEAN", "reason": "Dịch chuẩn xác số giờ và khắc."}
+{"row_idx": 1691, "real_label": "CLEAN", "reason": "Khớp miêu tả hai chiếc kim đồng hồ."}
+{"row_idx": 1692, "real_label": "CLEAN", "reason": "Dịch đúng miêu tả cấu tạo mặt sau và hai bên."}
+{"row_idx": 1693, "real_label": "CLEAN", "reason": "Khớp chi tiết các trụ đồng và bánh xe."}
+{"row_idx": 1694, "real_label": "CLEAN", "reason": "Dịch đúng phần chuông và dùi gõ."}
+{"row_idx": 1695, "real_label": "CLEAN", "reason": "Khớp miêu tả giá đỡ đồng hồ."}
+{"row_idx": 1696, "real_label": "CLEAN", "reason": "Dịch chính xác hệ thống dây tơ và quả chì."}
+{"row_idx": 1697, "real_label": "CLEAN", "reason": "Khớp trọng lượng và nguyên lý chuyển động."}
+{"row_idx": 1698, "real_label": "CLEAN", "reason": "Dịch đúng thao tác vận hành quả chì."}
+{"row_idx": 1699, "real_label": "CLEAN", "reason": "Khớp miêu tả quả lắc và bộ điều tiết thời gian."}
+{"row_idx": 1700, "real_label": "CLEAN", "reason": "Hán và Việt dịch khớp trọn vẹn nội dung."}
+{"row_idx": 1701, "real_label": "CLEAN", "reason": "Hán và Việt tương ứng chính xác đoạn giờ mùi."}
+{"row_idx": 1702, "real_label": "CLEAN", "reason": "Nội dung Hán Việt tương ứng chuẩn xác."}
+{"row_idx": 1703, "real_label": "CLEAN", "reason": "Dịch đúng và đủ ý các giờ tiếp theo."}
+{"row_idx": 1704, "real_label": "CLEAN", "reason": "Đoạn mô tả mái che đồng hồ khớp nhau."}
+{"row_idx": 1705, "real_label": "CLEAN", "reason": "Mô tả các mặt kính và cửa sổ khớp nhau."}
+{"row_idx": 1706, "real_label": "CLEAN", "reason": "Dịch đúng ý Từ Tâm bá không sửa chữa."}
+{"row_idx": 1707, "real_label": "CLEAN", "reason": "Khớp đoạn khách Ma Cao tên Tài Phú."}
+{"row_idx": 1708, "real_label": "CLEAN", "reason": "Khớp đoạn thợ kính Nguyễn Văn Tú sửa chữa."}
+{"row_idx": 1709, "real_label": "CLEAN", "reason": "Khớp đoạn chế tạo đồng hồ hạng trung."}
+{"row_idx": 1710, "real_label": "CLEAN", "reason": "Khớp đoạn đo với bóng mặt trời không sai."}
+{"row_idx": 1711, "real_label": "CLEAN", "reason": "Khớp thông tin quê quán của Văn Tú."}
+{"row_idx": 1712, "real_label": "CLEAN", "reason": "Khớp đoạn học Hoà Lan và làm kính thiên lý."}
+{"row_idx": 1713, "real_label": "CLEAN", "reason": "Khớp đoạn 74 tuổi mắt vẫn tinh."}
+{"row_idx": 1714, "real_label": "CLEAN", "reason": "Khớp thông tin gia đình con cháu Văn Tú."}
+{"row_idx": 1715, "real_label": "CLEAN", "reason": "Khớp đoạn chế tạo thêm bánh xe đồng."}
+{"row_idx": 1716, "real_label": "CLEAN", "reason": "Khớp đoạn chi tiết các phiến đồng chỉ ngày tháng."}
+{"row_idx": 1717, "real_label": "CLEAN", "reason": "Khớp đoạn chu kỳ quay và sự tuyệt diệu."}
+{"row_idx": 1718, "real_label": "CLEAN", "reason": "Khớp mô tả đồng hồ Tây phương đưa sang."}
+{"row_idx": 1719, "real_label": "CLEAN", "reason": "Khớp đoạn chất đồng tốt và cấu trúc bên trong."}
+{"row_idx": 1720, "real_label": "CLEAN", "reason": "Dịch đúng trọn vẹn, ranh giới khớp"}
+{"row_idx": 1721, "real_label": "PARTIAL", "reason": "Trượt ranh giới câu, lệch cụm từ"}
+{"row_idx": 1722, "real_label": "PARTIAL", "reason": "Trượt ranh giới, dịch chéo vị trí"}
+{"row_idx": 1723, "real_label": "PARTIAL", "reason": "Trượt ranh giới mệnh đề liên tục"}
+{"row_idx": 1724, "real_label": "CLEAN", "reason": "Hai vế khớp đúng nghĩa"}
+{"row_idx": 1725, "real_label": "CLEAN", "reason": "Nội dung dịch chính xác"}
+{"row_idx": 1726, "real_label": "PARTIAL", "reason": "Bản Việt dính thêm nội dung câu sau"}
+{"row_idx": 1727, "real_label": "CLEAN", "reason": "Khớp trọn vẹn đoạn mô tả đồng hồ"}
+{"row_idx": 1728, "real_label": "PARTIAL", "reason": "Trượt ranh giới do OCR phức tạp"}
+{"row_idx": 1729, "real_label": "CLEAN", "reason": "Nội dung phản ánh đúng vế Hán"}
+{"row_idx": 1730, "real_label": "CLEAN", "reason": "Dịch nghĩa mặt sau đồng hồ khớp"}
+{"row_idx": 1731, "real_label": "CLEAN", "reason": "Khớp nghĩa hai vế"}
+{"row_idx": 1732, "real_label": "CLEAN", "reason": "Đúng vế điều kiện đồng hồ"}
+{"row_idx": 1733, "real_label": "PARTIAL", "reason": "Bản Việt dịch vế ngọc hạc đính trượt đoạn"}
+{"row_idx": 1734, "real_label": "CLEAN", "reason": "Khớp nghĩa phòng rắn và xuất xứ"}
+{"row_idx": 1735, "real_label": "CLEAN", "reason": "Trích dẫn Võ bị chí khớp"}
+{"row_idx": 1736, "real_label": "CLEAN", "reason": "Nước Bột Nê khớp hoàn toàn"}
+{"row_idx": 1737, "real_label": "PARTIAL", "reason": "Trượt ranh giới câu về ngọc hoàn chiếu"}
+{"row_idx": 1738, "real_label": "PARTIAL", "reason": "Trượt ranh giới câu mô tả sắc ngọc"}
+{"row_idx": 1739, "real_label": "CLEAN", "reason": "Khớp trọn vẹn đoạn cuối về giá trị"}
+{"row_idx": 1740, "real_label": "CLEAN", "reason": "Dịch đúng và khớp trọn vẹn nội dung hai vế."}
+{"row_idx": 1741, "real_label": "CLEAN", "reason": "Dịch đúng nội dung mô tả vật dụng thủy tinh."}
+{"row_idx": 1742, "real_label": "CLEAN", "reason": "Khớp nghĩa hoàn toàn về đá mắt rắn."}
+{"row_idx": 1743, "real_label": "CLEAN", "reason": "Khớp chính xác nhận biết ngọc thật và giả."}
+{"row_idx": 1744, "real_label": "PARTIAL", "reason": "Trượt ranh giới câu do vế Hán-Việt bị dịch dồn."}
+{"row_idx": 1745, "real_label": "PARTIAL", "reason": "Trượt ranh giới câu liền kề của đoạn hổ phách."}
+{"row_idx": 1746, "real_label": "PARTIAL", "reason": "Lệch ranh giới câu dịch gỗ tử đàn và xà cừ."}
+{"row_idx": 1747, "real_label": "CLEAN", "reason": "Khớp ý nghĩa về xà cừ Quảng Nam."}
+{"row_idx": 1748, "real_label": "CLEAN", "reason": "Dịch đúng quy định mua nộp xà cừ."}
+{"row_idx": 1749, "real_label": "CLEAN", "reason": "Khớp nghĩa các đồ vật làm bằng xà cừ."}
+{"row_idx": 1750, "real_label": "PARTIAL", "reason": "Trượt ranh giới sang đoạn huyền phách Hà Tiên."}
+{"row_idx": 1751, "real_label": "PARTIAL", "reason": "Trượt ranh giới dịch kỳ nam và huyền phách."}
+{"row_idx": 1752, "real_label": "PARTIAL", "reason": "Trượt ranh giới phần xuất xứ trầm hương."}
+{"row_idx": 1753, "real_label": "CLEAN", "reason": "Khớp tên các loại gió kết trầm."}
+{"row_idx": 1754, "real_label": "CLEAN", "reason": "Dịch đúng phương pháp nhận biết cây có trầm."}
+{"row_idx": 1755, "real_label": "PARTIAL", "reason": "Trượt ranh giới mô tả đội am sơn."}
+{"row_idx": 1756, "real_label": "CLEAN", "reason": "Khớp phân loại phẩm chất trầm hương."}
+{"row_idx": 1757, "real_label": "CLEAN", "reason": "Đúng câu tục ngữ phân định trầm."}
+{"row_idx": 1758, "real_label": "CLEAN", "reason": "Khớp cách phân biệt trầm và kỳ."}
+{"row_idx": 1759, "real_label": "CLEAN", "reason": "Dịch chính xác đặc tính khói và chất của trầm kỳ."}
+{"row_idx": 1760, "real_label": "CLEAN", "reason": "Dịch đúng và đủ ý nghĩa của câu chữ Hán."}
+{"row_idx": 1761, "real_label": "CLEAN", "reason": "Hai vế khớp hoàn toàn nội dung về chữa bệnh."}
+{"row_idx": 1762, "real_label": "CLEAN", "reason": "Bản dịch nghĩa chính xác, sát ý câu gốc."}
+{"row_idx": 1763, "real_label": "CLEAN", "reason": "Khớp trọn vẹn cách bảo quản và phơi hương."}
+{"row_idx": 1764, "real_label": "CLEAN", "reason": "Dịch đúng phần ghi chú về người xưa nói."}
+{"row_idx": 1765, "real_label": "CLEAN", "reason": "Dịch đúng địa danh và trích dẫn trong sách."}
+{"row_idx": 1766, "real_label": "CLEAN", "reason": "Dịch sát nghĩa cách nhận biết trầm hương."}
+{"row_idx": 1767, "real_label": "CLEAN", "reason": "Khớp các loại thanh quý, trầm hương, kê cốt."}
+{"row_idx": 1768, "real_label": "CLEAN", "reason": "Dịch đúng các nơi sản xuất trầm hương."}
+{"row_idx": 1769, "real_label": "CLEAN", "reason": "Khớp nghĩa các phân loại Lục Dương, Tam Lạc."}
+{"row_idx": 1770, "real_label": "CLEAN", "reason": "Dịch sát nghĩa về phẩm chất trầm hương."}
+{"row_idx": 1771, "real_label": "CLEAN", "reason": "Khớp nghĩa sắc đen sắc vàng."}
+{"row_idx": 1772, "real_label": "CLEAN", "reason": "Dịch đúng các hình dạng sừng tê, miệng én."}
+{"row_idx": 1773, "real_label": "CLEAN", "reason": "Khớp nghĩa đối chiếu với người đi hái hương."}
+{"row_idx": 1774, "real_label": "CLEAN", "reason": "Dịch chuẩn xác đoạn dẫn sách Bản thảo bị yếu."}
+{"row_idx": 1775, "real_label": "CLEAN", "reason": "Khớp nghĩa tính vị và công dụng của trầm hương."}
+{"row_idx": 1776, "real_label": "CLEAN", "reason": "Dịch đúng tác dụng lý khí điều hòa."}
+{"row_idx": 1777, "real_label": "CLEAN", "reason": "Khớp nghĩa bổ mệnh môn, tráng dương."}
+{"row_idx": 1778, "real_label": "CLEAN", "reason": "Dịch đúng các chứng bệnh được trị liệu."}
+{"row_idx": 1779, "real_label": "CLEAN", "reason": "Khớp trọn vẹn vế cuối cùng về sắc đen chìm nước."}
+{"row_idx": 1780, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn nghĩa"}
+{"row_idx": 1781, "real_label": "PARTIAL", "reason": "Bản Hán và Việt dịch chưa hoàn toàn khớp từng chi tiết"}
+{"row_idx": 1782, "real_label": "PARTIAL", "reason": "Nội dung lõi tương đồng nhưng ranh giới câu trượt nhẹ"}
+{"row_idx": 1783, "real_label": "PARTIAL", "reason": "Khớp một phần nghĩa, sai lệch một số từ khóa"}
+{"row_idx": 1784, "real_label": "CLEAN", "reason": "Ý nghĩa hai bên tương đương và trọn vẹn"}
+{"row_idx": 1785, "real_label": "CLEAN", "reason": "Dịch đúng và đủ ý về địa danh và thợ dệt"}
+{"row_idx": 1786, "real_label": "CLEAN", "reason": "Phản ánh chính xác nội dung tổ tiên làm nghề dệt"}
+{"row_idx": 1787, "real_label": "CLEAN", "reason": "Các loại hàng lụa gấm được dịch chính xác"}
+{"row_idx": 1788, "real_label": "CLEAN", "reason": "Vế Hán và Việt tương ứng trọn vẹn"}
+{"row_idx": 1789, "real_label": "PARTIAL", "reason": "Trượt ranh giới câu và các con số tài chính"}
+{"row_idx": 1790, "real_label": "PARTIAL", "reason": "Độ lệch về số liệu và tên gọi địa danh"}
+{"row_idx": 1791, "real_label": "CLEAN", "reason": "Dịch khớp địa danh và số lượng nộp thuế"}
+{"row_idx": 1792, "real_label": "CLEAN", "reason": "Khớp hoàn toàn thông tin nộp thuế phủ Thăng Hoa"}
+{"row_idx": 1793, "real_label": "CLEAN", "reason": "Số liệu thuế lụa phủ Điện Bàn khớp chính xác"}
+{"row_idx": 1794, "real_label": "CLEAN", "reason": "Nội dung kích thước lụa Đoan quốc công tương ứng tốt"}
+{"row_idx": 1795, "real_label": "CLEAN", "reason": "Dịch đúng các khoản thuế lụa và lễ vật"}
+{"row_idx": 1796, "real_label": "CLEAN", "reason": "Khớp trọn vẹn ý về thợ dệt và giá gấm"}
+{"row_idx": 1797, "real_label": "CLEAN", "reason": "Dịch đúng các lễ vật dịp tết Nguyên Đán"}
+{"row_idx": 1798, "real_label": "CLEAN", "reason": "Các lễ vật sinh nhật được dịch chuẩn xác"}
+{"row_idx": 1799, "real_label": "CLEAN", "reason": "Thông tin thợ dệt lĩnh bóng Quảng Nam tương ứng tốt"}
+{"row_idx": 1800, "real_label": "MISMATCH", "reason": "Hai vế không khớp nội dung địa danh và sản vật."}
+{"row_idx": 1801, "real_label": "CLEAN", "reason": "Dịch đúng nội dung thợ thêu Phú Vang."}
+{"row_idx": 1802, "real_label": "CLEAN", "reason": "Đàn bà thêu cổ áo và túi trầu."}
+{"row_idx": 1803, "real_label": "CLEAN", "reason": "Dệt mũ mã vĩ xã Quảng Xuyên huyện Hương Trà."}
+{"row_idx": 1804, "real_label": "CLEAN", "reason": "Chế mũ đạo sĩ khảm hổ phách."}
+{"row_idx": 1805, "real_label": "MISMATCH", "reason": "Nội dung chữ Hán và tiếng Việt không khớp nhau."}
+{"row_idx": 1806, "real_label": "CLEAN", "reason": "Các xã Bình Xá, Võ Xá huyện Lệ Thuỷ dệt lụa."}
+{"row_idx": 1807, "real_label": "CLEAN", "reason": "Năm Cảnh Hưng thứ 5 nghe truyền câu sấm."}
+{"row_idx": 1808, "real_label": "CLEAN", "reason": "Tám đời trở về Trung Nguyên xưng vương hiệu."}
+{"row_idx": 1809, "real_label": "CLEAN", "reason": "Hạ lệnh kiểu áo mũ mới cho quan văn võ."}
+{"row_idx": 1810, "real_label": "CLEAN", "reason": "Áo dùng vóc đoạn, trang sức vàng."}
+{"row_idx": 1811, "real_label": "CLEAN", "reason": "Lệnh trai gái hai xứ đổi áo quần Bắc quốc."}
+{"row_idx": 1812, "real_label": "CLEAN", "reason": "Phụ nữ mặc áo ngắn hẹp tay."}
+{"row_idx": 1813, "real_label": "CLEAN", "reason": "Trải hơn 30 năm, thơ Trần Duy Trung."}
+{"row_idx": 1814, "real_label": "CLEAN", "reason": "Mùa xuân năm Bính Thân đặt nha Trấn phủ."}
+{"row_idx": 1815, "real_label": "CLEAN", "reason": "Y phục bản quốc có chế độ riêng."}
+{"row_idx": 1816, "real_label": "CLEAN", "reason": "Kính vâng thượng đức dẹp yên cõi biên."}
+{"row_idx": 1817, "real_label": "CLEAN", "reason": "Đổi theo thể chế nước nhà nếu mặc kiểu khách."}
+{"row_idx": 1818, "real_label": "CLEAN", "reason": "Quy định về vải lụa và quan chức."}
+{"row_idx": 1819, "real_label": "CLEAN", "reason": "Thường phục ngắn tay cửa ống tay tuỳ tiện."}
+{"row_idx": 1820, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn, ranh giới câu khớp."}
+{"row_idx": 1821, "real_label": "PARTIAL", "reason": "Trượt ranh giới dịch gộp ý câu lân cận."}
+{"row_idx": 1822, "real_label": "PARTIAL", "reason": "Trượt ranh giới so với văn bản gốc."}
+{"row_idx": 1823, "real_label": "PARTIAL", "reason": "Bản dịch bị lệch ranh giới mệnh đề."}
+{"row_idx": 1824, "real_label": "CLEAN", "reason": "Nội dung Hán Việt khớp nhau trọn vẹn."}
+{"row_idx": 1825, "real_label": "CLEAN", "reason": "Nội dung khớp sát nghĩa từng phần."}
+{"row_idx": 1826, "real_label": "PARTIAL", "reason": "Trượt ranh giới các vế liệt kê đồ đạc."}
+{"row_idx": 1827, "real_label": "PARTIAL", "reason": "Lệch ranh giới câu do gộp ý."}
+{"row_idx": 1828, "real_label": "CLEAN", "reason": "Ý nghĩa hai bên khớp hoàn toàn."}
+{"row_idx": 1829, "real_label": "PARTIAL", "reason": "Bản Việt kéo dài sang cả nội dung câu sau."}
+{"row_idx": 1830, "real_label": "PARTIAL", "reason": "Trượt ranh giới câu giữa Hán và Việt."}
+{"row_idx": 1831, "real_label": "PARTIAL", "reason": "Lệch ranh giới mệnh đề liên tiếp."}
+{"row_idx": 1832, "real_label": "PARTIAL", "reason": "Trượt ranh giới nội dung nhân vật."}
+{"row_idx": 1833, "real_label": "CLEAN", "reason": "Hai vế khớp khá sát về thông tin chi tiết."}
+{"row_idx": 1834, "real_label": "PARTIAL", "reason": "Trượt ranh giới ý nghĩa câu."}
+{"row_idx": 1835, "real_label": "PARTIAL", "reason": "Bản dịch gom nhiều ý của câu gốc."}
+{"row_idx": 1836, "real_label": "CLEAN", "reason": "Nội dung dịch chính xác tình tiết lịch sử."}
+{"row_idx": 1837, "real_label": "CLEAN", "reason": "Hai vế tương ứng chính xác sự kiện."}
+{"row_idx": 1838, "real_label": "CLEAN", "reason": "Dịch đúng các mốc sự kiện và nhân vật."}
+{"row_idx": 1839, "real_label": "CLEAN", "reason": "Khớp trọn vẹn ý nghĩa toàn câu."}
+{"row_idx": 1840, "real_label": "CLEAN", "reason": "Dịch đúng nội dung và ranh giới câu."}
+{"row_idx": 1841, "real_label": "CLEAN", "reason": "Dịch đúng ý và khớp ranh giới câu."}
+{"row_idx": 1842, "real_label": "CLEAN", "reason": "Nội dung và ranh giới tương ứng chính xác."}
+{"row_idx": 1843, "real_label": "CLEAN", "reason": "Bản dịch khớp nghĩa và ranh giới câu."}
+{"row_idx": 1844, "real_label": "CLEAN", "reason": "Dịch đúng trọn vẹn từng vế."}
+{"row_idx": 1845, "real_label": "CLEAN", "reason": "Ý nghĩa và ranh giới hoàn toàn khớp."}
+{"row_idx": 1846, "real_label": "CLEAN", "reason": "Khớp chính xác nội dung câu."}
+{"row_idx": 1847, "real_label": "CLEAN", "reason": "Dịch đúng nghĩa từng chi tiết."}
+{"row_idx": 1848, "real_label": "CLEAN", "reason": "Khớp nội dung và ranh giới câu."}
+{"row_idx": 1849, "real_label": "CLEAN", "reason": "Dịch đúng hoàn toàn nội dung câu."}
+{"row_idx": 1850, "real_label": "CLEAN", "reason": "Ý nghĩa và cấu trúc câu tương ứng."}
+{"row_idx": 1851, "real_label": "CLEAN", "reason": "Khớp trọn vẹn nghĩa và ranh giới."}
+{"row_idx": 1852, "real_label": "CLEAN", "reason": "Bản dịch tương ứng chính xác."}
+{"row_idx": 1853, "real_label": "CLEAN", "reason": "Khớp nghĩa và ranh giới câu."}
+{"row_idx": 1854, "real_label": "CLEAN", "reason": "Dịch đúng các sự kiện và nhân vật."}
+{"row_idx": 1855, "real_label": "CLEAN", "reason": "Khớp nội dung chính xác."}
+{"row_idx": 1856, "real_label": "CLEAN", "reason": "Dịch đúng hoàn toàn mệnh đề câu."}
+{"row_idx": 1857, "real_label": "CLEAN", "reason": "Khớp nghĩa và ranh giới."}
+{"row_idx": 1858, "real_label": "CLEAN", "reason": "Bản dịch tương ứng chuẩn xác."}
+{"row_idx": 1859, "real_label": "CLEAN", "reason": "Dịch đúng trọn vẹn câu."}
+{"row_idx": 1860, "real_label": "PARTIAL", "reason": "Trượt ranh giới câu nhẹ với phần đầu bản Hán"}
+{"row_idx": 1861, "real_label": "PARTIAL", "reason": "Trượt ranh giới dịch ý giữa chữ Hán và tiếng Việt"}
+{"row_idx": 1862, "real_label": "PARTIAL", "reason": "Danh sách sản vật bị lệch ranh giới câu"}
+{"row_idx": 1863, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn của nhau"}
+{"row_idx": 1864, "real_label": "PARTIAL", "reason": "Trượt ranh giới tên phủ và ý nghĩa"}
+{"row_idx": 1865, "real_label": "PARTIAL", "reason": "Sai lệch ranh giới địa danh và ý nghĩa"}
+{"row_idx": 1866, "real_label": "CLEAN", "reason": "Hai vế khớp nội dung và ranh giới"}
+{"row_idx": 1867, "real_label": "CLEAN", "reason": "Hai vế dịch sát nghĩa và đúng ranh giới"}
+{"row_idx": 1868, "real_label": "PARTIAL", "reason": "Trượt ranh giới phần cuối câu"}
+{"row_idx": 1869, "real_label": "PARTIAL", "reason": "Các số liệu và chức sắc khớp nhưng trượt ranh giới"}
+{"row_idx": 1870, "real_label": "PARTIAL", "reason": "Liệt kê số liệu bị lệch ranh giới câu"}
+{"row_idx": 1871, "real_label": "PARTIAL", "reason": "Khớp số liệu tổng nhưng lệch ranh giới dòng"}
+{"row_idx": 1872, "real_label": "PARTIAL", "reason": "Danh mục lễ vật bị trượt ranh giới dòng"}
+{"row_idx": 1873, "real_label": "PARTIAL", "reason": "Liệt kê chức sắc và vật phẩm bị lệch ranh giới"}
+{"row_idx": 1874, "real_label": "PARTIAL", "reason": "Số liệu và vật phẩm khớp nhưng lệch ranh giới"}
+{"row_idx": 1875, "real_label": "CLEAN", "reason": "Vế tổng kết số liệu khớp chính xác"}
+{"row_idx": 1876, "real_label": "PARTIAL", "reason": "Nội dung dài bị trượt ranh giới các phủ"}
+{"row_idx": 1877, "real_label": "CLEAN", "reason": "Ý nghĩa hai vế khớp trọn vẹn"}
+{"row_idx": 1878, "real_label": "CLEAN", "reason": "Hai vế dịch đúng nghĩa hoàn toàn"}
+{"row_idx": 1879, "real_label": "CLEAN", "reason": "Liệt kê số liệu lễ vật Chính Đán khớp chính xác"}
+{"row_idx": 1880, "real_label": "CLEAN", "reason": "Hai vế dịch khớp nội dung chi tiết các khoản lễ"}
+{"row_idx": 1881, "real_label": "CLEAN", "reason": "Nội dung liệt kê các khoản lễ bạc khớp nhau"}
+{"row_idx": 1882, "real_label": "CLEAN", "reason": "Dịch đúng ý về tiền thay và nộp bạc Xá sai"}
+{"row_idx": 1883, "real_label": "PARTIAL", "reason": "Bản Việt dịch chi tiết hơn phần Hán bị OCR mờ"}
+{"row_idx": 1884, "real_label": "CLEAN", "reason": "Khớp nội dung thuế mỡ lợn phủ Triệu Phong"}
+{"row_idx": 1885, "real_label": "CLEAN", "reason": "Khớp ý thuế mỡ lợn xứ Quảng Nam"}
+{"row_idx": 1886, "real_label": "CLEAN", "reason": "Khớp nội dung lễ Tết Chính Đán tại Thuận Hoá"}
+{"row_idx": 1887, "real_label": "CLEAN", "reason": "Khớp liệt kê các chức quan và mức nộp"}
+{"row_idx": 1888, "real_label": "CLEAN", "reason": "Khớp nội dung các khoản tiền trầu và cai đội"}
+{"row_idx": 1889, "real_label": "CLEAN", "reason": "Khớp nội dung cơ đội thuyền và đội trưởng"}
+{"row_idx": 1890, "real_label": "CLEAN", "reason": "Khớp nội dung Trung hầu nội thuỷ và thuyền binh"}
+{"row_idx": 1891, "real_label": "CLEAN", "reason": "Khớp nội dung các tượng cơ và tiền trầu"}
+{"row_idx": 1892, "real_label": "CLEAN", "reason": "Dịch trọn vẹn câu tổng kết đoạn văn"}
+{"row_idx": 1893, "real_label": "CLEAN", "reason": "Khớp địa danh Phú Vang và hai xã làm bánh"}
+{"row_idx": 1894, "real_label": "CLEAN", "reason": "Khớp thông tin xã Mậu Tài, Vu Lai và nghề nấu rượu"}
+{"row_idx": 1895, "real_label": "CLEAN", "reason": "Khớp ý xã Phù Lại cũng tốt"}
+{"row_idx": 1896, "real_label": "CLEAN", "reason": "Khớp ý dân Tây Thành tự chế men nấu rượu"}
+{"row_idx": 1897, "real_label": "CLEAN", "reason": "Khớp ý nộp rượu cho ty Lệnh sử ở Quảng Ngãi"}
+{"row_idx": 1898, "real_label": "CLEAN", "reason": "Khớp ý nộp rượu ở phủ Phú Yên"}
+{"row_idx": 1899, "real_label": "CLEAN", "reason": "Khớp ý nộp rượu hai huyện Đồng Xuân, Tuy Hoà"}
+{"row_idx": 1900, "real_label": "PARTIAL", "reason": "Dịch lệch tên địa danh và chi tiết phụ"}
+{"row_idx": 1901, "real_label": "CLEAN", "reason": "Bản dịch tương đối chính xác nội dung câu"}
+{"row_idx": 1902, "real_label": "PARTIAL", "reason": "Bản Việt dính thêm một phần số lượng của câu sau"}
+{"row_idx": 1903, "real_label": "PARTIAL", "reason": "Trượt ranh giới dịch với câu liền kề trước"}
+{"row_idx": 1904, "real_label": "CLEAN", "reason": "Nội dung Hán Việt khớp đúng trọn vẹn"}
+{"row_idx": 1905, "real_label": "CLEAN", "reason": "Dịch chuẩn xác số lượng và nội dung"}
+{"row_idx": 1906, "real_label": "CLEAN", "reason": "Khớp trọn vẹn thông tin chi tiết và số liệu"}
+{"row_idx": 1907, "real_label": "CLEAN", "reason": "Dịch đúng tên địa danh và số sọt thuế muối"}
+{"row_idx": 1908, "real_label": "CLEAN", "reason": "Khớp chính xác tên xã, huyện và số lượng thuế"}
+{"row_idx": 1909, "real_label": "PARTIAL", "reason": "Bản dịch bị nhầm lẫn ranh giới và tên địa danh OCR"}
+{"row_idx": 1910, "real_label": "CLEAN", "reason": "Dịch sát nghĩa phần mô tả nấu muối thủ công"}
+{"row_idx": 1911, "real_label": "CLEAN", "reason": "Khớp đúng nội dung miêu tả chi tiết lò muối"}
+{"row_idx": 1912, "real_label": "CLEAN", "reason": "Dịch đúng ý lệnh ban ra của triều đình"}
+{"row_idx": 1913, "real_label": "CLEAN", "reason": "Khớp trọn vẹn nội dung miễn thuế và mở lại lò"}
+{"row_idx": 1914, "real_label": "CLEAN", "reason": "Dịch đúng ý ruộng cát đất mặn khẩn hoang"}
+{"row_idx": 1915, "real_label": "CLEAN", "reason": "Khớp chính xác giá cả muối theo mùa"}
+{"row_idx": 1916, "real_label": "CLEAN", "reason": "Dịch đúng tên các xã và lệ đóng thuế"}
+{"row_idx": 1917, "real_label": "CLEAN", "reason": "Khớp địa danh và số lượng lò muối Nam Bố Chính"}
+{"row_idx": 1918, "real_label": "CLEAN", "reason": "Dịch đúng ý Nại thôn và thuế lệ"}
+{"row_idx": 1919, "real_label": "CLEAN", "reason": "Khớp trọn vẹn nghĩa về thuế đinh các xã buôn muối"}
+{"row_idx": 1920, "real_label": "CLEAN", "reason": "Dịch nghĩa đầy đủ và chính xác."}
+{"row_idx": 1921, "real_label": "CLEAN", "reason": "Dịch chính xác thông tin về cá thệ."}
+{"row_idx": 1922, "real_label": "CLEAN", "reason": "Dịch chuẩn xác tên và mô tả cá."}
+{"row_idx": 1923, "real_label": "CLEAN", "reason": "Dịch đúng nghĩa về tôm biển Cửa Eo."}
+{"row_idx": 1924, "real_label": "CLEAN", "reason": "Dịch chính xác tên cá chép Phú Xuân."}
+{"row_idx": 1925, "real_label": "CLEAN", "reason": "Dịch đúng tên và đặc điểm các loại cá."}
+{"row_idx": 1926, "real_label": "CLEAN", "reason": "Dịch khớp trọn vẹn mô tả cá diếc."}
+{"row_idx": 1927, "real_label": "CLEAN", "reason": "Dịch đúng địa danh và sản vật đầm Sam."}
+{"row_idx": 1928, "real_label": "CLEAN", "reason": "Dịch đúng thông tin về Cảnh Dương và phá Hà Trung."}
+{"row_idx": 1929, "real_label": "CLEAN", "reason": "Dịch chính xác đoạn tả cua béo."}
+{"row_idx": 1930, "real_label": "CLEAN", "reason": "Dịch đúng sự tích sò huyết."}
+{"row_idx": 1931, "real_label": "CLEAN", "reason": "Dịch khớp ý phần kết câu chuyện sò."}
+{"row_idx": 1932, "real_label": "CLEAN", "reason": "Dịch chính xác mùa vụ lúa Thuận Hóa."}
+{"row_idx": 1933, "real_label": "CLEAN", "reason": "Dịch đúng các loại nếp."}
+{"row_idx": 1934, "real_label": "CLEAN", "reason": "Dịch khớp tên và đặc điểm lúa gạo."}
+{"row_idx": 1935, "real_label": "CLEAN", "reason": "Dịch đúng tên gọi các giống lúa."}
+{"row_idx": 1936, "real_label": "CLEAN", "reason": "Dịch chính xác hạng lúa hẻo."}
+{"row_idx": 1937, "real_label": "CLEAN", "reason": "Dịch đúng lúa xung và lúa nhé."}
+{"row_idx": 1938, "real_label": "CLEAN", "reason": "Dịch khớp thông tin lúa tám."}
+{"row_idx": 1939, "real_label": "CLEAN", "reason": "Dịch chuẩn xác giống lúa đốc."}
+{"row_idx": 1940, "real_label": "PARTIAL", "reason": "Trượt ranh giới câu lịch tháng gặt/cấy"}
+{"row_idx": 1941, "real_label": "PARTIAL", "reason": "Trượt ranh giới dịch nội dung lúa bát nguyệt"}
+{"row_idx": 1942, "real_label": "PARTIAL", "reason": "Lệch ranh giới câu dịch giống lúa nếp mùa hạ"}
+{"row_idx": 1943, "real_label": "PARTIAL", "reason": "Trượt ranh giới thông tin cấy gặt của lúa mít"}
+{"row_idx": 1944, "real_label": "PARTIAL", "reason": "Trượt ranh giới thông tin nếp ông lão"}
+{"row_idx": 1945, "real_label": "PARTIAL", "reason": "Trượt ranh giới tên lúa tẻ và thời gian"}
+{"row_idx": 1946, "real_label": "PARTIAL", "reason": "Lệch ranh giới thông tin lúa chiên"}
+{"row_idx": 1947, "real_label": "PARTIAL", "reason": "Lệch ranh giới phân loại đất cấy lúa"}
+{"row_idx": 1948, "real_label": "PARTIAL", "reason": "Trượt ranh giới miêu tả lúa nước mặn"}
+{"row_idx": 1949, "real_label": "PARTIAL", "reason": "Trượt ranh giới thông tin nếp trứng"}
+{"row_idx": 1950, "real_label": "PARTIAL", "reason": "Lệch ranh giới miêu tả chăm bạc"}
+{"row_idx": 1951, "real_label": "PARTIAL", "reason": "Trượt ranh giới thông tin chăm xa"}
+{"row_idx": 1952, "real_label": "CLEAN", "reason": "Dịch đúng trọn vẹn thông tin lúa vãi"}
+{"row_idx": 1953, "real_label": "PARTIAL", "reason": "Lệch ranh giới tên các huyện và vụ mùa"}
+{"row_idx": 1954, "real_label": "PARTIAL", "reason": "Trượt ranh giới thông tin lúa hẻo"}
+{"row_idx": 1955, "real_label": "CLEAN", "reason": "Dịch trọn vẹn thông tin lúa nhự, lúa tám"}
+{"row_idx": 1956, "real_label": "PARTIAL", "reason": "Lệch ranh giới thông tin lúa trĩ"}
+{"row_idx": 1957, "real_label": "PARTIAL", "reason": "Trượt ranh giới thông tin lúa bánh lá"}
+{"row_idx": 1958, "real_label": "PARTIAL", "reason": "Lệch ranh giới miêu tả bầu hương và nếp bột"}
+{"row_idx": 1959, "real_label": "PARTIAL", "reason": "Trượt ranh giới mô tả nếp kỳ lân"}
+{"row_idx": 1960, "real_label": "CLEAN", "reason": "Hai vế dịch đúng trọn vẹn tên giống lúa và thời vụ"}
+{"row_idx": 1961, "real_label": "CLEAN", "reason": "Dịch đúng danh sách các loại nếp và lúa gạo"}
+{"row_idx": 1962, "real_label": "CLEAN", "reason": "Khớp chính xác các đặc điểm hạt gạo và cơm"}
+{"row_idx": 1963, "real_label": "CLEAN", "reason": "Nội dung Hán Việt tương ứng chuẩn xác"}
+{"row_idx": 1964, "real_label": "PARTIAL", "reason": "Bản dịch có phần diễn giải thêm bớt đôi chỗ"}
+{"row_idx": 1965, "real_label": "CLEAN", "reason": "Dịch khớp địa danh và đặc điểm ruộng đất"}
+{"row_idx": 1966, "real_label": "CLEAN", "reason": "Khớp nội dung vụ mùa và lúa chiên thông"}
+{"row_idx": 1967, "real_label": "CLEAN", "reason": "Khớp chính xác thời vụ gieo cấy"}
+{"row_idx": 1968, "real_label": "CLEAN", "reason": "Dịch đúng thông tin lúa nước mặn và thời vụ"}
+{"row_idx": 1969, "real_label": "CLEAN", "reason": "Khớp tên giống lúa nếp măng"}
+{"row_idx": 1970, "real_label": "CLEAN", "reason": "Dịch chuẩn các loại nếp và đặc tính"}
+{"row_idx": 1971, "real_label": "CLEAN", "reason": "Khớp thời vụ và nếp hạt cau"}
+{"row_idx": 1972, "real_label": "CLEAN", "reason": "Dịch đúng vụ thu và lúa chăm hót"}
+{"row_idx": 1973, "real_label": "CLEAN", "reason": "Khớp chính xác các loại nếp trứng, nếp bầu hương"}
+{"row_idx": 1974, "real_label": "CLEAN", "reason": "Dịch chuẩn thông tin nếp chăm và ruộng đất"}
+{"row_idx": 1975, "real_label": "CLEAN", "reason": "Khớp nội dung huyện Khang Lộc"}
+{"row_idx": 1976, "real_label": "CLEAN", "reason": "Khớp nội dung so sánh với huyện Lệ Thuỷ"}
+{"row_idx": 1977, "real_label": "CLEAN", "reason": "Dịch đúng địa danh Minh Lãnh và quan điền"}
+{"row_idx": 1978, "real_label": "CLEAN", "reason": "Khớp chính xác tiền thuê ruộng"}
+{"row_idx": 1979, "real_label": "CLEAN", "reason": "Dịch đúng thời hạn trả lại ruộng"}
+{"row_idx": 1980, "real_label": "PARTIAL", "reason": "Trượt ranh giới dịch nội dung đoạn canh tác"}
+{"row_idx": 1981, "real_label": "PARTIAL", "reason": "Trượt ranh giới dịch số lượng trâu cày"}
+{"row_idx": 1982, "real_label": "PARTIAL", "reason": "Trượt ranh giới dịch giá cả tiền nong"}
+{"row_idx": 1983, "real_label": "CLEAN", "reason": "Đúng nghĩa so sánh giá giữa các huyện"}
+{"row_idx": 1984, "real_label": "PARTIAL", "reason": "Trượt ranh giới dịch giá công điền cũ"}
+{"row_idx": 1985, "real_label": "PARTIAL", "reason": "Trượt ranh giới dịch giá công điền mới"}
+{"row_idx": 1986, "real_label": "CLEAN", "reason": "Đúng nghĩa phân phối ruộng và xin lính"}
+{"row_idx": 1987, "real_label": "CLEAN", "reason": "Đúng ý mô tả địa hình Gia Định"}
+{"row_idx": 1988, "real_label": "PARTIAL", "reason": "Trượt ranh giới chiêu mộ dân khai hoang"}
+{"row_idx": 1989, "real_label": "PARTIAL", "reason": "Trượt ranh giới đưa dân đến khai phá"}
+{"row_idx": 1990, "real_label": "PARTIAL", "reason": "Trượt ranh giới khai hoang và mua nô tì"}
+{"row_idx": 1991, "real_label": "PARTIAL", "reason": "Trượt ranh giới giá cả và sinh sống"}
+{"row_idx": 1992, "real_label": "CLEAN", "reason": "Đúng ý làm nghề nông và thu hoạch"}
+{"row_idx": 1993, "real_label": "CLEAN", "reason": "Đúng ý số lượng điền nô nhà giàu"}
+{"row_idx": 1994, "real_label": "PARTIAL", "reason": "Trượt ranh giới trâu bò và giã gạo"}
+{"row_idx": 1995, "real_label": "PARTIAL", "reason": "Trượt ranh giới bán gạo ăn tết"}
+{"row_idx": 1996, "real_label": "CLEAN", "reason": "Đúng ý buôn bán và trang phục"}
+{"row_idx": 1997, "real_label": "CLEAN", "reason": "Đúng ý địa hình sông ngòi chằng chịt"}
+{"row_idx": 1998, "real_label": "CLEAN", "reason": "Đúng ý thương nhân dùng thuyền nhỏ"}
+{"row_idx": 1999, "real_label": "CLEAN", "reason": "Đúng ý mô tả đồng ruộng bát ngát"}
+{"row_idx": 2000, "real_label": "PARTIAL", "reason": "Vế Hán và Việt lệch ranh giới liệt kê các giống lúa."}
+{"row_idx": 2001, "real_label": "PARTIAL", "reason": "Khớp nội dung liệt kê giống nếp nhưng trượt ranh giới."}
+{"row_idx": 2002, "real_label": "CLEAN", "reason": "Hán và Việt khớp chính xác nếp than."}
+{"row_idx": 2003, "real_label": "CLEAN", "reason": "Hán và Việt khớp chính xác nếp tre."}
+{"row_idx": 2004, "real_label": "CLEAN", "reason": "Hán và Việt khớp chính xác nếp sáp."}
+{"row_idx": 2005, "real_label": "CLEAN", "reason": "Hán và Việt khớp chính xác thời vụ gieo cấy lúa."}
+{"row_idx": 2006, "real_label": "PARTIAL", "reason": "Bản Hán thiếu từ cau, bản Việt dịch bổ sung."}
+{"row_idx": 2007, "real_label": "CLEAN", "reason": "Hán và Việt khớp nội dung ngạn ngữ về cau lúa."}

@@ -1,0 +1,61 @@
+{
+  "version": "v3",
+  "params": {
+    "MIN_HAN_CJK_CHARS": 5,
+    "HAN_COMMA_SPLIT_LEN": 25,
+    "MIN_VIET_WORDS": 6,
+    "VIET_LONG_SENT_WORDS": 45,
+    "VIET_COMMA_CHUNK_WORDS": 22
+  },
+  "blocks": {
+    "Cap_01": {
+      "han": {
+        "count": 1145,
+        "total_cjk_chars": 23261,
+        "min_cjk": 5,
+        "avg_cjk": 20.32,
+        "le_4_chars_count": 0
+      },
+      "viet": {
+        "count": 1172,
+        "min_words": 2,
+        "avg_words": 19.31
+      },
+      "filter_info": {}
+    },
+    "Cap_02_V": {
+      "han": {
+        "count": 982,
+        "total_cjk_chars": 16973,
+        "min_cjk": 5,
+        "avg_cjk": 17.28,
+        "le_4_chars_count": 0
+      },
+      "viet": {
+        "count": 1232,
+        "min_words": 1,
+        "avg_words": 15.26
+      },
+      "filter_info": {
+        "recovered_prose_sents": 5,
+        "dropped_leaked_phien_am_rows": 113,
+        "trimmed_intro_with_phien_am_rows": 5
+      }
+    },
+    "Cap_02_VI": {
+      "han": {
+        "count": 677,
+        "total_cjk_chars": 11557,
+        "min_cjk": 5,
+        "avg_cjk": 17.07,
+        "le_4_chars_count": 0
+      },
+      "viet": {
+        "count": 562,
+        "min_words": 2,
+        "avg_words": 21.53
+      },
+      "filter_info": {}
+    }
+  }
+}
