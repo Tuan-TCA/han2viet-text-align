@@ -1,15 +1,24 @@
 # Fdb version 4
-["pdflatex"] 1795770785.09755 "c:/Users/Tuan TCA/OneDrive/Tai_Lieu/3ndYear/NLP/Midterm/CV16/doc/main.tex" "out/main.pdf" "main" 1795770785.25833 2
+["pdflatex"] 1795964547.76787 "c:/Users/Tuan TCA/OneDrive/Tai_Lieu/3ndYear/NLP/Midterm/CV16/doc/main.tex" "out/main.pdf" "main" 1795964547.98949 2
   "c:/Users/Tuan" 1779767740 12730 b4291ac31be0330b92534575ebf3ca38 ""
-  "c:/Users/Tuan TCA/OneDrive/Tai_Lieu/3ndYear/NLP/Midterm/CV16/doc/main.tex" 1795770784 32002 38185de970b6472774fc4c0f4b11a9d6 ""
+  "c:/Users/Tuan TCA/OneDrive/Tai_Lieu/3ndYear/NLP/Midterm/CV16/doc/main.tex" 1795963331 32433 5a04e6a508cdf8c2225144f6b4718b33 ""
+  "c:/texlive2/2026/texmf-dist/fonts/tfm/public/cm/cmr9.tfm" 1792240457 1292 6b21b9c2c7bebb38aa2273f7ca0fb3af ""
   "c:/texlive2/2026/texmf-dist/tex/latex/base/article.cls" 1792241010 20144 e6010938fb17dfbae90a243ad7cf351d ""
   "c:/texlive2/2026/texmf-dist/tex/latex/base/size10.clo" 1792241010 8448 f7d8bfe7b7a3986fbf9022b21b7800cc ""
   "c:/texlive2/2026/texmf-dist/tex/latex/fontspec/fontspec.sty" 1792240756 3780 7d1bbe8ee1fc87beadab5999d0471011 ""
+  "c:/texlive2/2026/texmf-dist/tex/latex/footmisc/footmisc.sty" 1792240757 18109 4de394dbf43fe44e00e619c01475403a ""
+  "c:/texlive2/2026/texmf-dist/tex/latex/graphics/keyval.sty" 1792240830 2671 22a90a26d1edef7d1936f15a91d387af ""
+  "c:/texlive2/2026/texmf-dist/tex/latex/koma-script/scrbase.sty" 1792240982 101071 5c33e7845f9afaab8705ab53e1c47a1a ""
+  "c:/texlive2/2026/texmf-dist/tex/latex/koma-script/scrextend.sty" 1792240982 64726 59df8c86f3a6a0bc18969fb61909480c ""
+  "c:/texlive2/2026/texmf-dist/tex/latex/koma-script/scrkbase.sty" 1792240982 22923 4fd8d1dd112d2950b8c92f34f0d9788f ""
+  "c:/texlive2/2026/texmf-dist/tex/latex/koma-script/scrlfile-hook.sty" 1792240982 11187 bb19b68b7570b0a5839776e49029dfc6 ""
+  "c:/texlive2/2026/texmf-dist/tex/latex/koma-script/scrlfile.sty" 1792240982 3330 524ef98f49a363d012453fece1f26677 ""
+  "c:/texlive2/2026/texmf-dist/tex/latex/koma-script/scrlogo.sty" 1792240982 2164 c44cdb4bc4dc3e1eacfb6a8e57830b70 ""
   "c:/texlive2/2026/texmf-dist/web2c/texmf.cnf" 1792240261 43815 bcd8835056a2dfac260166a1c9541261 ""
   "c:/texlive2/2026/texmf-var/web2c/pdftex/pdflatex.fmt" 1792242327 2408591 b3ac7ab500b84b4cb232e97b20549d8d ""
   "c:/texlive2/2026/texmf.cnf" 1792242285 713 614551405fc44b98efbf516466e3c909 ""
-  "main.tex" 1795770784 32002 38185de970b6472774fc4c0f4b11a9d6 ""
-  "out/main.aux" 1795770777 32 3985256e7290058c681f74d7a3565a19 "pdflatex"
+  "main.tex" 1795963331 32433 5a04e6a508cdf8c2225144f6b4718b33 ""
+  "out/main.aux" 1795964539 32 3985256e7290058c681f74d7a3565a19 "pdflatex"
   (generated)
   "out/main.aux"
   "out/main.log"

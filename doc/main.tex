@@ -190,7 +190,7 @@ The inventory links the Gallica and Nôm Foundation manuscripts and the Cap 02 t
 \node[stagebox,text width=64mm,below=of vo] (vc) {Filter \textit{Phiên âm} and repair OCR\\2,793 units};
 \coordinate (join) at ($(hc.south)!0.5!(vc.south)$);
 \node[stagebox,text width=87mm,below=5mm of join] (a) {Two-pass alignment, boundary smoothing and selective splitting};
-\node[result,text width=87mm,below=of a] (q) {Manual review, semantic audit and synchronized export\\\textbf{2,041 paired rows in TSV and Excel}};
+\node[result,text width=87mm,below=of a] (q) {Manual corrections and full-table export\\\textbf{2,043 pairs in the Final dataset}};
 \foreach \from/\dest in {h/ho,v/vo,ho/hc,vo/vc,a/q}{\draw[flow] (\from) -- (\dest);}
 \draw[flow] (hc.south) -- ++(0,-3mm) -| ([xshift=-13mm]a.north);
 \draw[flow] (vc.south) -- ++(0,-3mm) -| ([xshift=13mm]a.north);
@@ -216,12 +216,12 @@ Render each page at 144 DPI (maximum 2,000 px), trim the bottom 3\%, and estimat
 \captionof{figure}{Cap 01, p. 48. Deskewing straightens the columns before cropping. PaddleOCR recognizes text inside the padded crops.}
 \end{center}
 
-\panel{      \textbf{\textcolor{primary}{Column trace Col.\,03 $\to$ \texttt{P0729\_C048\_V246}:}}\\[1.5pt]
+\panel{      \textbf{\textcolor{primary}{Column trace Col.\,03 $\to$ \texttt{P0731\_C048\_V246}:}}\\[1.5pt]
       \textbf{1. PaddleOCR} (\texttt{conf=0.81}, $-1.20^\circ$ deskew):\\
       營留屯廣平三營共一百十二般川上每船一百二十人四奇十二陽外四\\[1.5pt]
       \textbf{2. \texttt{guwen-biaodian} + \texttt{lexical features}:}\\
       Nums $\{112, 120, 4, 12\}$ + Seeds \texttt{營,船}$\leftrightarrow$\textit{dinh, thuyền}\\[1.5pt]
-      \textbf{3. Final Synced Output (\texttt{1-2}, \texttt{PARTIAL}):}\\
+      \textbf{3. Final dataset (\texttt{1-2}, \texttt{PARTIAL}):}\\
       \textbf{ZH:} 共一百十二般，川上每船一百二十人，四奇十二，陽外四船三，水隊十二船。\\[1pt]
       \textbf{VI:} Ba dinh Cựu Dinh, Lưu Đồn, Quảng Bình, cộng \textbf{112} thuyền, mỗi thuyền \textbf{120} người. Bốn dực cơ 19 đội, ngoại xã \textbf{4} thuyền, đội Tam thuỷ \textbf{12} thuyền, mỗi thuyền 150 người.}
 
@@ -291,10 +291,10 @@ Both streams retain source order and page IDs. Cleaning removes running titles, 
 \captionof{figure}{Schematic alignment lattice. Each move consumes consecutive units on both axes. Longer moves group related clauses.}
 \end{center}
 
-\subsection{Refine splits and synchronize the reviewed pairs}
+\subsection{Refine splits and record manual corrections}
 
 
-V6 reconstructs source indices, repairs five local windows and uses KimHanNom, LaBSE and numeric cues to split 238 groups and 37 long clauses. V6.1 retains group splits when every child is judged \code{CLEAN} and avoids new cuts in noisy boat rosters. After manual review of 101 rows, synchronization reuses judgments for identical pairs, judges unseen pairs and excludes two entries missing from the Hán source.
+V6 reconstructs source indices, repairs five local windows and uses KimHanNom, LaBSE and numeric cues to split 238 groups and 37 long clauses. V6.1 retains group splits when every child is judged \code{CLEAN} and avoids new cuts in noisy boat rosters. After v6.1, manual corrections are recorded in the Final \code{Alignment\_Dataset} sheet. A numeric \code{Real\_Label = 1} marks a manually corrected pair and counts as \code{CLEAN} in Final statistics. The 16-column TSV preserves the original label values and both template header rows.
 
 \par
 
@@ -303,24 +303,26 @@ V6 reconstructs source indices, repairs five local windows and uses KimHanNom, L
 % 4. ACHIEVED RESULTS
 % ==============================================================================
 \section{Achieved Results}
-\textbf{Final Deliverables \& Corpus Volume:} From 140 Classical Chinese pages before duplicate removal (\textbf{51,791 CJK characters}; \textbf{2,804 sentences} in \texttt{han.txt}) and 206 Vietnamese pages (\textbf{2,793 translation sentences} in \texttt{viet.txt}), the finalized \textbf{Version 6.2} pipeline exports \textbf{2,041 valid parallel pairs} (\texttt{MISSING = 0}) identically across \texttt{CV16\_PhuBienTapLuc\_parallel.tsv} and the \texttt{DONG\_HANG} sheet of \texttt{.xlsx} (Table~\ref{tab:results}). Automated QC passes \textbf{1,886 pairs (92.41\% \texttt{Label\_Target=1})} and \textbf{95.00\% \texttt{OCR\_Valid}} ($\ge 0.55$). Distribution across Guideline alignment types reflects fine clause granularity: \textbf{56.74\% \texttt{1-1}} (1,158), \textbf{20.33\% \texttt{1-2}/\texttt{2-1}} (415), \textbf{7.25\% \texttt{2-2}} (148), and \textbf{15.68\%} multi-clause merges; Table~\ref{tab:examples} gives individual examples.
+\textbf{Final corpus and export.} The cleaned texts contain \textbf{2,804 Hán lines} (\textbf{51,791 CJK characters}) and \textbf{2,793 Vietnamese lines}. The Final dataset contains \textbf{2,043 pairs with both sides present}, including \textbf{114 marked as manually edited}. The UTF-8 TSV reproduces the Excel sheet \texttt{Alignment\_Dataset} cell by cell: \textbf{2,045 rows by 16 columns}, including two template header rows (Table~\ref{tab:results}). Table~\ref{tab:examples} shows examples from this release.
 
 \begin{table}[!htb]
 \centering
-\caption{Quantitative summary of cleaned text (\texttt{03/v4}) and final synchronized deliverable (\texttt{04/v6.2}) across corpus blocks.}
+\caption{Final \texttt{Alignment\_Dataset} counts. Denominators omit blank fields only where shown.}
 \label{tab:results}
 \scriptsize
 \setlength{\tabcolsep}{3.6pt}
 \renewcommand{\arraystretch}{1.08}
-\begin{tabularx}{\textwidth}{@{}Y r r r r r c c c c c@{}}
+\begin{tabularx}{\textwidth}{@{}Y r Y r@{}}
 \toprule
-\textbf{Corpus Block} & \textbf{Hán} & \textbf{CJK} & \textbf{Việt} & \textbf{Valid Pairs} & \textbf{\texttt{Label=1} (\%)} & \textbf{\texttt{1-1} / \texttt{1-2,2-1}} & \textbf{\texttt{CLEAN} (\%)} & \textbf{\texttt{PARTIAL}} & \textbf{\texttt{MISMATCH}} & \textbf{\texttt{USABLE}} \\
+\textbf{Corpus measure} & \textbf{Count} & \textbf{Recorded field} & \textbf{Count} \\
 \midrule
-\texttt{Cap\_01} (Tax/Military) & 1,145 & 23,261 & 1,172 & 788 & 705 (89.47\%) & 387 / 179 & 556 (70.56\%) & 230 (29.19\%) & \textbf{2 (0.25\%)} & \textbf{99.75\%} \\
-\texttt{Cap\_02\_V} (Poetry/Prose) & 982 & 16,973 & 1,059 & 779 & 729 (93.58\%) & 467 / 147 & 670 (86.01\%) & 107 (13.74\%) & \textbf{2 (0.26\%)} & \textbf{99.74\%} \\
-\texttt{Cap\_02\_VI} (Geography) & 677 & 11,557 & 562 & 474 & 452 (95.36\%) & 304 / 89 & 371 (78.27\%) & 101 (21.31\%) & \textbf{2 (0.42\%)} & \textbf{99.58\%} \\
+Two-sided pairs & \textbf{2,043} & \texttt{Label\_Target = 1} & 1,936 / 2,037 \\
+Manually edited pairs & 114 & \texttt{OCR\_Valid = 1} & 1,935 / 2,037 \\
+Pairs typed \texttt{1-1} & 1,154 / 2,037 & \texttt{MISSING = 0} & 2,037 / 2,043 \\
+Pairs typed \texttt{1-2} or \texttt{2-1} & 415 / 2,037 & \texttt{MISSING} blank (both texts present) & 6 / 2,043 \\
 \midrule
-\textbf{Total (\texttt{v6.2} Final)} & \textbf{2,804} & \textbf{51,791} & \textbf{2,793} & \textbf{2,041} & \textbf{1,886 (92.41\%)} & \textbf{1,158 / 415} & \textbf{1,597 (78.25\%)} & \textbf{438 (21.46\%)} & \textbf{6 (0.29\%)} & \textbf{99.71\%} \\
+\texttt{CLEAN} (including manual corrections) & 1,629 (79.74\%) & \texttt{PARTIAL} & 414 (20.26\%) \\
+\texttt{MISMATCH} & 0 (0.00\%) & & \\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -338,8 +340,8 @@ V6 reconstructs source indices, repairs five local windows and uses KimHanNom, L
 \midrule
 \texttt{P0009\_C001\_V187} (\texttt{Cap\_01}) & \texttt{1-1} & 卯已丑，升華府各縣屬一萬四千三百四十九人，收各歲共四百八十三。 & Như năm Kỷ Sửu các huyện thuộc phủ Thăng Hoa cộng 1 vạn 4349 người, thu các tiền cộng 483 quan 3 tiền 36 đồng, \\
 \texttt{P0433\_C028\_V222} (\texttt{Cap\_01}) & \texttt{1-1} & 花綾匠人數二十五人，收花綾綵四十六疋三尺（每疋十尺）。 & Thợ dệt lĩnh hoa, số người 25 người, thu hàng lĩnh hoa 46 tấm 3 thước (mỗi tấm 10 thước). \\
-\texttt{P0837\_C004\_V012} (\texttt{Cap\_02\_V}) & \texttt{1-1} & 撐持江漢雙枝櫂， & Vẫy vùng giang hán chèo đôi mái; \\
-\texttt{P1702\_C061\_V415} (\texttt{Cap\_02\_VI}) & \texttt{1-1} & 廣南會安庯，銅鍋銅盤，洋船販到，平辰以千萬計。 & Phố Hội An xứ Quảng Nam, nồi đồng mâm đồng, do tàu Tây phương chở đến bán, bình thời kể có hàng nghìn hàng vạn, \\
+\texttt{P0839\_C004\_V012} (\texttt{Cap\_02\_V}) & \texttt{1-1} & 撐持江漢雙枝櫂， & Vẫy vùng giang hán chèo đôi mái; \\
+\texttt{P1704\_C061\_V415} (\texttt{Cap\_02\_VI}) & \texttt{1-1} & 廣南會安庯，銅鍋銅盤，洋船販到，平辰以千萬計。 & Phố Hội An xứ Quảng Nam, nồi đồng mâm đồng, do tàu Tây phương chở đến bán, bình thời kể có hàng nghìn hàng vạn, \\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -349,47 +351,42 @@ V6 reconstructs source indices, repairs five local windows and uses KimHanNom, L
 % ==============================================================================
 \needspace{6\baselineskip}
 \section{Evaluation and Discussion}
-\textbf{Delivery checks.} Each physical TSV line contains one nonempty Hán field and one nonempty Việt field separated by a tab. The workbook's \code{DONG\_HANG} worksheet has headers \textit{Hán} and \textit{Việt}, followed by the same 2,041 pairs in order, with no blank rows, merged cells or formulas. \code{Alignment\_Dataset} and \code{THONG\_KE\_QC} are worksheets in that workbook.
+\textbf{Delivery checks.} Each TSV row has 16 fields and matches the corresponding row of \code{Alignment\_Dataset}, including empty cells, the two header rows and Unicode text. All 2,043 data rows contain Hán and Vietnamese text. The workbook's \code{DONG\_HANG} sheet still contains 2,037 pairs. The full-table Final TSV follows the workbook template; the guideline's two-column TSV requires a separate export synchronized with \code{DONG\_HANG}.
 
-\textbf{Guideline acceptance.} Use the smallest complete translation unit. Combine adjacent units for 1--n or n--1 correspondences and retain n--m only where further division changes the meaning. Check shared content, omissions, additions, names and titles, dates and figures, boundaries, and intrusion of headers or OCR debris. Section 8 divides confirmed erroneous pairs by valid pairs inspected, with an acceptance threshold of 30\% and an internal target of 20\%. The six automated mismatches and 438 partial judgments require interpretation against those criteria. A human-validated guideline error rate is unreported. The guideline calls for correction of identified errors and review of similar rows.
+\textbf{Guideline acceptance.} Use the smallest complete translation unit. Combine adjacent units for 1--n or n--1 correspondences and retain n--m only where further division changes the meaning. Section 8 divides confirmed erroneous pairs by valid pairs inspected, with an acceptance threshold of 30\% and an internal target of 20\%. Checking that both text fields are present does not establish semantic correctness. No human-validated guideline error rate is reported for the Final dataset.
 
-\subsection{Full-Corpus Blind Evaluation and Quality Compliance}
-The project records full-corpus Gemini judgments from v4 onward, with a different denominator for each version. The blind judge uses batches of 20 with earlier flags hidden and temperature 0. Final synchronization reuses judgments for identical text pairs and requests judgments for unseen pairs. The final audit covers 2,041 exported rows (Figure~\ref{fig:eval_chart}). Historical counts in Table~\ref{tab:versions} follow the recorded project runs. The v2 and v3.1 strict scores are sample estimates.
-\begin{itemize}
-  \item \textbf{Automated Mismatch Rate and Heuristic Checks:} Across all 2,041 deliverable pairs, \texttt{MISSING = 0\%}, heuristic warnings are tightly bounded (\texttt{OMISSION} 1.71\%, \texttt{ADDITION} 0.59\%, low OCR 5.00\%), and blind semantic auditing confirms \textbf{1,597 \texttt{CLEAN} pairs (78.25\%)}, \textbf{438 \texttt{PARTIAL} pairs (21.46\%)}, and \textbf{only 6 \texttt{MISMATCH} pairs (0.29\%)}. Overall semantic usability reaches \textbf{99.71\% (2,035/2,041)}.
-  \item \textbf{Human-in-the-Loop Gain (\texttt{v6.1} $\to$ \texttt{v6.2}):} Targeted manual editing of 101 flagged boundary rows (Quảng Ngãi/Quy Nhơn silk-weaver tax tables in \texttt{Cap\_01} pp.\,27--29, boat rosters in pp.\,34--36, and \textit{Hà Tiên thập vịnh} verse in \texttt{Cap\_02\_V}) promoted \textbf{93/101 edited rows directly to \texttt{CLEAN}}, cutting \texttt{MISMATCH} errors by \textbf{88.0\%} (50 $\to$ \textbf{6 rows}) and lifting \texttt{Cap\_02\_V} \texttt{CLEAN} rate to \textbf{86.01\%}.
-\end{itemize}
+\subsection{Historical blind evaluation and Final review status}
+The historical blind Gemini runs used batches of 20, hid earlier flags and set the temperature to zero. The v2 and v3.1 strict scores are sample estimates. The separate v6.2 audit excluded two Hán-source lacunae and judged 1,597 \code{CLEAN}, 438 \code{PARTIAL} and 6 \code{MISMATCH} among 2,041 pairs. Its denominator and judgments apply to that audit snapshot. Final counts combine 1,515 rows labeled \code{CLEAN} with 114 manually corrected rows marked \code{Real\_Label = 1}, yielding 1,629 \code{CLEAN} pairs (79.74\%) and 414 \code{PARTIAL} pairs (20.26\%). Manual review corrected the previously flagged mismatches; no \code{MISMATCH} labels remain in Final. Figure~\ref{fig:eval_chart} distinguishes these release labels from historical blind-audit results.
 
 \begin{figure}[!htb]
 \centering
 \begin{tikzpicture}[font=\scriptsize]
-  \node[anchor=west, font=\scriptsize\bfseries\color{primary}] at (0, 1.56) {(a) Full-Corpus \texttt{CLEAN} \& \texttt{USABLE} Progression (\texttt{v4} $\to$ \texttt{v6.2})};
+  \node[anchor=west, font=\scriptsize\bfseries\color{primary}] at (0, 1.56) {(a) Historical blind \texttt{CLEAN} rates};
   \draw[bordercol, thick] (0,0) rectangle (8.65, 1.38);
-  \foreach \y/\lbl/\val/\col in {1.11/v4 (1951p CLEAN)/67.81/secondary!65, 0.86/v5 (1732p CLEAN)/81.35/secondary, 0.61/v6.1 (2037p CLEAN)/75.36/primary!80, 0.36/v6.2 (2041p CLEAN)/78.25/primary, 0.09/v6.2 (2041p USABLE)/99.71/okgreen} {
+  \foreach \y/\lbl/\val/\col in {1.08/{v4 (1,951)}/67.81/secondary!65, 0.78/{v5 (1,732)}/81.35/secondary, 0.48/{v6.1 (2,037)}/75.36/primary!80, 0.18/{v6.2 audit (2,041)}/78.25/primary} {
     \node[anchor=east, font=\tiny\bfseries] at (2.45, \y+0.09) {\lbl};
     \fill[\col, rounded corners=1pt] (2.50, \y+0.02) rectangle ({2.50 + \val*0.0495}, \y+0.18);
     \node[anchor=west, font=\tiny\bfseries] at ({2.54 + \val*0.0495}, \y+0.09) {\val\%};
   }
 
-  \node[anchor=west, font=\scriptsize\bfseries\color{primary}] at (9.05, 1.56) {(b) Final Deliverable Blind Audit ($N=2{,}041$)};
+  \node[anchor=west, font=\scriptsize\bfseries\color{primary}] at (9.05, 1.56) {(b) Final labels after manual review ($N=2{,}043$)};
   \draw[bordercol, thick] (9.05,0) rectangle (18.35, 1.38);
-  \fill[okgreen!85] (9.25, 0.75) rectangle ({9.25 + 8.85*0.7825}, 1.18);
-  \fill[warnamber!85] ({9.25 + 8.85*0.7825}, 0.75) rectangle ({9.25 + 8.85*0.9971}, 1.18);
-  \fill[accent!90] ({9.25 + 8.85*0.9971}, 0.75) rectangle (18.10, 1.18);
-  \node[text=white, font=\tiny\bfseries] at ({9.25 + 8.85*0.39}, 0.965) {CLEAN: 78.25\% (1,597)};
-  \node[text=black, font=\tiny\bfseries] at ({9.25 + 8.85*0.89}, 0.965) {21.46\% (438)};
-  \node[anchor=west, font=\tiny] at (9.22, 0.44) {\textcolor{okgreen}{\rule{5pt}{5pt}} Exact \texttt{CLEAN} (78.25\%) \quad \textcolor{warnamber}{\rule{5pt}{5pt}} Core \texttt{PARTIAL} (21.46\%) \quad \textcolor{accent}{\rule{5pt}{5pt}} \texttt{MISMATCH}: \textbf{0.29\% (6)}};
-  \node[anchor=west, font=\tiny\bfseries\color{okgreen}] at (9.22, 0.16) {$\checkmark$ Valid Pairs: 2,041 ($\ge 2,000$) \quad|\quad Usable: 99.71\% \quad|\quad Mismatch: 0.29\%};
+  \fill[okgreen!85] (9.25, 0.75) rectangle ({9.25 + 8.85*(1629/2043)}, 1.18);
+  \fill[warnamber!85] ({9.25 + 8.85*(1629/2043)}, 0.75) rectangle (18.10, 1.18);
+  \node[text=white, font=\tiny\bfseries] at (12.75, 0.965) {CLEAN: 1,629 (79.74\%)};
+  \node[text=black, font=\tiny\bfseries] at (17.20, 0.965) {PARTIAL: 414};
+  \node[anchor=west, font=\tiny] at (9.22, 0.44) {\texttt{CLEAN} includes 114 manually corrected pairs};
+  \node[anchor=west, font=\tiny\bfseries\color{primary}] at (9.22, 0.16) {\texttt{PARTIAL}: 20.26\% \quad|\quad \texttt{MISMATCH}: 0 (0.00\%)};
 \end{tikzpicture}
-\caption{Progression across alignment versions (\texttt{v4}$\to$\texttt{v6.2}) and full-corpus blind LLM-as-a-Judge audit on the 2,041-pair deliverable.}
+\caption{Historical blind-audit scores and Final label distribution after manual corrections.}
 \label{fig:eval_chart}
 \end{figure}
 
 \vspace{-3pt}
-\subsection{Iterative Bottlenecks and Root-Cause Analysis Across All Versions (\texorpdfstring{\texttt{v2} $\to$ \texttt{v6.2}}{v2 to v6.2})}
+\subsection{Development from v2 to the Final release}
 \begin{table}[!htb]
 \centering
-\caption{Complete evolution of mechanisms, full-corpus blind metrics, bottlenecks, and root-cause solutions from \texttt{v2} to \texttt{v6.2}.}
+\caption{Alignment methods, historical evaluation results and the Final release.}
 \label{tab:versions}
 \scriptsize
 \setlength{\tabcolsep}{3.4pt}
@@ -410,7 +407,9 @@ The project records full-corpus Gemini judgments from v4 onward, with a differen
 \addlinespace[1.1pt]
 \textbf{v6} \newline \textit{(Ensemble Split)} & \texttt{v5} + \textbf{KimHanNom API} + LaBSE DP splitting 238 \texttt{N-M} \& 37 clauses. & \textbf{2,008} pairs (\textbf{2,007} valid); Err \textbf{0.80\%} (16), \texttt{USABLE} \textbf{99.20\%}; \texttt{CLEAN} \textbf{68.18\%}. & \textbf{Issue/Cause:} Surpassed 2,000 pairs with 0.80\% error, but splitting inside low-OCR boat rosters (\texttt{Cap\_01} pp.\,33--40, \texttt{銃}$\to$\texttt{說/視}) exposed 1-clause slips (\texttt{PARTIAL} 31.03\%). \\
 \addlinespace[1.1pt]
-\textbf{v6.1 $\to$ v6.2} \newline \textit{(Selective + Human)} & \texttt{v6.1}: Rollback non-\texttt{CLEAN} splits + high-OCR clause split; \texttt{v6.2}: Manual edit 101 rows + sync. & \texttt{v6.1}: 2,037p (\texttt{CLEAN} 75.36\%)$\to$\textbf{\texttt{v6.2}: 2,041 valid; \texttt{CLEAN} 78.25\%; Err 0.29\% (6); \texttt{USABLE} 99.71\%}. & \textbf{Resolution:} \texttt{v6.1} recovered +7.18\%p \texttt{CLEAN} via \texttt{CLEAN}-gated rollback; \texttt{v6.2} manual polish converted 93/101 flagged rows to \texttt{CLEAN} and isolated 2 source-lacuna rows. \\
+\textbf{v6.1} \newline \textit{(Selective split)} & Roll back non-\texttt{CLEAN} splits and split selected clauses with high OCR confidence. & \textbf{2,037} pairs; \texttt{CLEAN} 75.36\%; \texttt{MISMATCH} 2.45\%. & The stricter split rule limits boundary errors in noisy passages. \\
+\addlinespace[1.1pt]
+\textbf{Final} \newline \textit{(Manual corrections)} & Correct flagged pairs in the Excel template and mirror \texttt{Alignment\_Dataset} in UTF-8 TSV. & \textbf{2,043} pairs: \textbf{1,629} \texttt{CLEAN}, 414 \texttt{PARTIAL}, 0 \texttt{MISMATCH}. & The \texttt{CLEAN} count includes 114 manually corrected pairs. Six edited rows have both texts but no \texttt{MISSING} flag. \\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -422,19 +421,14 @@ The project records full-corpus Gemini judgments from v4 onward, with a differen
 \section{Conclusion and Future Work}
 
 
-The pipeline converts historical scans into 2,041 traceable bilingual pairs. Numeric anchors help distinguish repetitive ledger entries, and selective splitting preserves meaningful clause boundaries.
+The Final release contains 2,043 traceable bilingual pairs from historical scans. After manual correction, 1,629 are \code{CLEAN} (including 114 manually corrected pairs), 414 are \code{PARTIAL}, and none are labeled \code{MISMATCH}. Numeric anchors help distinguish repetitive ledger entries, and selective splitting preserves meaningful clause boundaries. The TSV preserves the full Excel template for review and reuse.
 
 
 
 \subsection{Remaining limitations}
 
 
-Six pairs received \code{MISMATCH}. Corrupt headings and displaced clauses affect P0157, P0158 and P0963. P1440 contains phonetic verse without a vernacular translation. Cursive OCR obscures medical and textile passages in P1785 and P1833. Two further boat entries on Vietnamese p.\,233 lack a Hán counterpart and were excluded.
-
-
-
-
-Of 438 \code{PARTIAL} pairs, 230 occur in Cap 01, 212 are 1--1, and 419 pass the OCR threshold. Ledger punctuation can shift a trailing quantity into the next pair. Among 102 low-confidence rows, 83 were judged \code{CLEAN} and 19 \code{PARTIAL}. Rare boat names and literary allusions still weaken character recognition and LaBSE similarity.
+The Final sheet includes 414 rows labeled \code{PARTIAL} and 102 rows with \code{OCR\_Valid = 0} among the 2,037 with a recorded OCR flag. Ledger punctuation can shift a trailing quantity into the next pair, and rare boat names and literary allusions still weaken recognition and alignment. The post-review labels summarize the release; a separate blind audit would measure residual alignment errors.
 
 
 
@@ -444,7 +438,7 @@ Of 438 \code{PARTIAL} pairs, 230 occur in Cap 01, 212 are 1--1, and 419 pass the
 
 \subsection{Future work}
 
-Recheck uncertain glyphs against scan crops, prioritizing low-confidence rows and suspected OCR mismatches. Use bilingual ledger cues to place shared clause boundaries. Test an OmniAlign or BGE-M3 encoder trained on the 1,597 \code{CLEAN} pairs with neighboring rows as hard negatives before extending coverage to other volumes and gazetteers.
+Recheck uncertain glyphs against scan crops and independently review the corrected Final pairs. Use bilingual ledger cues to place shared clause boundaries. Test an OmniAlign or BGE-M3 encoder on a verified subset of the Final pairs, with neighboring rows as hard negatives, before extending coverage to other volumes and gazetteers.
 
 
 
